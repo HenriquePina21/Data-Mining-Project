@@ -1,0 +1,162 @@
+===== DATASET DE EVENTOS =====
+Total de eventos: 643150
+Tipo de dados: <class 'list'>
+
+Primeiro evento:
+{
+    "eventId": 8,
+    "subEventName": "Simple pass",
+    "tags": [
+        {
+            "id": 1801
+        }
+    ],
+    "playerId": 25413,
+    "positions": [
+        {
+            "y": 49,
+            "x": 49
+        },
+        {
+            "y": 78,
+            "x": 31
+        }
+    ],
+    "matchId": 2499719,
+    "eventName": "Pass",
+    "teamId": 1609,
+    "matchPeriod": "1H",
+    "eventSec": 2.7586489999999912,
+    "subEventId": 85,
+    "id": 177959171
+}
+
+===== DATASET DE JOGADORES =====
+Total de jogadores: 3603
+Tipo de dados: <class 'list'>
+
+Primeiro jogador:
+{
+    "passportArea": {
+        "name": "Turkey",
+        "id": "792",
+        "alpha3code": "TUR",
+        "alpha2code": "TR"
+    },
+    "weight": 78,
+    "firstName": "Harun",
+    "middleName": "",
+    "lastName": "Tekin",
+    "currentTeamId": 4502,
+    "birthDate": "1989-06-17",
+    "height": 187,
+    "role": {
+        "code2": "GK",
+        "code3": "GKP",
+        "name": "Goalkeeper"
+    },
+    "birthArea": {
+        "name": "Turkey",
+        "id": "792",
+        "alpha3code": "TUR",
+        "alpha2code": "TR"
+    },
+    "wyId": 32777,
+    "foot": "right",
+    "shortName": "H. Tekin",
+    "currentNationalTeamId": 4687
+}
+
+===== TIPOS DE EVENTOS =====
+Pass: 328657
+Duel: 176688
+Others on the ball: 51085
+Free Kick: 36423
+Interruption: 27535
+Shot: 8451
+Foul: 8138
+Save attempt: 3349
+Offside: 1558
+Goalkeeper leaving line: 1266
+
+===== SUBTIPOS DE EVENTOS =====
+Simple pass: 251405
+Ground attacking duel: 53859
+Ground defending duel: 53737
+Air duel: 37760
+Touch: 34409
+Ground loose ball duel: 31332
+Ball out of the field: 27331
+High pass: 25067
+Head pass: 21332
+Throw in: 17050
+Cross: 12251
+Clearance: 11784
+Launch: 10247
+Shot: 8451
+Foul: 7522
+Free Kick: 7279
+Goal kick: 6061
+Smart pass: 5881
+Acceleration: 4892
+Corner: 3910
+Hand pass: 2474
+Reflexes: 2124
+Free kick cross: 1693
+: 1558
+Goalkeeper leaving line: 1266
+Save attempt: 1225
+Free kick shot: 350
+Hand foul: 275
+Whistle: 204
+Out of game foul: 97
+Protest: 84
+Penalty: 80
+Late card foul: 70
+Time lost foul: 48
+Simulation: 28
+Violent Foul: 14
+
+===== JOGOS =====
+Total de jogos: 380
+
+===== EXEMPLO DE REMATE =====
+{
+    "eventId": 10,
+    "subEventName": "Shot",
+    "tags": [
+        {
+            "id": 101
+        },
+        {
+            "id": 402
+        },
+        {
+            "id": 201
+        },
+        {
+            "id": 1205
+        },
+        {
+            "id": 1801
+        }
+    ],
+    "playerId": 25413,
+    "positions": [
+        {
+            "y": 41,
+            "x": 88
+        },
+        {
+            "y": 0,
+            "x": 0
+        }
+    ],
+    "matchId": 2499719,
+    "eventName": "Shot",
+    "teamId": 1609,
+    "matchPeriod": "1H",
+    "eventSec": 94.59578800000003,
+    "subEventId": 100,
+    "id": 177959212
+}

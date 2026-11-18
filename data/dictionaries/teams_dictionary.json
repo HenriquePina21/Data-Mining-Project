@@ -1,0 +1,712 @@
+{
+    "1613": {
+        "name": "Newcastle United",
+        "country": "England",
+        "type": "club"
+    },
+    "692": {
+        "name": "Celta de Vigo",
+        "country": "Spain",
+        "type": "club"
+    },
+    "691": {
+        "name": "Espanyol",
+        "country": "Spain",
+        "type": "club"
+    },
+    "696": {
+        "name": "Deportivo Alavés",
+        "country": "Spain",
+        "type": "club"
+    },
+    "695": {
+        "name": "Levante",
+        "country": "Spain",
+        "type": "club"
+    },
+    "3795": {
+        "name": "Troyes",
+        "country": "France",
+        "type": "club"
+    },
+    "698": {
+        "name": "Getafe",
+        "country": "Spain",
+        "type": "club"
+    },
+    "2454": {
+        "name": "Borussia M'gladbach",
+        "country": "Germany",
+        "type": "club"
+    },
+    "1673": {
+        "name": "Huddersfield Town",
+        "country": "England",
+        "type": "club"
+    },
+    "678": {
+        "name": "Athletic Club",
+        "country": "Spain",
+        "type": "club"
+    },
+    "679": {
+        "name": "Atlético Madrid",
+        "country": "Spain",
+        "type": "club"
+    },
+    "3766": {
+        "name": "Olympique Lyonnais",
+        "country": "France",
+        "type": "club"
+    },
+    "3767": {
+        "name": "PSG",
+        "country": "France",
+        "type": "club"
+    },
+    "674": {
+        "name": "Valencia",
+        "country": "Spain",
+        "type": "club"
+    },
+    "675": {
+        "name": "Real Madrid",
+        "country": "Spain",
+        "type": "club"
+    },
+    "676": {
+        "name": "Barcelona",
+        "country": "Spain",
+        "type": "club"
+    },
+    "714": {
+        "name": "Las Palmas",
+        "country": "Spain",
+        "type": "club"
+    },
+    "712": {
+        "name": "Leganés",
+        "country": "Spain",
+        "type": "club"
+    },
+    "3204": {
+        "name": "SPAL",
+        "country": "Italy",
+        "type": "club"
+    },
+    "10531": {
+        "name": "Swansea City",
+        "country": "Wales",
+        "type": "club"
+    },
+    "3771": {
+        "name": "Olympique Marseille",
+        "country": "France",
+        "type": "club"
+    },
+    "3770": {
+        "name": "Nantes",
+        "country": "France",
+        "type": "club"
+    },
+    "3775": {
+        "name": "Nice",
+        "country": "France",
+        "type": "club"
+    },
+    "3774": {
+        "name": "Rennes",
+        "country": "France",
+        "type": "club"
+    },
+    "3779": {
+        "name": "Strasbourg",
+        "country": "France",
+        "type": "club"
+    },
+    "701": {
+        "name": "Eibar",
+        "country": "Spain",
+        "type": "club"
+    },
+    "1659": {
+        "name": "AFC Bournemouth",
+        "country": "England",
+        "type": "club"
+    },
+    "1651": {
+        "name": "Brighton & Hove Albion",
+        "country": "England",
+        "type": "club"
+    },
+    "2443": {
+        "name": "Werder Bremen",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2446": {
+        "name": "Bayer Leverkusen",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2447": {
+        "name": "Borussia Dortmund",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2444": {
+        "name": "Bayern München",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2445": {
+        "name": "Stuttgart",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2449": {
+        "name": "Schalke 04",
+        "country": "Germany",
+        "type": "club"
+    },
+    "3157": {
+        "name": "Milan",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3799": {
+        "name": "Angers",
+        "country": "France",
+        "type": "club"
+    },
+    "3159": {
+        "name": "Juventus",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3158": {
+        "name": "Roma",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3315": {
+        "name": "Sassuolo",
+        "country": "Italy",
+        "type": "club"
+    },
+    "1646": {
+        "name": "Burnley",
+        "country": "England",
+        "type": "club"
+    },
+    "3772": {
+        "name": "Bordeaux",
+        "country": "France",
+        "type": "club"
+    },
+    "2455": {
+        "name": "Hannover 96",
+        "country": "Germany",
+        "type": "club"
+    },
+    "3804": {
+        "name": "Dijon",
+        "country": "France",
+        "type": "club"
+    },
+    "2457": {
+        "name": "Hertha BSC",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2451": {
+        "name": "Wolfsburg",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2450": {
+        "name": "Hamburger SV",
+        "country": "Germany",
+        "type": "club"
+    },
+    "2453": {
+        "name": "Freiburg",
+        "country": "Germany",
+        "type": "club"
+    },
+    "3166": {
+        "name": "Bologna",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3777": {
+        "name": "Metz",
+        "country": "France",
+        "type": "club"
+    },
+    "3164": {
+        "name": "Sampdoria",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3165": {
+        "name": "Chievo",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3162": {
+        "name": "Lazio",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3163": {
+        "name": "Udinese",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3161": {
+        "name": "Internazionale",
+        "country": "Italy",
+        "type": "club"
+    },
+    "1631": {
+        "name": "Leicester City",
+        "country": "England",
+        "type": "club"
+    },
+    "1633": {
+        "name": "West Ham United",
+        "country": "England",
+        "type": "club"
+    },
+    "1639": {
+        "name": "Stoke City",
+        "country": "England",
+        "type": "club"
+    },
+    "3219": {
+        "name": "Benevento",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3782": {
+        "name": "Saint-Étienne",
+        "country": "France",
+        "type": "club"
+    },
+    "756": {
+        "name": "Girona",
+        "country": "Spain",
+        "type": "club"
+    },
+    "1644": {
+        "name": "Watford",
+        "country": "England",
+        "type": "club"
+    },
+    "2482": {
+        "name": "Hoffenheim",
+        "country": "Germany",
+        "type": "club"
+    },
+    "3173": {
+        "name": "Cagliari",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3172": {
+        "name": "Atalanta",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3176": {
+        "name": "Fiorentina",
+        "country": "Italy",
+        "type": "club"
+    },
+    "1623": {
+        "name": "Everton",
+        "country": "England",
+        "type": "club"
+    },
+    "1627": {
+        "name": "West Bromwich Albion",
+        "country": "England",
+        "type": "club"
+    },
+    "1625": {
+        "name": "Manchester City",
+        "country": "England",
+        "type": "club"
+    },
+    "1624": {
+        "name": "Tottenham Hotspur",
+        "country": "England",
+        "type": "club"
+    },
+    "2481": {
+        "name": "Augsburg",
+        "country": "Germany",
+        "type": "club"
+    },
+    "1628": {
+        "name": "Crystal Palace",
+        "country": "England",
+        "type": "club"
+    },
+    "19830": {
+        "name": "Monaco",
+        "country": "Monaco",
+        "type": "club"
+    },
+    "2460": {
+        "name": "Mainz 05",
+        "country": "Germany",
+        "type": "club"
+    },
+    "3776": {
+        "name": "Lille",
+        "country": "France",
+        "type": "club"
+    },
+    "2462": {
+        "name": "Eintracht Frankfurt",
+        "country": "Germany",
+        "type": "club"
+    },
+    "1619": {
+        "name": "Southampton",
+        "country": "England",
+        "type": "club"
+    },
+    "2463": {
+        "name": "Köln",
+        "country": "Germany",
+        "type": "club"
+    },
+    "1612": {
+        "name": "Liverpool",
+        "country": "England",
+        "type": "club"
+    },
+    "1610": {
+        "name": "Chelsea",
+        "country": "England",
+        "type": "club"
+    },
+    "1611": {
+        "name": "Manchester United",
+        "country": "England",
+        "type": "club"
+    },
+    "3185": {
+        "name": "Torino",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3187": {
+        "name": "Napoli",
+        "country": "Italy",
+        "type": "club"
+    },
+    "677": {
+        "name": "Deportivo La Coruña",
+        "country": "Spain",
+        "type": "club"
+    },
+    "2975": {
+        "name": "RB Leipzig",
+        "country": "Germany",
+        "type": "club"
+    },
+    "1609": {
+        "name": "Arsenal",
+        "country": "England",
+        "type": "club"
+    },
+    "3783": {
+        "name": "Caen",
+        "country": "France",
+        "type": "club"
+    },
+    "3780": {
+        "name": "Toulouse",
+        "country": "France",
+        "type": "club"
+    },
+    "3787": {
+        "name": "Montpellier",
+        "country": "France",
+        "type": "club"
+    },
+    "3785": {
+        "name": "Guingamp",
+        "country": "France",
+        "type": "club"
+    },
+    "3789": {
+        "name": "Amiens SC",
+        "country": "France",
+        "type": "club"
+    },
+    "3197": {
+        "name": "Crotone",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3194": {
+        "name": "Hellas Verona",
+        "country": "Italy",
+        "type": "club"
+    },
+    "3193": {
+        "name": "Genoa",
+        "country": "Italy",
+        "type": "club"
+    },
+    "684": {
+        "name": "Real Betis",
+        "country": "Spain",
+        "type": "club"
+    },
+    "687": {
+        "name": "Real Sociedad",
+        "country": "Spain",
+        "type": "club"
+    },
+    "680": {
+        "name": "Sevilla",
+        "country": "Spain",
+        "type": "club"
+    },
+    "683": {
+        "name": "Málaga",
+        "country": "Spain",
+        "type": "club"
+    },
+    "682": {
+        "name": "Villarreal",
+        "country": "Spain",
+        "type": "club"
+    },
+    "14855": {
+        "name": "Korea Republic",
+        "country": "Korea Republic",
+        "type": "national"
+    },
+    "10451": {
+        "name": "Hungary",
+        "country": "Hungary",
+        "type": "national"
+    },
+    "4687": {
+        "name": "Turkey",
+        "country": "Turkey",
+        "type": "national"
+    },
+    "14358": {
+        "name": "Russia",
+        "country": "Russia",
+        "type": "national"
+    },
+    "7047": {
+        "name": "Sweden",
+        "country": "Sweden",
+        "type": "national"
+    },
+    "16276": {
+        "name": "Tunisia",
+        "country": "Tunisia",
+        "type": "national"
+    },
+    "6380": {
+        "name": "Brazil",
+        "country": "Brazil",
+        "type": "national"
+    },
+    "3148": {
+        "name": "Germany",
+        "country": "Germany",
+        "type": "national"
+    },
+    "8731": {
+        "name": "Albania",
+        "country": "Albania",
+        "type": "national"
+    },
+    "11944": {
+        "name": "Romania",
+        "country": "Romania",
+        "type": "national"
+    },
+    "14622": {
+        "name": "Ukraine",
+        "country": "Ukraine",
+        "type": "national"
+    },
+    "16216": {
+        "name": "Morocco",
+        "country": "Morocco",
+        "type": "national"
+    },
+    "14496": {
+        "name": "Slovakia",
+        "country": "Slovakia",
+        "type": "national"
+    },
+    "12430": {
+        "name": "Colombia",
+        "country": "Colombia",
+        "type": "national"
+    },
+    "17929": {
+        "name": "Panama",
+        "country": "Panama",
+        "type": "national"
+    },
+    "8493": {
+        "name": "Australia",
+        "country": "Australia",
+        "type": "national"
+    },
+    "12274": {
+        "name": "Argentina",
+        "country": "Argentina",
+        "type": "national"
+    },
+    "10962": {
+        "name": "Northern Ireland",
+        "country": "Northern Ireland",
+        "type": "national"
+    },
+    "9905": {
+        "name": "Portugal",
+        "country": "Portugal",
+        "type": "national"
+    },
+    "5629": {
+        "name": "Belgium",
+        "country": "Belgium",
+        "type": "national"
+    },
+    "7712": {
+        "name": "Denmark",
+        "country": "Denmark",
+        "type": "national"
+    },
+    "15670": {
+        "name": "Uruguay",
+        "country": "Uruguay",
+        "type": "national"
+    },
+    "10682": {
+        "name": "Wales",
+        "country": "Wales",
+        "type": "national"
+    },
+    "16871": {
+        "name": "Costa Rica",
+        "country": "Costa Rica",
+        "type": "national"
+    },
+    "2413": {
+        "name": "England",
+        "country": "England",
+        "type": "national"
+    },
+    "16129": {
+        "name": "Egypt",
+        "country": "Egypt",
+        "type": "national"
+    },
+    "12913": {
+        "name": "Japan",
+        "country": "Japan",
+        "type": "national"
+    },
+    "10840": {
+        "name": "Iran",
+        "country": "Iran",
+        "type": "national"
+    },
+    "9109": {
+        "name": "Austria",
+        "country": "Austria",
+        "type": "national"
+    },
+    "7839": {
+        "name": "Iceland",
+        "country": "Iceland",
+        "type": "national"
+    },
+    "9598": {
+        "name": "Croatia",
+        "country": "Croatia",
+        "type": "national"
+    },
+    "15473": {
+        "name": "Mexico",
+        "country": "Mexico",
+        "type": "national"
+    },
+    "8274": {
+        "name": "Republic of Ireland",
+        "country": "Ireland Republic",
+        "type": "national"
+    },
+    "11555": {
+        "name": "Czech Republic",
+        "country": "Czech Republic",
+        "type": "national"
+    },
+    "19314": {
+        "name": "Senegal",
+        "country": "Senegal",
+        "type": "national"
+    },
+    "3757": {
+        "name": "Italy",
+        "country": "Italy",
+        "type": "national"
+    },
+    "15594": {
+        "name": "Peru",
+        "country": "Peru",
+        "type": "national"
+    },
+    "4418": {
+        "name": "France",
+        "country": "France",
+        "type": "national"
+    },
+    "16521": {
+        "name": "Saudi Arabia",
+        "country": "Saudi Arabia",
+        "type": "national"
+    },
+    "1598": {
+        "name": "Spain",
+        "country": "Spain",
+        "type": "national"
+    },
+    "17322": {
+        "name": "Serbia",
+        "country": "Serbia",
+        "type": "national"
+    },
+    "6697": {
+        "name": "Switzerland",
+        "country": "Switzerland",
+        "type": "national"
+    },
+    "13869": {
+        "name": "Poland",
+        "country": "Poland",
+        "type": "national"
+    },
+    "16823": {
+        "name": "Nigeria",
+        "country": "Nigeria",
+        "type": "national"
+    }
+}

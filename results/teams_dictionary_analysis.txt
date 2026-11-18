@@ -1,0 +1,198 @@
+===== TEAMS DICTIONARY =====
+
+Total teams: 142
+
+===== TEAM TYPES =====
+club: 98
+national: 44
+
+===== COUNTRIES =====
+Spain: 21
+Italy: 21
+England: 20
+France: 20
+Germany: 19
+Wales: 2
+Monaco: 1
+Korea Republic: 1
+Hungary: 1
+Turkey: 1
+Russia: 1
+Sweden: 1
+Tunisia: 1
+Brazil: 1
+Albania: 1
+Romania: 1
+Ukraine: 1
+Morocco: 1
+Slovakia: 1
+Colombia: 1
+Panama: 1
+Australia: 1
+Argentina: 1
+Northern Ireland: 1
+Portugal: 1
+Belgium: 1
+Denmark: 1
+Uruguay: 1
+Costa Rica: 1
+Egypt: 1
+Japan: 1
+Iran: 1
+Austria: 1
+Iceland: 1
+Croatia: 1
+Mexico: 1
+Ireland Republic: 1
+Czech Republic: 1
+Senegal: 1
+Peru: 1
+Saudi Arabia: 1
+Serbia: 1
+Switzerland: 1
+Poland: 1
+Nigeria: 1
+
+===== TEAMS =====
+1659 | AFC Bournemouth | England | club
+8731 | Albania | Albania | national
+3789 | Amiens SC | France | club
+3799 | Angers | France | club
+12274 | Argentina | Argentina | national
+1609 | Arsenal | England | club
+3172 | Atalanta | Italy | club
+678 | Athletic Club | Spain | club
+679 | Atlético Madrid | Spain | club
+2481 | Augsburg | Germany | club
+8493 | Australia | Australia | national
+9109 | Austria | Austria | national
+676 | Barcelona | Spain | club
+2446 | Bayer Leverkusen | Germany | club
+2444 | Bayern München | Germany | club
+5629 | Belgium | Belgium | national
+3219 | Benevento | Italy | club
+3166 | Bologna | Italy | club
+3772 | Bordeaux | France | club
+2447 | Borussia Dortmund | Germany | club
+2454 | Borussia M'gladbach | Germany | club
+6380 | Brazil | Brazil | national
+1651 | Brighton & Hove Albion | England | club
+1646 | Burnley | England | club
+3783 | Caen | France | club
+3173 | Cagliari | Italy | club
+692 | Celta de Vigo | Spain | club
+1610 | Chelsea | England | club
+3165 | Chievo | Italy | club
+12430 | Colombia | Colombia | national
+16871 | Costa Rica | Costa Rica | national
+9598 | Croatia | Croatia | national
+3197 | Crotone | Italy | club
+1628 | Crystal Palace | England | club
+11555 | Czech Republic | Czech Republic | national
+7712 | Denmark | Denmark | national
+696 | Deportivo Alavés | Spain | club
+677 | Deportivo La Coruña | Spain | club
+3804 | Dijon | France | club
+16129 | Egypt | Egypt | national
+701 | Eibar | Spain | club
+2462 | Eintracht Frankfurt | Germany | club
+2413 | England | England | national
+691 | Espanyol | Spain | club
+1623 | Everton | England | club
+3176 | Fiorentina | Italy | club
+4418 | France | France | national
+2453 | Freiburg | Germany | club
+3193 | Genoa | Italy | club
+3148 | Germany | Germany | national
+698 | Getafe | Spain | club
+756 | Girona | Spain | club
+3785 | Guingamp | France | club
+2450 | Hamburger SV | Germany | club
+2455 | Hannover 96 | Germany | club
+3194 | Hellas Verona | Italy | club
+2457 | Hertha BSC | Germany | club
+2482 | Hoffenheim | Germany | club
+1673 | Huddersfield Town | England | club
+10451 | Hungary | Hungary | national
+7839 | Iceland | Iceland | national
+3161 | Internazionale | Italy | club
+10840 | Iran | Iran | national
+3757 | Italy | Italy | national
+12913 | Japan | Japan | national
+3159 | Juventus | Italy | club
+14855 | Korea Republic | Korea Republic | national
+2463 | Köln | Germany | club
+714 | Las Palmas | Spain | club
+3162 | Lazio | Italy | club
+712 | Leganés | Spain | club
+1631 | Leicester City | England | club
+695 | Levante | Spain | club
+3776 | Lille | France | club
+1612 | Liverpool | England | club
+2460 | Mainz 05 | Germany | club
+1625 | Manchester City | England | club
+1611 | Manchester United | England | club
+3777 | Metz | France | club
+15473 | Mexico | Mexico | national
+3157 | Milan | Italy | club
+19830 | Monaco | Monaco | club
+3787 | Montpellier | France | club
+16216 | Morocco | Morocco | national
+683 | Málaga | Spain | club
+3770 | Nantes | France | club
+3187 | Napoli | Italy | club
+1613 | Newcastle United | England | club
+3775 | Nice | France | club
+16823 | Nigeria | Nigeria | national
+10962 | Northern Ireland | Northern Ireland | national
+3766 | Olympique Lyonnais | France | club
+3771 | Olympique Marseille | France | club
+17929 | Panama | Panama | national
+15594 | Peru | Peru | national
+13869 | Poland | Poland | national
+9905 | Portugal | Portugal | national
+3767 | PSG | France | club
+2975 | RB Leipzig | Germany | club
+684 | Real Betis | Spain | club
+675 | Real Madrid | Spain | club
+687 | Real Sociedad | Spain | club
+3774 | Rennes | France | club
+8274 | Republic of Ireland | Ireland Republic | national
+3158 | Roma | Italy | club
+11944 | Romania | Romania | national
+14358 | Russia | Russia | national
+3782 | Saint-Étienne | France | club
+3164 | Sampdoria | Italy | club
+3315 | Sassuolo | Italy | club
+16521 | Saudi Arabia | Saudi Arabia | national
+2449 | Schalke 04 | Germany | club
+19314 | Senegal | Senegal | national
+17322 | Serbia | Serbia | national
+680 | Sevilla | Spain | club
+14496 | Slovakia | Slovakia | national
+1619 | Southampton | England | club
+1598 | Spain | Spain | national
+3204 | SPAL | Italy | club
+1639 | Stoke City | England | club
+3779 | Strasbourg | France | club
+2445 | Stuttgart | Germany | club
+10531 | Swansea City | Wales | club
+7047 | Sweden | Sweden | national
+6697 | Switzerland | Switzerland | national
+3185 | Torino | Italy | club
+1624 | Tottenham Hotspur | England | club
+3780 | Toulouse | France | club
+3795 | Troyes | France | club
+16276 | Tunisia | Tunisia | national
+4687 | Turkey | Turkey | national
+3163 | Udinese | Italy | club
+14622 | Ukraine | Ukraine | national
+15670 | Uruguay | Uruguay | national
+674 | Valencia | Spain | club
+682 | Villarreal | Spain | club
+10682 | Wales | Wales | national
+1644 | Watford | England | club
+2443 | Werder Bremen | Germany | club
+1627 | West Bromwich Albion | England | club
+1633 | West Ham United | England | club
+2451 | Wolfsburg | Germany | club
