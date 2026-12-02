@@ -1,0 +1,5089 @@
+{
+    "275580": {
+        "id": 275580,
+        "name": "César Domingo Mendiondo López",
+        "short_name": "Cesar Domingo",
+        "first_name": "César Domingo",
+        "middle_name": "",
+        "last_name": "Mendiondo López",
+        "birth_date": null,
+        "birth_area": {
+            "id": 76,
+            "name": "Brazil",
+            "alpha2code": "BR",
+            "alpha3code": "BRA"
+        },
+        "passport_area": {
+            "id": 76,
+            "name": "Brazil",
+            "alpha2code": "BR",
+            "alpha3code": "BRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "14710": {
+        "id": 14710,
+        "name": "Josef Heynckes",
+        "short_name": "J. Heynckes",
+        "first_name": "Josef",
+        "middle_name": "",
+        "last_name": "Heynckes",
+        "birth_date": "1945-05-09",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "135480": {
+        "id": 135480,
+        "name": "Giovanni De Biasi",
+        "short_name": "G. De Biasi",
+        "first_name": "Giovanni",
+        "middle_name": "",
+        "last_name": "De Biasi",
+        "birth_date": "1956-06-16",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "210074": {
+        "id": 210074,
+        "name": "Marcelino García Toral",
+        "short_name": "Marcelino",
+        "first_name": "Marcelino",
+        "middle_name": "",
+        "last_name": "García Toral",
+        "birth_date": "1965-08-14",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 674,
+        "current_team": {
+            "id": 674,
+            "name": "Valencia"
+        }
+    },
+    "293398": {
+        "id": 293398,
+        "name": "Tayfun Korkut",
+        "short_name": "T. Korkut",
+        "first_name": "Tayfun",
+        "middle_name": "",
+        "last_name": "Korkut",
+        "birth_date": "1974-04-02",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 792,
+            "name": "Turkey",
+            "alpha2code": "TR",
+            "alpha3code": "TUR"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "92894": {
+        "id": 92894,
+        "name": "Ernesto Valverde Tejedor",
+        "short_name": "Ernesto Valverde",
+        "first_name": "Ernesto",
+        "middle_name": "",
+        "last_name": "Valverde Tejedor",
+        "birth_date": "1964-02-09",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 676,
+        "current_team": {
+            "id": 676,
+            "name": "Barcelona"
+        }
+    },
+    "3880": {
+        "id": 3880,
+        "name": "Juan Carlos Unzué Labiano",
+        "short_name": "Unzué",
+        "first_name": "Juan Carlos",
+        "middle_name": "",
+        "last_name": "Unzué Labiano",
+        "birth_date": "1967-04-22",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "17121": {
+        "id": 17121,
+        "name": "Dirk Schuster",
+        "short_name": "D. Schuster",
+        "first_name": "Dirk",
+        "middle_name": "",
+        "last_name": "Schuster",
+        "birth_date": "1967-12-29",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "20454": {
+        "id": 20454,
+        "name": "Antonio Conte",
+        "short_name": "A. Conte",
+        "first_name": "Antonio",
+        "middle_name": "",
+        "last_name": "Conte",
+        "birth_date": "1969-07-31",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "86604": {
+        "id": 86604,
+        "name": "Ricardo Alberto Gareca Nardi",
+        "short_name": "R. Gareca",
+        "first_name": "Ricardo Alberto",
+        "middle_name": "",
+        "last_name": "Gareca Nardi",
+        "birth_date": "1958-02-10",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "259751": {
+        "id": 259751,
+        "name": "Markus  Gisdol",
+        "short_name": "M. Gisdol",
+        "first_name": "Markus ",
+        "middle_name": "",
+        "last_name": "Gisdol",
+        "birth_date": "1969-08-17",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "142913": {
+        "id": 142913,
+        "name": "Gernot Rohr",
+        "short_name": "G. Rohr",
+        "first_name": "Gernot",
+        "middle_name": "",
+        "last_name": "Rohr",
+        "birth_date": "1953-06-28",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "15114": {
+        "id": 15114,
+        "name": "Dieter Hecking",
+        "short_name": "D. Hecking",
+        "first_name": "Dieter",
+        "middle_name": "",
+        "last_name": "Hecking",
+        "birth_date": "1964-09-12",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2454,
+        "current_team": {
+            "id": 2454,
+            "name": "Borussia M'gladbach"
+        }
+    },
+    "21061": {
+        "id": 21061,
+        "name": "Vincenzo Montella",
+        "short_name": "V. Montella",
+        "first_name": "Vincenzo",
+        "middle_name": "",
+        "last_name": "Montella",
+        "birth_date": "1974-06-18",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3176,
+        "current_team": {
+            "id": 3176,
+            "name": "Fiorentina"
+        }
+    },
+    "20603": {
+        "id": 20603,
+        "name": "Giuseppe Iachini",
+        "short_name": "G. Iachini",
+        "first_name": "Giuseppe",
+        "middle_name": "",
+        "last_name": "Iachini",
+        "birth_date": "1964-05-07",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "14735": {
+        "id": 14735,
+        "name": "Bruno Labbadia",
+        "short_name": "B. Labbadia",
+        "first_name": "Bruno",
+        "middle_name": "",
+        "last_name": "Labbadia",
+        "birth_date": "1966-02-08",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2451,
+        "current_team": {
+            "id": 2451,
+            "name": "Wolfsburg"
+        }
+    },
+    "210205": {
+        "id": 210205,
+        "name": "Lars Lagerbäck",
+        "short_name": "L. Lagerbäck",
+        "first_name": "Lars",
+        "middle_name": "",
+        "last_name": "Lagerbäck",
+        "birth_date": "1948-07-16",
+        "birth_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "passport_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "225952": {
+        "id": 225952,
+        "name": "Francisco  Escriba Segura",
+        "short_name": "Fran Escribá",
+        "first_name": "Francisco ",
+        "middle_name": "",
+        "last_name": "Escriba Segura",
+        "birth_date": "1965-05-03",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 692,
+        "current_team": {
+            "id": 692,
+            "name": "Celta de Vigo"
+        }
+    },
+    "26812": {
+        "id": 26812,
+        "name": "Christophe Pélissier",
+        "short_name": "C. Pélissier",
+        "first_name": "Christophe",
+        "middle_name": "",
+        "last_name": "Pélissier",
+        "birth_date": "1965-10-05",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3789,
+        "current_team": {
+            "id": 3789,
+            "name": "Amiens SC"
+        }
+    },
+    "251025": {
+        "id": 251025,
+        "name": "Simone Inzaghi",
+        "short_name": "S. Inzaghi",
+        "first_name": "Simone",
+        "middle_name": "",
+        "last_name": "Inzaghi",
+        "birth_date": "1976-04-05",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3162,
+        "current_team": {
+            "id": 3162,
+            "name": "Lazio"
+        }
+    },
+    "25691": {
+        "id": 25691,
+        "name": "Rudi Garcia",
+        "short_name": "R. Garcia",
+        "first_name": "Rudi",
+        "middle_name": "",
+        "last_name": "Garcia",
+        "birth_date": "1964-02-20",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3771,
+        "current_team": {
+            "id": 3771,
+            "name": "Olympique Marseille"
+        }
+    },
+    "210152": {
+        "id": 210152,
+        "name": "Luigi Delneri",
+        "short_name": "L. Delneri",
+        "first_name": "Luigi",
+        "middle_name": "",
+        "last_name": "Delneri",
+        "birth_date": "1950-08-23",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "20386": {
+        "id": 20386,
+        "name": "Massimiliano Allegri",
+        "short_name": "M. Allegri",
+        "first_name": "Massimiliano",
+        "middle_name": "",
+        "last_name": "Allegri",
+        "birth_date": "1967-08-11",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3159,
+        "current_team": {
+            "id": 3159,
+            "name": "Juventus"
+        }
+    },
+    "18702": {
+        "id": 18702,
+        "name": "Martin Schmidt",
+        "short_name": "M. Schmidt",
+        "first_name": "Martin",
+        "middle_name": "",
+        "last_name": "Schmidt",
+        "birth_date": "1967-04-12",
+        "birth_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "passport_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "current_team_id": 2481,
+        "current_team": {
+            "id": 2481,
+            "name": "Augsburg"
+        }
+    },
+    "295160": {
+        "id": 295160,
+        "name": "Francisco Martín Ayestarán Barandiarán",
+        "short_name": "Pako Ayestarán",
+        "first_name": "Francisco Martín",
+        "middle_name": "",
+        "last_name": "Ayestarán Barandiarán",
+        "birth_date": "1963-02-05",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "230918": {
+        "id": 230918,
+        "name": "Abelardo Fernández Antuña",
+        "short_name": "Abelardo",
+        "first_name": "Abelardo",
+        "middle_name": "",
+        "last_name": "Fernández Antuña",
+        "birth_date": "1970-04-19",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 696,
+        "current_team": {
+            "id": 696,
+            "name": "Deportivo Alavés"
+        }
+    },
+    "116503": {
+        "id": 116503,
+        "name": "Diego Martín Alonso López",
+        "short_name": "D. Alonso",
+        "first_name": "Diego Martín",
+        "middle_name": "",
+        "last_name": "Alonso López",
+        "birth_date": "1975-04-16",
+        "birth_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "passport_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "current_team_id": 15444,
+        "current_team": {
+            "id": 15444,
+            "name": null
+        }
+    },
+    "18987": {
+        "id": 18987,
+        "name": "Pál Dárdai",
+        "short_name": "P. Dárdai",
+        "first_name": "Pál",
+        "middle_name": "",
+        "last_name": "Dárdai",
+        "birth_date": "1976-03-16",
+        "birth_area": {
+            "id": 348,
+            "name": "Hungary",
+            "alpha2code": "HU",
+            "alpha3code": "HUN"
+        },
+        "passport_area": {
+            "id": 348,
+            "name": "Hungary",
+            "alpha2code": "HU",
+            "alpha3code": "HUN"
+        },
+        "current_team_id": 2457,
+        "current_team": {
+            "id": 2457,
+            "name": "Hertha BSC"
+        }
+    },
+    "210700": {
+        "id": 210700,
+        "name": "Rafael Benítez Maudes",
+        "short_name": "Rafael Benítez",
+        "first_name": "Rafael",
+        "middle_name": "",
+        "last_name": "Benítez Maudes",
+        "birth_date": "1960-04-16",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 1613,
+        "current_team": {
+            "id": 1613,
+            "name": "Newcastle United"
+        }
+    },
+    "18572": {
+        "id": 18572,
+        "name": "David Wagner",
+        "short_name": "D. Wagner",
+        "first_name": "David",
+        "middle_name": "",
+        "last_name": "Wagner",
+        "birth_date": "1971-10-19",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 840,
+            "name": "United States",
+            "alpha2code": "US",
+            "alpha3code": "USA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "69952": {
+        "id": 69952,
+        "name": "Ante Čačić",
+        "short_name": "A. Čačić",
+        "first_name": "Ante",
+        "middle_name": "",
+        "last_name": "Čačić",
+        "birth_date": "1953-09-29",
+        "birth_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "86569": {
+        "id": 86569,
+        "name": "Juan Antonio Pizzi Torroja",
+        "short_name": "Pizzi",
+        "first_name": "Juan Antonio",
+        "middle_name": "",
+        "last_name": "Pizzi Torroja",
+        "birth_date": "1968-06-07",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "355598": {
+        "id": 355598,
+        "name": "Imanol Alguacil Barrenetxea",
+        "short_name": "Imanol Alguacil",
+        "first_name": "Imanol",
+        "middle_name": "",
+        "last_name": "Alguacil Barrenetxea",
+        "birth_date": "1971-07-04",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 723,
+        "current_team": {
+            "id": 723,
+            "name": null
+        }
+    },
+    "210513": {
+        "id": 210513,
+        "name": "Patrice Garande",
+        "short_name": "P. Garande",
+        "first_name": "Patrice",
+        "middle_name": "",
+        "last_name": "Garande",
+        "birth_date": "1960-11-27",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "23551": {
+        "id": 23551,
+        "name": "Massimo Rastelli",
+        "short_name": "M. Rastelli",
+        "first_name": "Massimo",
+        "middle_name": "",
+        "last_name": "Rastelli",
+        "birth_date": "1968-12-27",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3235,
+        "current_team": {
+            "id": 3235,
+            "name": null
+        }
+    },
+    "32573": {
+        "id": 32573,
+        "name": "Carlos Augusto Soares da Costa Faria Carvalhal",
+        "short_name": "Carlos Carvalhal",
+        "first_name": "Carlos Augusto",
+        "middle_name": "",
+        "last_name": "Soares da Costa Faria Carvalhal",
+        "birth_date": "1965-12-04",
+        "birth_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "210902": {
+        "id": 210902,
+        "name": "Bernd Storck",
+        "short_name": "B. Storck",
+        "first_name": "Bernd",
+        "middle_name": "",
+        "last_name": "Storck",
+        "birth_date": "1963-01-25",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 5187,
+        "current_team": {
+            "id": 5187,
+            "name": null
+        }
+    },
+    "15824": {
+        "id": 15824,
+        "name": "Ralph Hasenhüttl",
+        "short_name": "R. Hasenhüttl",
+        "first_name": "Ralph",
+        "middle_name": "",
+        "last_name": "Hasenhüttl",
+        "birth_date": "1967-08-09",
+        "birth_area": {
+            "id": 40,
+            "name": "Austria",
+            "alpha2code": "AT",
+            "alpha3code": "AUT"
+        },
+        "passport_area": {
+            "id": 40,
+            "name": "Austria",
+            "alpha2code": "AT",
+            "alpha3code": "AUT"
+        },
+        "current_team_id": 1619,
+        "current_team": {
+            "id": 1619,
+            "name": "Southampton"
+        }
+    },
+    "4258": {
+        "id": 4258,
+        "name": "Francisco Jémez Martín",
+        "short_name": "Paco Jémez",
+        "first_name": "Francisco",
+        "middle_name": "",
+        "last_name": "Jémez Martín",
+        "birth_date": "1970-04-18",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "9454": {
+        "id": 9454,
+        "name": "Gary Megson",
+        "short_name": "G. Megson",
+        "first_name": "Gary",
+        "middle_name": "",
+        "last_name": "Megson",
+        "birth_date": "1959-05-02",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "167037": {
+        "id": 167037,
+        "name": "José  Mel Pérez",
+        "short_name": "Pepe Mel",
+        "first_name": "José ",
+        "middle_name": "",
+        "last_name": "Mel Pérez",
+        "birth_date": "1963-02-28",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 714,
+        "current_team": {
+            "id": 714,
+            "name": "Las Palmas"
+        }
+    },
+    "210121": {
+        "id": 210121,
+        "name": "Marco Giampaolo",
+        "short_name": "M. Giampaolo",
+        "first_name": "Marco",
+        "middle_name": "",
+        "last_name": "Giampaolo",
+        "birth_date": "1967-08-02",
+        "birth_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3164,
+        "current_team": {
+            "id": 3164,
+            "name": "Sampdoria"
+        }
+    },
+    "228386": {
+        "id": 228386,
+        "name": "Christian Titz",
+        "short_name": "C. Titz",
+        "first_name": "Christian",
+        "middle_name": "",
+        "last_name": "Titz",
+        "birth_date": "1971-04-01",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "112633": {
+        "id": 112633,
+        "name": "Juan Carlos Osorio Arbeláez",
+        "short_name": "J. Osorio",
+        "first_name": "Juan Carlos",
+        "middle_name": "",
+        "last_name": "Osorio Arbeláez",
+        "birth_date": "1961-06-08",
+        "birth_area": {
+            "id": 170,
+            "name": "Colombia",
+            "alpha2code": "CO",
+            "alpha3code": "COL"
+        },
+        "passport_area": {
+            "id": 170,
+            "name": "Colombia",
+            "alpha2code": "CO",
+            "alpha3code": "COL"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "246913": {
+        "id": 246913,
+        "name": "Marco Baroni",
+        "short_name": "M. Baroni",
+        "first_name": "Marco",
+        "middle_name": "",
+        "last_name": "Baroni",
+        "birth_date": "1963-09-11",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3254,
+        "current_team": {
+            "id": 3254,
+            "name": null
+        }
+    },
+    "169425": {
+        "id": 169425,
+        "name": "Enrique  Sánchez Flores",
+        "short_name": "Quique Sánchez Flores",
+        "first_name": "Enrique ",
+        "middle_name": "",
+        "last_name": "Sánchez Flores",
+        "birth_date": "1965-02-02",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 9134,
+        "current_team": {
+            "id": 9134,
+            "name": null
+        }
+    },
+    "135542": {
+        "id": 135542,
+        "name": "Marcel Koller",
+        "short_name": "M. Koller",
+        "first_name": "Marcel",
+        "middle_name": "",
+        "last_name": "Koller",
+        "birth_date": "1960-11-11",
+        "birth_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "passport_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "current_team_id": 6407,
+        "current_team": {
+            "id": 6407,
+            "name": null
+        }
+    },
+    "14791": {
+        "id": 14791,
+        "name": "Jürgen Klopp",
+        "short_name": "J. Klopp",
+        "first_name": "Jürgen",
+        "middle_name": "",
+        "last_name": "Klopp",
+        "birth_date": "1967-06-16",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 1612,
+        "current_team": {
+            "id": 1612,
+            "name": "Liverpool"
+        }
+    },
+    "254174": {
+        "id": 254174,
+        "name": "Mauricio Pellegrino",
+        "short_name": "M. Pellegrino",
+        "first_name": "Mauricio",
+        "middle_name": "",
+        "last_name": "Pellegrino",
+        "birth_date": "1971-10-05",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 712,
+        "current_team": {
+            "id": 712,
+            "name": "Leganés"
+        }
+    },
+    "136439": {
+        "id": 136439,
+        "name": "Chris Coleman",
+        "short_name": "C. Coleman",
+        "first_name": "Chris",
+        "middle_name": "",
+        "last_name": "Coleman",
+        "birth_date": "1970-06-10",
+        "birth_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "passport_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "current_team_id": 22275,
+        "current_team": {
+            "id": 22275,
+            "name": null
+        }
+    },
+    "3265": {
+        "id": 3265,
+        "name": "Unai Emery Etxegoien",
+        "short_name": "Unai Emery",
+        "first_name": "Unai",
+        "middle_name": "",
+        "last_name": "Emery Etxegoien",
+        "birth_date": "1971-11-03",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 1609,
+        "current_team": {
+            "id": 1609,
+            "name": "Arsenal"
+        }
+    },
+    "20860": {
+        "id": 20860,
+        "name": "Davide Ballardini",
+        "short_name": "D. Ballardini",
+        "first_name": "Davide",
+        "middle_name": "",
+        "last_name": "Ballardini",
+        "birth_date": "1964-01-06",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "276858": {
+        "id": 276858,
+        "name": "Gareth Southgate",
+        "short_name": "G. Southgate",
+        "first_name": "Gareth",
+        "middle_name": "",
+        "last_name": "Southgate",
+        "birth_date": "1970-09-03",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "26012": {
+        "id": 26012,
+        "name": "Christian Gourcuff",
+        "short_name": "C. Gourcuff",
+        "first_name": "Christian",
+        "middle_name": "",
+        "last_name": "Gourcuff",
+        "birth_date": "1955-04-05",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 16444,
+        "current_team": {
+            "id": 16444,
+            "name": null
+        }
+    },
+    "145007": {
+        "id": 145007,
+        "name": "Andries Jonker",
+        "short_name": "A. Jonker",
+        "first_name": "Andries",
+        "middle_name": "",
+        "last_name": "Jonker",
+        "birth_date": "1962-09-22",
+        "birth_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "passport_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "4054": {
+        "id": 4054,
+        "name": "José Manuel González López",
+        "short_name": "José González",
+        "first_name": "José Manuel",
+        "middle_name": "",
+        "last_name": "González López",
+        "birth_date": "1966-10-14",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "8934": {
+        "id": 8934,
+        "name": "Eddie Howe",
+        "short_name": "E. Howe",
+        "first_name": "Eddie",
+        "middle_name": "",
+        "last_name": "Howe",
+        "birth_date": "1977-11-29",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 1659,
+        "current_team": {
+            "id": 1659,
+            "name": "AFC Bournemouth"
+        }
+    },
+    "210701": {
+        "id": 210701,
+        "name": "Vladimir Petković",
+        "short_name": "V. Petković",
+        "first_name": "Vladimir",
+        "middle_name": "",
+        "last_name": "Petković",
+        "birth_date": "1963-08-15",
+        "birth_area": {
+            "id": 70,
+            "name": "Bosnia-Herzegovina",
+            "alpha2code": "BA",
+            "alpha3code": "BIH"
+        },
+        "passport_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "210254": {
+        "id": 210254,
+        "name": "Fabio Pecchia",
+        "short_name": "F. Pecchia",
+        "first_name": "Fabio",
+        "middle_name": "",
+        "last_name": "Pecchia",
+        "birth_date": "1973-08-24",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 12814,
+        "current_team": {
+            "id": 12814,
+            "name": null
+        }
+    },
+    "28158": {
+        "id": 28158,
+        "name": "José Pinot",
+        "short_name": "J. Pinot",
+        "first_name": "José",
+        "middle_name": "",
+        "last_name": "Pinot",
+        "birth_date": "1965-04-30",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "484354": {
+        "id": 484354,
+        "name": "Óscar Antonio Ramírez Hernández",
+        "short_name": "Ó. Ramírez",
+        "first_name": "Óscar Antonio",
+        "middle_name": "",
+        "last_name": "Ramírez Hernández",
+        "birth_date": "1964-12-08",
+        "birth_area": {
+            "id": 188,
+            "name": "Costa Rica",
+            "alpha2code": "CR",
+            "alpha3code": "CRI"
+        },
+        "passport_area": {
+            "id": 188,
+            "name": "Costa Rica",
+            "alpha2code": "CR",
+            "alpha3code": "CRI"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "367510": {
+        "id": 367510,
+        "name": "Florian Kohfeldt",
+        "short_name": "F. Kohfeldt",
+        "first_name": "Florian",
+        "middle_name": "",
+        "last_name": "Kohfeldt",
+        "birth_date": "1982-10-05",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2443,
+        "current_team": {
+            "id": 2443,
+            "name": "Werder Bremen"
+        }
+    },
+    "261672": {
+        "id": 261672,
+        "name": "Alexander Nouri",
+        "short_name": "A. Nouri",
+        "first_name": "Alexander",
+        "middle_name": "",
+        "last_name": "Nouri",
+        "birth_date": "1979-08-20",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "525079": {
+        "id": 525079,
+        "name": "Cristóbal Parralo Aguilera",
+        "short_name": "Cristóbal",
+        "first_name": "Cristóbal",
+        "middle_name": "",
+        "last_name": "Parralo Aguilera",
+        "birth_date": "1967-08-21",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 741,
+        "current_team": {
+            "id": 741,
+            "name": null
+        }
+    },
+    "3396": {
+        "id": 3396,
+        "name": "Marcelo Alberto Bielsa Caldera",
+        "short_name": "M. Bielsa",
+        "first_name": "Marcelo Alberto",
+        "middle_name": "",
+        "last_name": "Bielsa Caldera",
+        "birth_date": "1955-07-21",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 1630,
+        "current_team": {
+            "id": 1630,
+            "name": null
+        }
+    },
+    "209364": {
+        "id": 209364,
+        "name": "Nabil Maâloul",
+        "short_name": "N. Maâloul",
+        "first_name": "Nabil",
+        "middle_name": "",
+        "last_name": "Maâloul",
+        "birth_date": "1962-07-25",
+        "birth_area": {
+            "id": 788,
+            "name": "Tunisia",
+            "alpha2code": "TN",
+            "alpha3code": "TUN"
+        },
+        "passport_area": {
+            "id": 788,
+            "name": "Tunisia",
+            "alpha2code": "TN",
+            "alpha3code": "TUN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "32637": {
+        "id": 32637,
+        "name": "Fatih Terim",
+        "short_name": "F. Terim",
+        "first_name": "Fatih",
+        "middle_name": "",
+        "last_name": "Terim",
+        "birth_date": "1953-09-04",
+        "birth_area": {
+            "id": 792,
+            "name": "Turkey",
+            "alpha2code": "TR",
+            "alpha3code": "TUR"
+        },
+        "passport_area": {
+            "id": 792,
+            "name": "Turkey",
+            "alpha2code": "TR",
+            "alpha3code": "TUR"
+        },
+        "current_team_id": 4492,
+        "current_team": {
+            "id": 4492,
+            "name": null
+        }
+    },
+    "16837": {
+        "id": 16837,
+        "name": "Alois Schwartz",
+        "short_name": "A. Schwartz",
+        "first_name": "Alois",
+        "middle_name": "",
+        "last_name": "Schwartz",
+        "birth_date": "1967-03-28",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2472,
+        "current_team": {
+            "id": 2472,
+            "name": null
+        }
+    },
+    "122788": {
+        "id": 122788,
+        "name": "Zlatko Dalic",
+        "short_name": "Z. Dalic",
+        "first_name": "Zlatko",
+        "middle_name": "",
+        "last_name": "Dalic",
+        "birth_date": "1966-10-26",
+        "birth_area": {
+            "id": 70,
+            "name": "Bosnia-Herzegovina",
+            "alpha2code": "BA",
+            "alpha3code": "BIH"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "33204": {
+        "id": 33204,
+        "name": "Héctor Raúl Cúper",
+        "short_name": "H. Cúper",
+        "first_name": "Héctor Raúl",
+        "middle_name": "",
+        "last_name": "Cúper",
+        "birth_date": "1955-11-16",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "248800": {
+        "id": 248800,
+        "name": "Mikhail Ivanovich Fomenko",
+        "short_name": "M. Fomenko",
+        "first_name": "Mikhail Ivanovich",
+        "middle_name": "",
+        "last_name": "Fomenko",
+        "birth_date": "1948-09-19",
+        "birth_area": {
+            "id": 804,
+            "name": "Ukraine",
+            "alpha2code": "UA",
+            "alpha3code": "UKR"
+        },
+        "passport_area": {
+            "id": 804,
+            "name": "Ukraine",
+            "alpha2code": "UA",
+            "alpha3code": "UKR"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "94654": {
+        "id": 94654,
+        "name": "Akira Nishino",
+        "short_name": "A. Nishino",
+        "first_name": "Akira",
+        "middle_name": "",
+        "last_name": "Nishino",
+        "birth_date": "1955-04-07",
+        "birth_area": {
+            "id": 392,
+            "name": "Japan",
+            "alpha2code": "JP",
+            "alpha3code": "JPN"
+        },
+        "passport_area": {
+            "id": 392,
+            "name": "Japan",
+            "alpha2code": "JP",
+            "alpha3code": "JPN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "269869": {
+        "id": 269869,
+        "name": "Slaven Bilić",
+        "short_name": "S. Bilić",
+        "first_name": "Slaven",
+        "middle_name": "",
+        "last_name": "Bilić",
+        "birth_date": "1968-09-11",
+        "birth_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "531745": {
+        "id": 531745,
+        "name": "Francisco de Míguel Moreno",
+        "short_name": "Paco",
+        "first_name": "Francisco",
+        "middle_name": "",
+        "last_name": "de Míguel Moreno",
+        "birth_date": "1973-02-19",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 1613,
+        "current_team": {
+            "id": 1613,
+            "name": "Newcastle United"
+        }
+    },
+    "3295": {
+        "id": 3295,
+        "name": "José Mario Felix dos Santos Mourinho",
+        "short_name": "José Mourinho",
+        "first_name": "José Mario Felix",
+        "middle_name": "",
+        "last_name": "dos Santos Mourinho",
+        "birth_date": "1963-01-26",
+        "birth_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "360949": {
+        "id": 360949,
+        "name": "Fernando Da Cruz",
+        "short_name": "F. Da Cruz",
+        "first_name": "Fernando",
+        "middle_name": "",
+        "last_name": "Da Cruz",
+        "birth_date": null,
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "57369": {
+        "id": 57369,
+        "name": "Heimir Hallgrímsson",
+        "short_name": "H. Hallgrímsson",
+        "first_name": "Heimir",
+        "middle_name": "",
+        "last_name": "Hallgrímsson",
+        "birth_date": "1967-06-10",
+        "birth_area": {
+            "id": 352,
+            "name": "Iceland",
+            "alpha2code": "IS",
+            "alpha3code": "ISL"
+        },
+        "passport_area": {
+            "id": 352,
+            "name": "Iceland",
+            "alpha2code": "IS",
+            "alpha3code": "ISL"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "216136": {
+        "id": 216136,
+        "name": "Sabri Lamouchi",
+        "short_name": "S. Lamouchi",
+        "first_name": "Sabri",
+        "middle_name": "",
+        "last_name": "Lamouchi",
+        "birth_date": "1971-11-09",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "270032": {
+        "id": 270032,
+        "name": "Fabio Pecchia",
+        "short_name": "F. Pecchia",
+        "first_name": "Fabio",
+        "middle_name": "",
+        "last_name": "Pecchia",
+        "birth_date": "1973-08-24",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "143326": {
+        "id": 143326,
+        "name": "Aliou Cissé",
+        "short_name": "A. Cissé",
+        "first_name": "Aliou",
+        "middle_name": "",
+        "last_name": "Cissé",
+        "birth_date": "1976-03-24",
+        "birth_area": {
+            "id": 686,
+            "name": "Senegal",
+            "alpha2code": "SN",
+            "alpha3code": "SEN"
+        },
+        "passport_area": {
+            "id": 686,
+            "name": "Senegal",
+            "alpha2code": "SN",
+            "alpha3code": "SEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "25751": {
+        "id": 25751,
+        "name": "Frédéric Hantz",
+        "short_name": "F. Hantz",
+        "first_name": "Frédéric",
+        "middle_name": "",
+        "last_name": "Hantz",
+        "birth_date": "1966-05-30",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "266521": {
+        "id": 266521,
+        "name": "Peter Stöger",
+        "short_name": "P. Stöger",
+        "first_name": "Peter",
+        "middle_name": "",
+        "last_name": "Stöger",
+        "birth_date": "1966-04-11",
+        "birth_area": {
+            "id": 40,
+            "name": "Austria",
+            "alpha2code": "AT",
+            "alpha3code": "AUT"
+        },
+        "passport_area": {
+            "id": 40,
+            "name": "Austria",
+            "alpha2code": "AT",
+            "alpha3code": "AUT"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "228372": {
+        "id": 228372,
+        "name": "Sandro Schwarz",
+        "short_name": "S. Schwarz",
+        "first_name": "Sandro",
+        "middle_name": "",
+        "last_name": "Schwarz",
+        "birth_date": "1978-10-17",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2460,
+        "current_team": {
+            "id": 2460,
+            "name": "Mainz 05"
+        }
+    },
+    "215903": {
+        "id": 215903,
+        "name": "Mickaël Debeve",
+        "short_name": "M. Debeve",
+        "first_name": "Mickaël",
+        "middle_name": "",
+        "last_name": "Debeve",
+        "birth_date": "1970-12-01",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "5298": {
+        "id": 5298,
+        "name": "Enrique Setién Solar",
+        "short_name": "Quique Setién",
+        "first_name": "Enrique",
+        "middle_name": "",
+        "last_name": "Setién Solar",
+        "birth_date": "1958-09-27",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 684,
+        "current_team": {
+            "id": 684,
+            "name": "Real Betis"
+        }
+    },
+    "251201": {
+        "id": 251201,
+        "name": "Niko Kovač",
+        "short_name": "N. Kovač",
+        "first_name": "Niko",
+        "middle_name": "",
+        "last_name": "Kovač",
+        "birth_date": "1971-10-15",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 2444,
+        "current_team": {
+            "id": 2444,
+            "name": "Bayern München"
+        }
+    },
+    "240612": {
+        "id": 240612,
+        "name": "Francisco José López Fernández",
+        "short_name": "Paco López",
+        "first_name": "Francisco José",
+        "middle_name": "",
+        "last_name": "López Fernández",
+        "birth_date": "1967-09-19",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 695,
+        "current_team": {
+            "id": 695,
+            "name": "Levante"
+        }
+    },
+    "8880": {
+        "id": 8880,
+        "name": "Sean Dyche",
+        "short_name": "S. Dyche",
+        "first_name": "Sean",
+        "middle_name": "",
+        "last_name": "Dyche",
+        "birth_date": "1971-06-28",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 1646,
+        "current_team": {
+            "id": 1646,
+            "name": "Burnley"
+        }
+    },
+    "25549": {
+        "id": 25549,
+        "name": "Didier Deschamps",
+        "short_name": "D. Deschamps",
+        "first_name": "Didier",
+        "middle_name": "",
+        "last_name": "Deschamps",
+        "birth_date": "1968-10-15",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 4418,
+        "current_team": {
+            "id": 4418,
+            "name": "France"
+        }
+    },
+    "3500": {
+        "id": 3500,
+        "name": "Javier Calleja Revilla",
+        "short_name": "Javi Calleja",
+        "first_name": "Javier",
+        "middle_name": "",
+        "last_name": "Calleja Revilla",
+        "birth_date": "1978-05-12",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 682,
+        "current_team": {
+            "id": 682,
+            "name": "Villarreal"
+        }
+    },
+    "292863": {
+        "id": 292863,
+        "name": "Mauricio Roberto Pochettino Trossero",
+        "short_name": "M. Pochettino",
+        "first_name": "Mauricio Roberto",
+        "middle_name": "",
+        "last_name": "Pochettino Trossero",
+        "birth_date": "1972-03-02",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 1624,
+        "current_team": {
+            "id": 1624,
+            "name": "Tottenham Hotspur"
+        }
+    },
+    "209010": {
+        "id": 209010,
+        "name": "Claude Puel",
+        "short_name": "C. Puel",
+        "first_name": "Claude",
+        "middle_name": "",
+        "last_name": "Puel",
+        "birth_date": "1961-09-02",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "8357": {
+        "id": 8357,
+        "name": "Roy Hodgson",
+        "short_name": "R. Hodgson",
+        "first_name": "Roy",
+        "middle_name": "",
+        "last_name": "Hodgson",
+        "birth_date": "1947-08-09",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 1628,
+        "current_team": {
+            "id": 1628,
+            "name": "Crystal Palace"
+        }
+    },
+    "266522": {
+        "id": 266522,
+        "name": "Stefan  Ruthenbeck",
+        "short_name": "S. Ruthenbeck",
+        "first_name": "Stefan ",
+        "middle_name": "",
+        "last_name": "Ruthenbeck",
+        "birth_date": "1972-04-19",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 3111,
+        "current_team": {
+            "id": 3111,
+            "name": null
+        }
+    },
+    "220743": {
+        "id": 220743,
+        "name": "Olivier Dall’Oglio",
+        "short_name": "O. Dall’Oglio",
+        "first_name": "Olivier",
+        "middle_name": "",
+        "last_name": "Dall’Oglio",
+        "birth_date": "1964-05-16",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "20508": {
+        "id": 20508,
+        "name": "Claudio Ranieri",
+        "short_name": "C. Ranieri",
+        "first_name": "Claudio",
+        "middle_name": "",
+        "last_name": "Ranieri",
+        "birth_date": "1951-10-20",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3158,
+        "current_team": {
+            "id": 3158,
+            "name": "Roma"
+        }
+    },
+    "25606": {
+        "id": 25606,
+        "name": "Jean Louis Garcia",
+        "short_name": "J. Garcia",
+        "first_name": "Jean Louis",
+        "middle_name": "",
+        "last_name": "Garcia",
+        "birth_date": "1962-09-20",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "210146": {
+        "id": 210146,
+        "name": "Antoine Kombouare",
+        "short_name": "A. Kombouare",
+        "first_name": "Antoine",
+        "middle_name": "",
+        "last_name": "Kombouare",
+        "birth_date": "1963-11-16",
+        "birth_area": {
+            "id": 540,
+            "name": "New Caledonia",
+            "alpha2code": "NC",
+            "alpha3code": "NCL"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3804,
+        "current_team": {
+            "id": 3804,
+            "name": "Dijon"
+        }
+    },
+    "301696": {
+        "id": 301696,
+        "name": "Juan Ramón López Muñiz",
+        "short_name": "Juan Muñiz",
+        "first_name": "Juan Ramón",
+        "middle_name": "",
+        "last_name": "López Muñiz",
+        "birth_date": "1968-11-02",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "25683": {
+        "id": 25683,
+        "name": "Julien Sablé",
+        "short_name": "J. Sablé",
+        "first_name": "Julien",
+        "middle_name": "",
+        "last_name": "Sablé",
+        "birth_date": "1980-09-11",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3782,
+        "current_team": {
+            "id": 3782,
+            "name": "Saint-Étienne"
+        }
+    },
+    "8541": {
+        "id": 8541,
+        "name": "Sam Allardyce",
+        "short_name": "S. Allardyce",
+        "first_name": "Sam",
+        "middle_name": "",
+        "last_name": "Allardyce",
+        "birth_date": "1954-10-19",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "4107": {
+        "id": 4107,
+        "name": "José Bordalás Jiménez",
+        "short_name": "José Bordalás",
+        "first_name": "José",
+        "middle_name": "",
+        "last_name": "Bordalás Jiménez",
+        "birth_date": "1964-03-05",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 698,
+        "current_team": {
+            "id": 698,
+            "name": "Getafe"
+        }
+    },
+    "15005": {
+        "id": 15005,
+        "name": "Lucien Favre",
+        "short_name": "L. Favre",
+        "first_name": "Lucien",
+        "middle_name": "",
+        "last_name": "Favre",
+        "birth_date": "1957-11-02",
+        "birth_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "passport_area": {
+            "id": 756,
+            "name": "Switzerland",
+            "alpha2code": "CH",
+            "alpha3code": "CHE"
+        },
+        "current_team_id": 2447,
+        "current_team": {
+            "id": 2447,
+            "name": "Borussia Dortmund"
+        }
+    },
+    "9092": {
+        "id": 9092,
+        "name": "Gustavo Augusto Poyet Domínguez",
+        "short_name": "G. Poyet",
+        "first_name": "Gustavo Augusto",
+        "middle_name": "",
+        "last_name": "Poyet Domínguez",
+        "birth_date": "1967-11-15",
+        "birth_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "passport_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "82503": {
+        "id": 82503,
+        "name": "Pavel Vrba",
+        "short_name": "P. Vrba",
+        "first_name": "Pavel",
+        "middle_name": "",
+        "last_name": "Vrba",
+        "birth_date": "1963-12-06",
+        "birth_area": {
+            "id": 203,
+            "name": "Czech Republic",
+            "alpha2code": "CZ",
+            "alpha3code": "CZE"
+        },
+        "passport_area": {
+            "id": 203,
+            "name": "Czech Republic",
+            "alpha2code": "CZ",
+            "alpha3code": "CZE"
+        },
+        "current_team_id": 11255,
+        "current_team": {
+            "id": 11255,
+            "name": null
+        }
+    },
+    "287082": {
+        "id": 287082,
+        "name": "Walter Zenga",
+        "short_name": "W. Zenga",
+        "first_name": "Walter",
+        "middle_name": "",
+        "last_name": "Zenga",
+        "birth_date": "1960-04-28",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "134151": {
+        "id": 134151,
+        "name": "Vicente Del Bosque",
+        "short_name": "Del Bosque",
+        "first_name": "Vicente",
+        "middle_name": "",
+        "last_name": "Del Bosque",
+        "birth_date": "1950-12-23",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "136612": {
+        "id": 136612,
+        "name": "Carlos Manuel Brito Leal Queiróz",
+        "short_name": "Carlos Queiroz",
+        "first_name": "Carlos Manuel",
+        "middle_name": "",
+        "last_name": "Brito Leal Queiróz",
+        "birth_date": "1953-03-01",
+        "birth_area": {
+            "id": 508,
+            "name": "Mozambique",
+            "alpha2code": "MZ",
+            "alpha3code": "MOZ"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "333560": {
+        "id": 333560,
+        "name": "Bernd Hollerbach",
+        "short_name": "B. Hollerbach",
+        "first_name": "Bernd",
+        "middle_name": "",
+        "last_name": "Hollerbach",
+        "birth_date": "1969-12-08",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "333641": {
+        "id": 333641,
+        "name": "Fernando  Ruiz Hierro",
+        "short_name": "Hierro",
+        "first_name": "Fernando ",
+        "middle_name": "",
+        "last_name": "Ruiz Hierro",
+        "birth_date": "1968-03-23",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "21155": {
+        "id": 21155,
+        "name": "Walter Mazzarri",
+        "short_name": "W. Mazzarri",
+        "first_name": "Walter",
+        "middle_name": "",
+        "last_name": "Mazzarri",
+        "birth_date": "1961-10-01",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3185,
+        "current_team": {
+            "id": 3185,
+            "name": "Torino"
+        }
+    },
+    "296896": {
+        "id": 296896,
+        "name": "Manuel Baum",
+        "short_name": "M. Baum",
+        "first_name": "Manuel",
+        "middle_name": "",
+        "last_name": "Baum",
+        "birth_date": "1979-08-30",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "89543": {
+        "id": 89543,
+        "name": "Jorge Luis Sampaoli Moya",
+        "short_name": "J. Sampaoli",
+        "first_name": "Jorge Luis",
+        "middle_name": "",
+        "last_name": "Sampaoli Moya",
+        "birth_date": "1960-03-13",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 5655,
+        "current_team": {
+            "id": 5655,
+            "name": null
+        }
+    },
+    "99428": {
+        "id": 99428,
+        "name": "Adam Nawałka",
+        "short_name": "A. Nawałka",
+        "first_name": "Adam",
+        "middle_name": "",
+        "last_name": "Nawałka",
+        "birth_date": "1957-10-23",
+        "birth_area": {
+            "id": 616,
+            "name": "Poland",
+            "alpha2code": "PL",
+            "alpha3code": "POL"
+        },
+        "passport_area": {
+            "id": 616,
+            "name": "Poland",
+            "alpha2code": "PL",
+            "alpha3code": "POL"
+        },
+        "current_team_id": 13510,
+        "current_team": {
+            "id": 13510,
+            "name": null
+        }
+    },
+    "25926": {
+        "id": 25926,
+        "name": "Jocelyn Gourvennec",
+        "short_name": "J. Gourvennec",
+        "first_name": "Jocelyn",
+        "middle_name": "",
+        "last_name": "Gourvennec",
+        "birth_date": "1972-03-22",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3785,
+        "current_team": {
+            "id": 3785,
+            "name": "Guingamp"
+        }
+    },
+    "107408": {
+        "id": 107408,
+        "name": "Tae-Yong Shin",
+        "short_name": "Tae-Yong Shin",
+        "first_name": "Tae-Yong",
+        "middle_name": "",
+        "last_name": "Shin",
+        "birth_date": "1970-10-11",
+        "birth_area": {
+            "id": 410,
+            "name": "Korea Republic",
+            "alpha2code": "KR",
+            "alpha3code": "KOR"
+        },
+        "passport_area": {
+            "id": 410,
+            "name": "Korea Republic",
+            "alpha2code": "KR",
+            "alpha3code": "KOR"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "149026": {
+        "id": 149026,
+        "name": "Tony Pulis",
+        "short_name": "T. Pulis",
+        "first_name": "Tony",
+        "middle_name": "",
+        "last_name": "Pulis",
+        "birth_date": "1958-01-16",
+        "birth_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "passport_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "current_team_id": 1620,
+        "current_team": {
+            "id": 1620,
+            "name": null
+        }
+    },
+    "272299": {
+        "id": 272299,
+        "name": "Julian Nagelsmann",
+        "short_name": "J. Nagelsmann",
+        "first_name": "Julian",
+        "middle_name": "",
+        "last_name": "Nagelsmann",
+        "birth_date": "1987-07-23",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2482,
+        "current_team": {
+            "id": 2482,
+            "name": "Hoffenheim"
+        }
+    },
+    "268775": {
+        "id": 268775,
+        "name": "Frank de Boer",
+        "short_name": "F. de Boer",
+        "first_name": "Frank",
+        "middle_name": "",
+        "last_name": "de Boer",
+        "birth_date": "1970-05-15",
+        "birth_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "passport_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "current_team_id": 58165,
+        "current_team": {
+            "id": 58165,
+            "name": null
+        }
+    },
+    "140684": {
+        "id": 140684,
+        "name": "Hervé Renard",
+        "short_name": "H. Renard",
+        "first_name": "Hervé",
+        "middle_name": "",
+        "last_name": "Renard",
+        "birth_date": "1968-09-30",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "537833": {
+        "id": 537833,
+        "name": "Francisco Ortiz Rivas",
+        "short_name": "Paquito Ortiz",
+        "first_name": "Francisco",
+        "middle_name": "",
+        "last_name": "Ortiz Rivas",
+        "birth_date": "1969-08-12",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 714,
+        "current_team": {
+            "id": 714,
+            "name": "Las Palmas"
+        }
+    },
+    "20481": {
+        "id": 20481,
+        "name": "Roberto Donadoni",
+        "short_name": "R. Donadoni",
+        "first_name": "Roberto",
+        "middle_name": "",
+        "last_name": "Donadoni",
+        "birth_date": "1963-09-09",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "20747": {
+        "id": 20747,
+        "name": "Massimo Oddo",
+        "short_name": "M. Oddo",
+        "first_name": "Massimo",
+        "middle_name": "",
+        "last_name": "Oddo",
+        "birth_date": "1976-06-14",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "275283": {
+        "id": 275283,
+        "name": "Zinédine Zidane",
+        "short_name": "Z. Zidane",
+        "first_name": "Zinédine",
+        "middle_name": "",
+        "last_name": "Zidane",
+        "birth_date": "1972-06-23",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 675,
+        "current_team": {
+            "id": 675,
+            "name": "Real Madrid"
+        }
+    },
+    "19925": {
+        "id": 19925,
+        "name": "André Breitenreiter",
+        "short_name": "A. Breitenreiter",
+        "first_name": "André",
+        "middle_name": "",
+        "last_name": "Breitenreiter",
+        "birth_date": "1973-10-02",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "360105": {
+        "id": 360105,
+        "name": "Anghel Iordănescu",
+        "short_name": "A. Iordănescu",
+        "first_name": "Anghel",
+        "middle_name": "",
+        "last_name": "Iordănescu",
+        "birth_date": "1950-05-04",
+        "birth_area": {
+            "id": 642,
+            "name": "Romania",
+            "alpha2code": "RO",
+            "alpha3code": "ROU"
+        },
+        "passport_area": {
+            "id": 642,
+            "name": "Romania",
+            "alpha2code": "RO",
+            "alpha3code": "ROU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "268779": {
+        "id": 268779,
+        "name": "Ronald Koeman",
+        "short_name": "R. Koeman",
+        "first_name": "Ronald",
+        "middle_name": "",
+        "last_name": "Koeman",
+        "birth_date": "1963-03-21",
+        "birth_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "passport_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "101547": {
+        "id": 101547,
+        "name": "Luciano Spalletti",
+        "short_name": "L. Spalletti",
+        "first_name": "Luciano",
+        "middle_name": "",
+        "last_name": "Spalletti",
+        "birth_date": "1959-03-07",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3161,
+        "current_team": {
+            "id": 3161,
+            "name": "Internazionale"
+        }
+    },
+    "8235": {
+        "id": 8235,
+        "name": "David  Moyes",
+        "short_name": "D. Moyes",
+        "first_name": "David ",
+        "middle_name": "",
+        "last_name": "Moyes",
+        "birth_date": "1963-04-25",
+        "birth_area": {
+            "id": 1002,
+            "name": "Scotland",
+            "alpha2code": "SC",
+            "alpha3code": "XSC"
+        },
+        "passport_area": {
+            "id": 1002,
+            "name": "Scotland",
+            "alpha2code": "SC",
+            "alpha3code": "XSC"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "9054": {
+        "id": 9054,
+        "name": "Mark Hughes",
+        "short_name": "M. Hughes",
+        "first_name": "Mark",
+        "middle_name": "",
+        "last_name": "Hughes",
+        "birth_date": "1963-11-01",
+        "birth_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "passport_area": {
+            "id": 1013,
+            "name": "Wales",
+            "alpha2code": "WA",
+            "alpha3code": "XWA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "4784": {
+        "id": 4784,
+        "name": "Eusebio Sacristán Mena",
+        "short_name": "Eusebio Sacristán",
+        "first_name": "Eusebio",
+        "middle_name": "",
+        "last_name": "Sacristán Mena",
+        "birth_date": "1964-04-13",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 756,
+        "current_team": {
+            "id": 756,
+            "name": "Girona"
+        }
+    },
+    "8214": {
+        "id": 8214,
+        "name": "Michael  Appleton",
+        "short_name": "M. Appleton",
+        "first_name": "Michael ",
+        "middle_name": "",
+        "last_name": "Appleton",
+        "birth_date": "1975-12-04",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 8514,
+        "current_team": {
+            "id": 8514,
+            "name": null
+        }
+    },
+    "90948": {
+        "id": 90948,
+        "name": "Hernán Darío Gómez Jaramillo",
+        "short_name": "H. Gómez",
+        "first_name": "Hernán Darío",
+        "middle_name": "",
+        "last_name": "Gómez Jaramillo",
+        "birth_date": "1956-02-03",
+        "birth_area": {
+            "id": 170,
+            "name": "Colombia",
+            "alpha2code": "CO",
+            "alpha3code": "COL"
+        },
+        "passport_area": {
+            "id": 170,
+            "name": "Colombia",
+            "alpha2code": "CO",
+            "alpha3code": "COL"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "434992": {
+        "id": 434992,
+        "name": "David Unsworth",
+        "short_name": "D. Unsworth",
+        "first_name": "David",
+        "middle_name": "",
+        "last_name": "Unsworth",
+        "birth_date": "1973-10-16",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 39800,
+        "current_team": {
+            "id": 39800,
+            "name": null
+        }
+    },
+    "211238": {
+        "id": 211238,
+        "name": "Bruno Génésio",
+        "short_name": "B. Génésio",
+        "first_name": "Bruno",
+        "middle_name": "",
+        "last_name": "Génésio",
+        "birth_date": "1966-09-01",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3766,
+        "current_team": {
+            "id": 3766,
+            "name": "Olympique Lyonnais"
+        }
+    },
+    "26272": {
+        "id": 26272,
+        "name": "Philippe Hinschberger",
+        "short_name": "P. Hinschberger",
+        "first_name": "Philippe",
+        "middle_name": "",
+        "last_name": "Hinschberger",
+        "birth_date": "1959-11-19",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3798,
+        "current_team": {
+            "id": 3798,
+            "name": null
+        }
+    },
+    "3630": {
+        "id": 3630,
+        "name": "Joaquín  de Jesús Caparrós Camino",
+        "short_name": "Joaquín Caparrós",
+        "first_name": "Joaquín ",
+        "middle_name": "",
+        "last_name": "de Jesús Caparrós Camino",
+        "birth_date": "1955-10-13",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "54577": {
+        "id": 54577,
+        "name": "Åge Fridtjof Hareide",
+        "short_name": "Å. Hareide",
+        "first_name": "Åge Fridtjof",
+        "middle_name": "",
+        "last_name": "Hareide",
+        "birth_date": "1953-09-23",
+        "birth_area": {
+            "id": 578,
+            "name": "Norway",
+            "alpha2code": "NO",
+            "alpha3code": "NOR"
+        },
+        "passport_area": {
+            "id": 578,
+            "name": "Norway",
+            "alpha2code": "NO",
+            "alpha3code": "NOR"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "546966": {
+        "id": 546966,
+        "name": "Mladen Krstajić",
+        "short_name": "M. Krstajić",
+        "first_name": "Mladen",
+        "middle_name": "",
+        "last_name": "Krstajić",
+        "birth_date": "1974-03-04",
+        "birth_area": {
+            "id": 70,
+            "name": "Bosnia-Herzegovina",
+            "alpha2code": "BA",
+            "alpha3code": "BIH"
+        },
+        "passport_area": {
+            "id": 688,
+            "name": "Serbia",
+            "alpha2code": "RS",
+            "alpha3code": "SRB"
+        },
+        "current_team_id": 17322,
+        "current_team": {
+            "id": 17322,
+            "name": "Serbia"
+        }
+    },
+    "134976": {
+        "id": 134976,
+        "name": "Erik Hamrén",
+        "short_name": "E. Hamrén",
+        "first_name": "Erik",
+        "middle_name": "",
+        "last_name": "Hamrén",
+        "birth_date": "1957-06-27",
+        "birth_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "passport_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "134365": {
+        "id": 134365,
+        "name": "Joachim Löw",
+        "short_name": "J. Löw",
+        "first_name": "Joachim",
+        "middle_name": "",
+        "last_name": "Löw",
+        "birth_date": "1960-02-03",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 3148,
+        "current_team": {
+            "id": 3148,
+            "name": "Germany"
+        }
+    },
+    "210116": {
+        "id": 210116,
+        "name": "Gian Piero Gasperini",
+        "short_name": "G. Gasperini",
+        "first_name": "Gian Piero",
+        "middle_name": "",
+        "last_name": "Gasperini",
+        "birth_date": "1958-01-26",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3172,
+        "current_team": {
+            "id": 3172,
+            "name": "Atalanta"
+        }
+    },
+    "25842": {
+        "id": 25842,
+        "name": "Christophe Galtier",
+        "short_name": "C. Galtier",
+        "first_name": "Christophe",
+        "middle_name": "",
+        "last_name": "Galtier",
+        "birth_date": "1966-08-28",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3776,
+        "current_team": {
+            "id": 3776,
+            "name": "Lille"
+        }
+    },
+    "3427": {
+        "id": 3427,
+        "name": "Diego Pablo Simeone",
+        "short_name": "D. Simeone",
+        "first_name": "Diego Pablo",
+        "middle_name": "",
+        "last_name": "Simeone",
+        "birth_date": "1970-04-28",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 679,
+        "current_team": {
+            "id": 679,
+            "name": "Atlético Madrid"
+        }
+    },
+    "190909": {
+        "id": 190909,
+        "name": "Willy Sagnol",
+        "short_name": "W. Sagnol",
+        "first_name": "Willy",
+        "middle_name": "",
+        "last_name": "Sagnol",
+        "birth_date": "1977-03-18",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "139142": {
+        "id": 139142,
+        "name": "Óscar Washington Tabárez Silva",
+        "short_name": "Ó. Tabárez",
+        "first_name": "Óscar Washington",
+        "middle_name": "",
+        "last_name": "Tabárez Silva",
+        "birth_date": "1947-03-03",
+        "birth_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "passport_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "447924": {
+        "id": 447924,
+        "name": "Domenico Tedesco",
+        "short_name": "D. Tedesco",
+        "first_name": "Domenico",
+        "middle_name": "",
+        "last_name": "Tedesco",
+        "birth_date": "1985-09-12",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "275291": {
+        "id": 275291,
+        "name": "Juan Rubén Uría Corral",
+        "short_name": "Rubén Uría",
+        "first_name": "Juan Rubén",
+        "middle_name": "",
+        "last_name": "Uría Corral",
+        "birth_date": "1968-01-30",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "381291": {
+        "id": 381291,
+        "name": "Paul Clement",
+        "short_name": "P. Clement",
+        "first_name": "Paul",
+        "middle_name": "",
+        "last_name": "Clement",
+        "birth_date": "1972-01-08",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "136636": {
+        "id": 136636,
+        "name": "Michael O'Neill",
+        "short_name": "M. O'Neill",
+        "first_name": "Michael",
+        "middle_name": "",
+        "last_name": "O'Neill",
+        "birth_date": "1969-07-05",
+        "birth_area": {
+            "id": 1014,
+            "name": "Northern Ireland",
+            "alpha2code": "NI",
+            "alpha3code": "XNI"
+        },
+        "passport_area": {
+            "id": 1014,
+            "name": "Northern Ireland",
+            "alpha2code": "NI",
+            "alpha3code": "XNI"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "167044": {
+        "id": 167044,
+        "name": "Pablo Javier Machín Díez",
+        "short_name": "Pablo Machín",
+        "first_name": "Pablo Javier",
+        "middle_name": "",
+        "last_name": "Machín Díez",
+        "birth_date": "1975-04-07",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "137379": {
+        "id": 137379,
+        "name": "José Néstor Pekerman",
+        "short_name": "J. Pekerman",
+        "first_name": "José Néstor",
+        "middle_name": "",
+        "last_name": "Pekerman",
+        "birth_date": "1949-09-03",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "83888": {
+        "id": 83888,
+        "name": "Roberto De Zerbi",
+        "short_name": "R. De Zerbi",
+        "first_name": "Roberto",
+        "middle_name": "",
+        "last_name": "De Zerbi",
+        "birth_date": "1979-06-06",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3315,
+        "current_team": {
+            "id": 3315,
+            "name": "Sassuolo"
+        }
+    },
+    "210120": {
+        "id": 210120,
+        "name": "Siniša Mihajlović",
+        "short_name": "S. Mihajlović",
+        "first_name": "Siniša",
+        "middle_name": "",
+        "last_name": "Mihajlović",
+        "birth_date": "1969-02-20",
+        "birth_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "passport_area": {
+            "id": 688,
+            "name": "Serbia",
+            "alpha2code": "RS",
+            "alpha3code": "SRB"
+        },
+        "current_team_id": 3166,
+        "current_team": {
+            "id": 3166,
+            "name": "Bologna"
+        }
+    },
+    "21603": {
+        "id": 21603,
+        "name": "Rolando Maran",
+        "short_name": "R. Maran",
+        "first_name": "Rolando",
+        "middle_name": "",
+        "last_name": "Maran",
+        "birth_date": "1963-07-14",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3173,
+        "current_team": {
+            "id": 3173,
+            "name": "Cagliari"
+        }
+    },
+    "93112": {
+        "id": 93112,
+        "name": "Javier Gracia Carlos",
+        "short_name": "Javi Gracia",
+        "first_name": "Javier",
+        "middle_name": "",
+        "last_name": "Gracia Carlos",
+        "birth_date": "1970-05-01",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 1644,
+        "current_team": {
+            "id": 1644,
+            "name": "Watford"
+        }
+    },
+    "149135": {
+        "id": 149135,
+        "name": "Thierry Laurey",
+        "short_name": "T. Laurey",
+        "first_name": "Thierry",
+        "middle_name": "",
+        "last_name": "Laurey",
+        "birth_date": "1964-02-14",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3779,
+        "current_team": {
+            "id": 3779,
+            "name": "Strasbourg"
+        }
+    },
+    "391523": {
+        "id": 391523,
+        "name": "Hannes Wolf",
+        "short_name": "H. Wolf",
+        "first_name": "Hannes",
+        "middle_name": "",
+        "last_name": "Wolf",
+        "birth_date": "1981-04-15",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2450,
+        "current_team": {
+            "id": 2450,
+            "name": "Hamburger SV"
+        }
+    },
+    "5149": {
+        "id": 5149,
+        "name": "Manuel Márquez Roca",
+        "short_name": "Manolo Márquez",
+        "first_name": "Manuel",
+        "middle_name": "",
+        "last_name": "Márquez Roca",
+        "birth_date": "1968-09-07",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "261661": {
+        "id": 261661,
+        "name": "Christian Bucchi",
+        "short_name": "C. Bucchi",
+        "first_name": "Christian",
+        "middle_name": "",
+        "last_name": "Bucchi",
+        "birth_date": "1977-02-13",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3219,
+        "current_team": {
+            "id": 3219,
+            "name": "Benevento"
+        }
+    },
+    "269087": {
+        "id": 269087,
+        "name": "Carlo Ancelotti",
+        "short_name": "C. Ancelotti",
+        "first_name": "Carlo",
+        "middle_name": "",
+        "last_name": "Ancelotti",
+        "birth_date": "1959-06-10",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3187,
+        "current_team": {
+            "id": 3187,
+            "name": "Napoli"
+        }
+    },
+    "444778": {
+        "id": 444778,
+        "name": "David Gallego Rodríguez",
+        "short_name": "David Gallego",
+        "first_name": "David",
+        "middle_name": "",
+        "last_name": "Gallego Rodríguez",
+        "birth_date": "1972-01-26",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 763,
+        "current_team": {
+            "id": 763,
+            "name": null
+        }
+    },
+    "228969": {
+        "id": 228969,
+        "name": "Pascal Dupraz",
+        "short_name": "P. Dupraz",
+        "first_name": "Pascal",
+        "middle_name": "",
+        "last_name": "Dupraz",
+        "birth_date": "1962-09-19",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "292972": {
+        "id": 292972,
+        "name": "José Ángel Ziganda Lacunza",
+        "short_name": "José Ángel Ziganda",
+        "first_name": "José Ángel",
+        "middle_name": "",
+        "last_name": "Ziganda Lacunza",
+        "birth_date": "1966-10-01",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "267136": {
+        "id": 267136,
+        "name": "Josep  Guardiola i Sala",
+        "short_name": "Guardiola",
+        "first_name": "Josep ",
+        "middle_name": "",
+        "last_name": "Guardiola i Sala",
+        "birth_date": "1971-01-18",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 1625,
+        "current_team": {
+            "id": 1625,
+            "name": "Manchester City"
+        }
+    },
+    "272970": {
+        "id": 272970,
+        "name": "Lorenzo D'Anna",
+        "short_name": "L. D'Anna",
+        "first_name": "Lorenzo",
+        "middle_name": "",
+        "last_name": "D'Anna",
+        "birth_date": "1972-01-29",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "8512": {
+        "id": 8512,
+        "name": "Martin O'Neill",
+        "short_name": "M. O'Neill",
+        "first_name": "Martin",
+        "middle_name": "",
+        "last_name": "O'Neill",
+        "birth_date": "1952-03-01",
+        "birth_area": {
+            "id": 1014,
+            "name": "Northern Ireland",
+            "alpha2code": "NI",
+            "alpha3code": "XNI"
+        },
+        "passport_area": {
+            "id": 1014,
+            "name": "Northern Ireland",
+            "alpha2code": "NI",
+            "alpha3code": "XNI"
+        },
+        "current_team_id": 1642,
+        "current_team": {
+            "id": 1642,
+            "name": null
+        }
+    },
+    "264893": {
+        "id": 264893,
+        "name": "Stanislav Salamovich Cherchesov",
+        "short_name": "S. Cherchesov",
+        "first_name": "Stanislav Salamovich",
+        "middle_name": "",
+        "last_name": "Cherchesov",
+        "birth_date": "1963-09-02",
+        "birth_area": {
+            "id": 643,
+            "name": "Russia",
+            "alpha2code": "RU",
+            "alpha3code": "RUS"
+        },
+        "passport_area": {
+            "id": 643,
+            "name": "Russia",
+            "alpha2code": "RU",
+            "alpha3code": "RUS"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "134090": {
+        "id": 134090,
+        "name": "Bert van Marwijk",
+        "short_name": "B. van Marwijk",
+        "first_name": "Bert",
+        "middle_name": "",
+        "last_name": "van Marwijk",
+        "birth_date": "1952-05-19",
+        "birth_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "passport_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "14977": {
+        "id": 14977,
+        "name": "Christian Streich",
+        "short_name": "C. Streich",
+        "first_name": "Christian",
+        "middle_name": "",
+        "last_name": "Streich",
+        "birth_date": "1965-06-11",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 2453,
+        "current_team": {
+            "id": 2453,
+            "name": "Freiburg"
+        }
+    },
+    "71037": {
+        "id": 71037,
+        "name": "Marco Alexandre Saraiva da Silva",
+        "short_name": "Marco Silva",
+        "first_name": "Marco Alexandre",
+        "middle_name": "",
+        "last_name": "Saraiva da Silva",
+        "birth_date": "1977-07-12",
+        "birth_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 1623,
+        "current_team": {
+            "id": 1623,
+            "name": "Everton"
+        }
+    },
+    "8605": {
+        "id": 8605,
+        "name": "Roberto Martínez Montoliú",
+        "short_name": "Roberto Martínez",
+        "first_name": "Roberto",
+        "middle_name": "",
+        "last_name": "Martínez Montoliú",
+        "birth_date": "1973-07-13",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "8329": {
+        "id": 8329,
+        "name": "Paul  Lambert",
+        "short_name": "P. Lambert",
+        "first_name": "Paul ",
+        "middle_name": "",
+        "last_name": "Lambert",
+        "birth_date": "1969-08-07",
+        "birth_area": {
+            "id": 1002,
+            "name": "Scotland",
+            "alpha2code": "SC",
+            "alpha3code": "XSC"
+        },
+        "passport_area": {
+            "id": 1002,
+            "name": "Scotland",
+            "alpha2code": "SC",
+            "alpha3code": "XSC"
+        },
+        "current_team_id": 1634,
+        "current_team": {
+            "id": 1634,
+            "name": null
+        }
+    },
+    "70160": {
+        "id": 70160,
+        "name": "José Leonardo Nunes Alves Sousa Jardim",
+        "short_name": "Leonardo Jardim",
+        "first_name": "José Leonardo",
+        "middle_name": "",
+        "last_name": "Nunes Alves Sousa Jardim",
+        "birth_date": "1974-08-01",
+        "birth_area": {
+            "id": 862,
+            "name": "Venezuela",
+            "alpha2code": "VE",
+            "alpha3code": "VEN"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 19830,
+        "current_team": {
+            "id": 19830,
+            "name": "Monaco"
+        }
+    },
+    "333782": {
+        "id": 333782,
+        "name": "Craig Shakespeare",
+        "short_name": "C. Shakespeare",
+        "first_name": "Craig",
+        "middle_name": "",
+        "last_name": "Shakespeare",
+        "birth_date": "1963-10-26",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "210119": {
+        "id": 210119,
+        "name": "Eusebio Di Francesco",
+        "short_name": "E. Di Francesco",
+        "first_name": "Eusebio",
+        "middle_name": "",
+        "last_name": "Di Francesco",
+        "birth_date": "1969-09-08",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "101575": {
+        "id": 101575,
+        "name": "Leonid Slutsky",
+        "short_name": "L. Slutsky",
+        "first_name": "Leonid",
+        "middle_name": "",
+        "last_name": "Slutsky",
+        "birth_date": "1971-05-04",
+        "birth_area": {
+            "id": 643,
+            "name": "Russia",
+            "alpha2code": "RU",
+            "alpha3code": "RUS"
+        },
+        "passport_area": {
+            "id": 643,
+            "name": "Russia",
+            "alpha2code": "RU",
+            "alpha3code": "RUS"
+        },
+        "current_team_id": 24,
+        "current_team": {
+            "id": 24,
+            "name": null
+        }
+    },
+    "26243": {
+        "id": 26243,
+        "name": "Stéphane Moulin",
+        "short_name": "S. Moulin",
+        "first_name": "Stéphane",
+        "middle_name": "",
+        "last_name": "Moulin",
+        "birth_date": "1967-08-04",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3799,
+        "current_team": {
+            "id": 3799,
+            "name": "Angers"
+        }
+    },
+    "251044": {
+        "id": 251044,
+        "name": "Luis Diego López Breijo",
+        "short_name": "D. López",
+        "first_name": "Luis Diego",
+        "middle_name": "",
+        "last_name": "López Breijo",
+        "birth_date": "1974-08-22",
+        "birth_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "passport_area": {
+            "id": 858,
+            "name": "Uruguay",
+            "alpha2code": "UY",
+            "alpha3code": "URY"
+        },
+        "current_team_id": 15633,
+        "current_team": {
+            "id": 15633,
+            "name": null
+        }
+    },
+    "20665": {
+        "id": 20665,
+        "name": "Stefano Pioli",
+        "short_name": "S. Pioli",
+        "first_name": "Stefano",
+        "middle_name": "",
+        "last_name": "Pioli",
+        "birth_date": "1965-10-20",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "51239": {
+        "id": 51239,
+        "name": "Janne Andersson",
+        "short_name": "J. Andersson",
+        "first_name": "Janne",
+        "middle_name": "",
+        "last_name": "Andersson",
+        "birth_date": "1962-09-29",
+        "birth_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "passport_area": {
+            "id": 752,
+            "name": "Sweden",
+            "alpha2code": "SE",
+            "alpha3code": "SWE"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "40532": {
+        "id": 40532,
+        "name": "Adenor Leonardo Bacchi",
+        "short_name": "Tite",
+        "first_name": "Adenor Leonardo",
+        "middle_name": "",
+        "last_name": "Bacchi",
+        "birth_date": "1961-05-25",
+        "birth_area": {
+            "id": 76,
+            "name": "Brazil",
+            "alpha2code": "BR",
+            "alpha3code": "BRA"
+        },
+        "passport_area": {
+            "id": 76,
+            "name": "Brazil",
+            "alpha2code": "BR",
+            "alpha3code": "BRA"
+        },
+        "current_team_id": 6380,
+        "current_team": {
+            "id": 6380,
+            "name": "Brazil"
+        }
+    },
+    "638": {
+        "id": 638,
+        "name": "Peter Bosz",
+        "short_name": "P. Bosz",
+        "first_name": "Peter",
+        "middle_name": "",
+        "last_name": "Bosz",
+        "birth_date": "1963-11-21",
+        "birth_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "passport_area": {
+            "id": 528,
+            "name": "Netherlands",
+            "alpha2code": "NL",
+            "alpha3code": "NLD"
+        },
+        "current_team_id": 2446,
+        "current_team": {
+            "id": 2446,
+            "name": "Bayer Leverkusen"
+        }
+    },
+    "270285": {
+        "id": 270285,
+        "name": "Jean-Louis Gasset",
+        "short_name": "J. Gasset",
+        "first_name": "Jean-Louis",
+        "middle_name": "",
+        "last_name": "Gasset",
+        "birth_date": "1953-12-09",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 3782,
+        "current_team": {
+            "id": 3782,
+            "name": "Saint-Étienne"
+        }
+    },
+    "117648": {
+        "id": 117648,
+        "name": "Luis Francisco Zubeldía",
+        "short_name": "L. Zubeldía",
+        "first_name": "Luis Francisco",
+        "middle_name": "",
+        "last_name": "Zubeldía",
+        "birth_date": "1981-01-13",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "21414": {
+        "id": 21414,
+        "name": "Davide Nicola",
+        "short_name": "D. Nicola",
+        "first_name": "Davide",
+        "middle_name": "",
+        "last_name": "Nicola",
+        "birth_date": "1973-03-05",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "5326": {
+        "id": 5326,
+        "name": "Asier Garitano Aguirrezábal",
+        "short_name": "Asier Garitano",
+        "first_name": "Asier",
+        "middle_name": "",
+        "last_name": "Garitano Aguirrezábal",
+        "birth_date": "1969-12-06",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "357389": {
+        "id": 357389,
+        "name": "Leonardo Semplici",
+        "short_name": "L. Semplici",
+        "first_name": "Leonardo",
+        "middle_name": "",
+        "last_name": "Semplici",
+        "birth_date": "1967-07-18",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3204,
+        "current_team": {
+            "id": 3204,
+            "name": "SPAL"
+        }
+    },
+    "218066": {
+        "id": 218066,
+        "name": "Óscar García Junyent",
+        "short_name": "Óscar García",
+        "first_name": "Óscar",
+        "middle_name": "",
+        "last_name": "García Junyent",
+        "birth_date": "1973-04-26",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "198390": {
+        "id": 198390,
+        "name": "Ivan Juric",
+        "short_name": "I. Juric",
+        "first_name": "Ivan",
+        "middle_name": "",
+        "last_name": "Juric",
+        "birth_date": "1975-08-25",
+        "birth_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "8093": {
+        "id": 8093,
+        "name": "Chris Hughton",
+        "short_name": "C. Hughton",
+        "first_name": "Chris",
+        "middle_name": "",
+        "last_name": "Hughton",
+        "birth_date": "1958-12-11",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 372,
+            "name": "Ireland Republic",
+            "alpha2code": "IE",
+            "alpha3code": "IRL"
+        },
+        "current_team_id": 1651,
+        "current_team": {
+            "id": 1651,
+            "name": "Brighton & Hove Albion"
+        }
+    },
+    "137521": {
+        "id": 137521,
+        "name": "Fernando Manuel Fernandes da Costa Santos",
+        "short_name": "Fernando Santos",
+        "first_name": "Fernando Manuel",
+        "middle_name": "",
+        "last_name": "Fernandes da Costa Santos",
+        "birth_date": "1954-10-19",
+        "birth_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "passport_area": {
+            "id": 620,
+            "name": "Portugal",
+            "alpha2code": "PT",
+            "alpha3code": "PRT"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "90162": {
+        "id": 90162,
+        "name": "Manuel Eduardo Berizzo",
+        "short_name": "E. Berizzo",
+        "first_name": "Manuel Eduardo",
+        "middle_name": "",
+        "last_name": "Berizzo",
+        "birth_date": "1969-11-13",
+        "birth_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "passport_area": {
+            "id": 32,
+            "name": "Argentina",
+            "alpha2code": "AR",
+            "alpha3code": "ARG"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "268998": {
+        "id": 268998,
+        "name": "Jan Kozák",
+        "short_name": "J. Kozák",
+        "first_name": "Jan",
+        "middle_name": "",
+        "last_name": "Kozák",
+        "birth_date": "1954-04-17",
+        "birth_area": {
+            "id": 705,
+            "name": "Slovenia",
+            "alpha2code": "SI",
+            "alpha3code": "SVN"
+        },
+        "passport_area": {
+            "id": 703,
+            "name": "Slovakia",
+            "alpha2code": "SK",
+            "alpha3code": "SVK"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "337062": {
+        "id": 337062,
+        "name": "Javier Antonio Cabello Rubio",
+        "short_name": "Javier Cabello",
+        "first_name": "Javier Antonio",
+        "middle_name": "",
+        "last_name": "Cabello Rubio",
+        "birth_date": "1974-07-20",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "420376": {
+        "id": 420376,
+        "name": "André Hofschneider",
+        "short_name": "A. Hofschneider",
+        "first_name": "André",
+        "middle_name": "",
+        "last_name": "Hofschneider",
+        "birth_date": "1970-06-10",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "267555": {
+        "id": 267555,
+        "name": "Igor Tudor",
+        "short_name": "I. Tudor",
+        "first_name": "Igor",
+        "middle_name": "",
+        "last_name": "Tudor",
+        "birth_date": "1978-04-16",
+        "birth_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "passport_area": {
+            "id": 191,
+            "name": "Croatia",
+            "alpha2code": "HR",
+            "alpha3code": "HRV"
+        },
+        "current_team_id": 3163,
+        "current_team": {
+            "id": 3163,
+            "name": "Udinese"
+        }
+    },
+    "210252": {
+        "id": 210252,
+        "name": "Maurizio Sarri",
+        "short_name": "M. Sarri",
+        "first_name": "Maurizio",
+        "middle_name": "",
+        "last_name": "Sarri",
+        "birth_date": "1959-01-10",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 1610,
+        "current_team": {
+            "id": 1610,
+            "name": "Chelsea"
+        }
+    },
+    "272869": {
+        "id": 272869,
+        "name": "Antonio Conte",
+        "short_name": "A. Conte",
+        "first_name": "Antonio",
+        "middle_name": "",
+        "last_name": "Conte",
+        "birth_date": "1969-07-31",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "7973": {
+        "id": 7973,
+        "name": "Alan  Pardew",
+        "short_name": "A. Pardew",
+        "first_name": "Alan ",
+        "middle_name": "",
+        "last_name": "Pardew",
+        "birth_date": "1961-07-18",
+        "birth_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "passport_area": {
+            "id": 826,
+            "name": "England",
+            "alpha2code": "EN",
+            "alpha3code": "XEN"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "206965": {
+        "id": 206965,
+        "name": "Marc Wilmots",
+        "short_name": "M. Wilmots",
+        "first_name": "Marc",
+        "middle_name": "",
+        "last_name": "Wilmots",
+        "birth_date": "1969-02-22",
+        "birth_area": {
+            "id": 56,
+            "name": "Belgium",
+            "alpha2code": "BE",
+            "alpha3code": "BEL"
+        },
+        "passport_area": {
+            "id": 56,
+            "name": "Belgium",
+            "alpha2code": "BE",
+            "alpha3code": "BEL"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "15470": {
+        "id": 15470,
+        "name": "Heiko Herrlich",
+        "short_name": "H. Herrlich",
+        "first_name": "Heiko",
+        "middle_name": "",
+        "last_name": "Herrlich",
+        "birth_date": "1971-12-03",
+        "birth_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "passport_area": {
+            "id": 276,
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "20407": {
+        "id": 20407,
+        "name": "Ivan Gennaro Gattuso",
+        "short_name": "G. Gattuso",
+        "first_name": "Ivan Gennaro",
+        "middle_name": "",
+        "last_name": "Gattuso",
+        "birth_date": "1978-01-09",
+        "birth_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "passport_area": {
+            "id": 380,
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        },
+        "current_team_id": 3157,
+        "current_team": {
+            "id": 3157,
+            "name": "Milan"
+        }
+    },
+    "264939": {
+        "id": 264939,
+        "name": "José Miguel Campos Rodríguez",
+        "short_name": "José Miguel Campos",
+        "first_name": "José Miguel",
+        "middle_name": "",
+        "last_name": "Campos Rodríguez",
+        "birth_date": "1966-08-12",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "26213": {
+        "id": 26213,
+        "name": "Michel  Der Zakarian",
+        "short_name": "M. Der Zakarian",
+        "first_name": "Michel ",
+        "middle_name": "",
+        "last_name": "Der Zakarian",
+        "birth_date": "1963-02-18",
+        "birth_area": {
+            "id": 51,
+            "name": "Armenia",
+            "alpha2code": "AM",
+            "alpha3code": "ARM"
+        },
+        "passport_area": {
+            "id": 51,
+            "name": "Armenia",
+            "alpha2code": "AM",
+            "alpha3code": "ARM"
+        },
+        "current_team_id": 3787,
+        "current_team": {
+            "id": 3787,
+            "name": "Montpellier"
+        }
+    },
+    "7845": {
+        "id": 7845,
+        "name": "Arsène Wenger",
+        "short_name": "A. Wenger",
+        "first_name": "Arsène",
+        "middle_name": "",
+        "last_name": "Wenger",
+        "birth_date": "1949-10-22",
+        "birth_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "passport_area": {
+            "id": 250,
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    },
+    "3485": {
+        "id": 3485,
+        "name": "José Luis Mendilibar Etxebarria",
+        "short_name": "Mendilibar",
+        "first_name": "José Luis",
+        "middle_name": "",
+        "last_name": "Mendilibar Etxebarria",
+        "birth_date": "1961-03-14",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 701,
+        "current_team": {
+            "id": 701,
+            "name": "Eibar"
+        }
+    },
+    "3454": {
+        "id": 3454,
+        "name": "José Miguel  González Martín del Campo",
+        "short_name": "Míchel",
+        "first_name": "José Miguel ",
+        "middle_name": "",
+        "last_name": "González Martín del Campo",
+        "birth_date": "1963-03-23",
+        "birth_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "passport_area": {
+            "id": 724,
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        },
+        "current_team_id": 0,
+        "current_team": null
+    }
+}

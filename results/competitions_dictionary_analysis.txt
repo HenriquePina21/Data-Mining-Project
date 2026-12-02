@@ -1,0 +1,21 @@
+===== COMPETITIONS DICTIONARY =====
+
+Total competitions: 7
+Missing/empty area names: 2
+
+===== FORMATS =====
+Domestic league: 5
+International cup: 2
+
+===== TYPES =====
+club: 5
+international: 2
+
+===== COMPETITIONS =====
+364 | English first division | Domestic league | club | England
+102 | European Championship | International cup | international | 
+412 | French first division | Domestic league | club | France
+426 | German first division | Domestic league | club | Germany
+524 | Italian first division | Domestic league | club | Italy
+795 | Spanish first division | Domestic league | club | Spain
+28 | World Cup | International cup | international | 

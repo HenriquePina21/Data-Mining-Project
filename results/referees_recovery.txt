@@ -1,0 +1,6 @@
+===== REFEREES RECOVERY =====
+Original file: referees.json
+Recovered records: 626
+Stopped at character: 196538
+Characters remaining: 171
+Note: Complete records beyond the damaged point cannot be established from this file.

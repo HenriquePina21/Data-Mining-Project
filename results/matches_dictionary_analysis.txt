@@ -1,0 +1,221 @@
+===== MATCHES DICTIONARY =====
+
+Total matches: 1941
+Duplicate match IDs: 0
+
+===== MATCHES BY FILE =====
+matches_England: 380
+matches_European_Championship: 51
+matches_France: 380
+matches_Germany: 306
+matches_Italy: 380
+matches_Spain: 380
+matches_World_Cup: 64
+
+===== RESOLVED REFERENCES =====
+teams: 5349
+players: 96261
+coaches: 3632
+referees: 7808
+competitions: 1941
+
+===== UNKNOWN REFERENCES =====
+
+--- TEAMS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- PLAYERS ---
+Unique unknown IDs: 15
+Total unresolved references: 23
+503366: 8
+379199: 2
+532900: 1
+470819: 1
+447214: 1
+471582: 1
+530062: 1
+381235: 1
+497353: 1
+302605: 1
+475356: 1
+488648: 1
+531447: 1
+298776: 1
+3689: 1
+
+--- COACHES ---
+Unique unknown IDs: 3
+Total unresolved references: 13
+3782: 9
+6361: 3
+65482: 1
+
+--- REFEREES ---
+Unique unknown IDs: 11
+Total unresolved references: 134
+384965: 39
+396644: 20
+383896: 19
+379389: 17
+385530: 16
+378969: 10
+383888: 4
+420683: 4
+379379: 2
+480953: 2
+481753: 1
+
+--- COMPETITIONS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+===== DUPLICATE MATCH IDS =====
+
+===== MATCH EXAMPLE =====
+{
+    "wyId": 2500089,
+    "label": "Burnley - AFC Bournemouth, 1 - 2",
+    "dateutc": "2018-05-13 14:00:00",
+    "competitionInfo": {
+        "id": 364,
+        "name": "English first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "0",
+            "name": "England",
+            "alpha2code": "",
+            "alpha3code": "XEN"
+        },
+        "resolved": true
+    },
+    "homeTeam": {
+        "name": "Burnley",
+        "country": "England",
+        "type": "club",
+        "id": 1646,
+        "resolved": true
+    },
+    "awayTeam": {
+        "name": "AFC Bournemouth",
+        "country": "England",
+        "type": "club",
+        "id": 1659,
+        "resolved": true
+    },
+    "winnerInfo": {
+        "name": "AFC Bournemouth",
+        "country": "England",
+        "type": "club",
+        "id": 1659,
+        "resolved": true
+    },
+    "venue": "Turf Moor",
+    "referees": [
+        {
+            "refereeId": 385705,
+            "role": "referee",
+            "refereeInfo": {
+                "id": 385705,
+                "name": "Paul Tierney",
+                "short_name": "P. Tierney",
+                "first_name": "Paul",
+                "middle_name": "",
+                "last_name": "Tierney",
+                "birth_date": null,
+                "birth_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "passport_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "resolved": true
+            }
+        },
+        {
+            "refereeId": 385733,
+            "role": "firstAssistant",
+            "refereeInfo": {
+                "id": 385733,
+                "name": "Adrian Holmes",
+                "short_name": "A. Holmes",
+                "first_name": "Adrian",
+                "middle_name": "",
+                "last_name": "Holmes",
+                "birth_date": null,
+                "birth_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "passport_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "resolved": true
+            }
+        },
+        {
+            "refereeId": 385922,
+            "role": "secondAssistant",
+            "refereeInfo": {
+                "id": 385922,
+                "name": "Derek Eaton",
+                "short_name": "D. Eaton",
+                "first_name": "Derek",
+                "middle_name": "",
+                "last_name": "Eaton",
+                "birth_date": null,
+                "birth_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "passport_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "resolved": true
+            }
+        },
+        {
+            "refereeId": 388333,
+            "role": "fourthOfficial",
+            "refereeInfo": {
+                "id": 388333,
+                "name": "Roger East",
+                "short_name": "R. East",
+                "first_name": "Roger",
+                "middle_name": "",
+                "last_name": "East",
+                "birth_date": "1965-05-12",
+                "birth_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "passport_area": {
+                    "id": 826,
+                    "name": "England",
+                    "alpha2code": "EN",
+                    "alpha3code": "XEN"
+                },
+                "resolved": true
+            }
+        }
+    ]
+}

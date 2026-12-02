@@ -1,21 +1,12 @@
 # Python
-__pycache__/
-*.pyc
 .venv/
 venv/
+__pycache__/
+*.pyc
 
 # PyCharm
 .idea/
 
-# Original datasets
-data/raw/*.json
-data/raw/events/
-data/raw/matches/
-data/raw/**/*.json
-*.zip
-
-# Generated datasets
-data/processed/*.csv
-
-# Temporary files
+# Temporary
 *.log
+.pytest_cache/
