@@ -1,0 +1,124 @@
+===== MULTI-PLAYER DANGER MAP =====
+
+Players: 3
+
+Opponent half only
+Attacking direction: left to right
+Probability step: 5 pp
+Grid resolution: 1 m
+M4 bandwidth: 5.00 m
+M4 lambda: 1.00
+
+===== SELECTED PLAYERS =====
+R. Mahrez (ID 26150)
+H. Kane (ID 8717)
+E. Hazard (ID 25707)
+
+===== DANGER BANDS =====
+
+-------------------------------------------------------
+R. MAHREZ
+-------------------------------------------------------
+
+Connected zones: 57
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.33%        2595.3
+   5-10  %         7.02%         511.1
+  10-15  %        12.29%         139.7
+  15-20  %        17.47%          98.1
+  20-25  %        22.46%          53.5
+  25-30  %        27.27%          43.6
+  30-35  %        32.34%          31.7
+  35-40  %        37.19%          29.7
+  40-45  %        42.40%          20.8
+  45-50  %        47.27%           9.9
+  50-55  %        51.95%           7.9
+  55-60  %        56.95%           4.0
+  60-65  %        61.85%           5.9
+  65-70  %        67.01%           3.0
+  70-75  %        72.14%           5.0
+  75-80  %        77.92%           2.0
+  80-85  %        82.24%           3.0
+  85-90  %        87.94%           4.0
+  90-95  %        90.35%           2.0
+
+-------------------------------------------------------
+H. KANE
+-------------------------------------------------------
+
+Connected zones: 69
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.35%        2842.9
+   5-10  %         7.08%         303.1
+  10-15  %        12.25%         143.6
+  15-20  %        17.30%          85.2
+  20-25  %        22.29%          55.5
+  25-30  %        27.34%          33.7
+  30-35  %        32.32%          25.8
+  35-40  %        37.48%          14.9
+  40-45  %        42.27%          12.9
+  45-50  %        46.96%           9.9
+  50-55  %        52.62%           6.9
+  55-60  %        57.71%           5.9
+  60-65  %        62.27%           5.9
+  65-70  %        68.28%           4.0
+  70-75  %        71.16%           4.0
+  75-80  %        77.70%           5.9
+  80-85  %        84.50%           2.0
+  85-90  %        87.84%           4.0
+  90-95  %        92.12%           4.0
+
+-------------------------------------------------------
+E. HAZARD
+-------------------------------------------------------
+
+Connected zones: 44
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.30%        2689.4
+   5-10  %         7.17%         309.1
+  10-15  %        12.29%         178.3
+  15-20  %        17.36%         144.6
+  20-25  %        22.39%          96.1
+  25-30  %        27.24%          58.4
+  30-35  %        32.12%          28.7
+  35-40  %        36.98%          20.8
+  40-45  %        42.88%           8.9
+  45-50  %        47.75%           5.9
+  50-55  %        52.11%           5.9
+  55-60  %        58.20%           5.0
+  60-65  %        62.77%           3.0
+  65-70  %        68.42%           5.0
+  70-75  %        70.69%           1.0
+  75-80  %        77.57%           2.0
+  80-85  %        82.33%           4.0
+  85-90  %        88.34%           4.0
+
+===== HIGHEST ESTIMATED DANGER BY POSITION =====
+
+R. Mahrez: 7.38% of sampled positions
+H. Kane: 2.03% of sampled positions
+E. Hazard: 7.85% of sampled positions
+Visually inconclusive: 82.74%
+
+===== INTERPRETATION =====
+
+1. All players are compared at the same locations.
+2. Colors use the same absolute probability scale.
+3. Each zone represents a probability interval.
+4. Zone averages are M4 predictions, not
+   observed goal-conversion frequencies.
+5. The winner map identifies the largest
+   estimated probability, not a confirmed
+   difference in player ability.
+6. Small gaps are visually marked inconclusive;
+   this is not a statistical confidence test.
+7. The underlying M4 uses geometric shot
+   difficulty and individual historical shots.
+8. Predictions remain exploratory.
+9. Defensive pressure and goalkeeper position
+   are not included.
+10. Some positions may have limited historical
+    support or require extrapolation.

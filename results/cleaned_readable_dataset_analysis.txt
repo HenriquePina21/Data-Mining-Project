@@ -1,0 +1,32 @@
+===== CLEANED READABLE DATASET =====
+
+Total events: 3251294
+
+===== EVENTS BY FILE =====
+events_England_readable.json: 643150
+events_European_Championship_readable.json: 78140
+events_France_readable.json: 632807
+events_Germany_readable.json: 519407
+events_Italy_readable.json: 647372
+events_Spain_readable.json: 628659
+events_World_Cup_readable.json: 101759
+
+===== EVENT TYPES =====
+Pass: 1665508
+Duel: 879083
+Others on the ball: 257240
+Free Kick: 193273
+Interruption: 130097
+Foul: 51049
+Shot: 43078
+Save attempt: 17619
+Offside: 8182
+Goalkeeper leaving line: 6165
+
+===== UNRESOLVED REFERENCES =====
+players: 226038
+teams: 0
+matches: 0
+events: 0
+subevents: 8182
+tags: 0

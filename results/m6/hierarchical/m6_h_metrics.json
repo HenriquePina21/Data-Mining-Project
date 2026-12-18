@@ -1,0 +1,265 @@
+{
+  "validation": {
+    "best": {
+      "name": "M6-H",
+      "parameters": {
+        "global_lambda": 30.0,
+        "type_lambda": 60.0,
+        "bandwidth_m": 6.0,
+        "local_lambda": 10.0
+      },
+      "shots": 6304,
+      "goals": 671,
+      "xg": 648.7172863511719,
+      "brier": 0.08194434253229262,
+      "log_loss": 0.28758550167476465,
+      "auc": 0.7678958595862206
+    },
+    "candidates": [
+      {
+        "name": "M6-Global",
+        "parameters": {},
+        "shots": 6304,
+        "goals": 671,
+        "xg": 639.2703225798721,
+        "brier": 0.08205480325634619,
+        "log_loss": 0.2880824116235093,
+        "auc": 0.7672815321041668
+      },
+      {
+        "name": "M6-Player",
+        "parameters": {
+          "global_lambda": 3.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 670.4706141399975,
+        "brier": 0.08244465791422263,
+        "log_loss": 0.28944298032393107,
+        "auc": 0.7633899976797365
+      },
+      {
+        "name": "M6-Player",
+        "parameters": {
+          "global_lambda": 10.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 652.6560958744118,
+        "brier": 0.08198245937160671,
+        "log_loss": 0.2877640568733336,
+        "auc": 0.7672029553332065
+      },
+      {
+        "name": "M6-Player",
+        "parameters": {
+          "global_lambda": 30.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 644.2996059448955,
+        "brier": 0.08198153312592245,
+        "log_loss": 0.2877794159832896,
+        "auc": 0.7675961037562608
+      },
+      {
+        "name": "M6-Player-Type",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 5.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 659.0248792817357,
+        "brier": 0.08217207004924106,
+        "log_loss": 0.2883158322914638,
+        "auc": 0.766084889898599
+      },
+      {
+        "name": "M6-Player-Type",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 20.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 648.5425159866219,
+        "brier": 0.08197763909241604,
+        "log_loss": 0.28770802617890195,
+        "auc": 0.7674558825824931
+      },
+      {
+        "name": "M6-Player-Type",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 645.7646146494674,
+        "brier": 0.0819732763973528,
+        "log_loss": 0.28772830800476873,
+        "auc": 0.7675646201342261
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 6.0,
+          "local_lambda": 3.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 655.6306391159684,
+        "brier": 0.08201671874974145,
+        "log_loss": 0.2877721740925055,
+        "auc": 0.7675222892138435
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 6.0,
+          "local_lambda": 10.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 648.7172863511719,
+        "brier": 0.08194434253229262,
+        "log_loss": 0.28758550167476465,
+        "auc": 0.7678958595862206
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 6.0,
+          "local_lambda": 30.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 646.7485888919244,
+        "brier": 0.081958055318389,
+        "log_loss": 0.28765957861739816,
+        "auc": 0.7676937294413931
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 10.0,
+          "local_lambda": 3.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 661.1255719431467,
+        "brier": 0.08217248549636286,
+        "log_loss": 0.2882671369182272,
+        "auc": 0.7662626797642063
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 10.0,
+          "local_lambda": 10.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 650.6074432550779,
+        "brier": 0.08196949558428551,
+        "log_loss": 0.2876501662321531,
+        "auc": 0.7677344729522616
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 10.0,
+          "local_lambda": 30.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 647.4140735787572,
+        "brier": 0.08196209176733132,
+        "log_loss": 0.28766456550378156,
+        "auc": 0.7676707120034352
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 15.0,
+          "local_lambda": 3.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 664.7190509256222,
+        "brier": 0.08230556016418851,
+        "log_loss": 0.2887213814551254,
+        "auc": 0.7652634054749224
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 15.0,
+          "local_lambda": 10.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 651.945981826181,
+        "brier": 0.08199593664906453,
+        "log_loss": 0.28773518038485324,
+        "auc": 0.7674638196300648
+      },
+      {
+        "name": "M6-H",
+        "parameters": {
+          "global_lambda": 30.0,
+          "type_lambda": 60.0,
+          "bandwidth_m": 15.0,
+          "local_lambda": 30.0
+        },
+        "shots": 6304,
+        "goals": 671,
+        "xg": 647.9018304092958,
+        "brier": 0.0819674409161924,
+        "log_loss": 0.28767983324104496,
+        "auc": 0.7676215023084902
+      }
+    ],
+    "internal_train_shots": 25258,
+    "validation_shots": 6304,
+    "validation_boundary": "2018-01-20T17:30:00+00:00",
+    "usable_oof_shots": 20870
+  },
+  "official_test": {
+    "global": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 239.81334035591107,
+      "brier": 0.08195903812102832,
+      "log_loss": 0.28476430593280333,
+      "auc": 0.786457362830959
+    },
+    "selected": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 244.2553305904011,
+      "brier": 0.08200089054108628,
+      "log_loss": 0.28461396345722567,
+      "auc": 0.7875457371300798
+    }
+  },
+  "historical_oof_shots": 25679,
+  "players_with_history": 1957
+}

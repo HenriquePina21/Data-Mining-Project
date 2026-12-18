@@ -1,0 +1,112 @@
+===== M6-PROFILE MAXIMUM DANGER ZONES =====
+
+Player: H. Kane
+Wyscout ID: 8717
+
+Interpretation:
+Maximum danger combines high estimated xG,
+positive player adjustment, positive local
+historical finishing residual and enough
+historical support.
+
+Percentile: 75.0
+Minimum kernel support: 5.0
+Minimum nearby shots: 10
+Minimum connected cells: 4
+Bandwidth: 6.0m
+
+============================================================
+FINISH TYPE: dominant_foot
+============================================================
+Physical foot: right
+Minimum nearby goals: 3
+Historical eligible shots: 88
+Historical former-test shots: 18
+75th-percentile-equivalent configured threshold: 4.980%
+Candidate connected regions: 1
+Peak historical goals within 18m: 8
+Maximum danger zone: IDENTIFIED
+Area: 303.33 m2
+X range: 86.53 to 104.03
+Y range: 21.00 to 49.00
+Peak position: (104.03, 37.00)
+Peak estimated xG: 76.679%
+Mean zone xG: 20.967%
+Mean individual correction: +1.313 pp
+Peak local historical shots: 39
+Peak effective shots: 23.89
+Peak weighted observed goals: 3.280
+Peak weighted reference xG: 3.132
+Peak weighted goals - xG: +0.147
+
+============================================================
+FINISH TYPE: weak_foot
+============================================================
+Physical foot: left
+Minimum nearby goals: 3
+Historical eligible shots: 37
+Historical former-test shots: 6
+75th-percentile-equivalent configured threshold: 5.184%
+Candidate connected regions: 1
+Peak historical goals within 18m: 9
+Maximum danger zone: IDENTIFIED
+Area: 513.33 m2
+X range: 84.58 to 104.03
+Y range: 19.00 to 47.00
+Peak position: (104.03, 31.00)
+Peak estimated xG: 81.478%
+Mean zone xG: 21.481%
+Mean individual correction: +3.373 pp
+Peak local historical shots: 29
+Peak effective shots: 13.72
+Peak weighted observed goals: 2.690
+Peak weighted reference xG: 2.197
+Peak weighted goals - xG: +0.492
+
+============================================================
+FINISH TYPE: head_or_other
+============================================================
+Physical foot: head_or_other
+Minimum nearby goals: 3
+Historical eligible shots: 19
+Historical former-test shots: 3
+75th-percentile-equivalent configured threshold: 4.759%
+Candidate connected regions: 1
+Peak historical goals within 18m: 6
+Maximum danger zone: IDENTIFIED
+Area: 299.44 m2
+X range: 86.53 to 104.03
+Y range: 27.00 to 45.00
+Peak position: (104.03, 37.00)
+Peak estimated xG: 72.089%
+Mean zone xG: 18.924%
+Mean individual correction: +3.200 pp
+Peak local historical shots: 19
+Peak effective shots: 13.45
+Peak weighted observed goals: 2.606
+Peak weighted reference xG: 1.400
+Peak weighted goals - xG: +1.207
+
+============================================================
+LIMITATIONS
+============================================================
+
+Zones are exploratory and descriptive.
+They are not statistically significant
+regions or validated confidence intervals.
+
+Selection requires both model advantage
+and positive observed historical residual.
+
+History only includes records with valid
+out-of-sample reference probabilities.
+
+Former-test shots are INCLUDED in the
+historical evidence, not used as a test.
+
+If no zone passes the criteria, the
+absence of a zone does not imply the
+player is incapable of scoring.
+
+Head/other is Wyscout tag 403, not
+exclusively heading.

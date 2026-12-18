@@ -1,0 +1,10 @@
+player_id,player_name,finish_type,zone_identified,zone_area_m2,all_shots_inside,all_goals_inside,conversion_pct,eligible_shots_inside,eligible_goals_inside,eligible_xg_inside,goals_minus_xg,goals_per_xg,former_test_shots_inside,former_test_goals_inside,peak_x_m,peak_y_m,source_file
+8717,H. Kane,dominant_foot,True,303.3333333333331,37,9,24.324324324324323,31,8,6.763630713134691,1.2363692868653091,1.1827966870610382,11,4,104.02777777777777,37.0,results\m6\profile\maps\h_kane_8717\audited_zone_summary.csv
+8717,H. Kane,head_or_other,True,299.44444444444423,24,5,20.833333333333332,16,5,2.503994833395821,2.496005166604179,1.9968092319181001,3,0,104.02777777777777,37.0,results\m6\profile\maps\h_kane_8717\audited_zone_summary.csv
+8717,H. Kane,weak_foot,True,513.3333333333329,34,9,26.470588235294116,29,9,5.549899529353973,3.450100470646027,1.6216509780759274,5,1,104.02777777777777,31.0,results\m6\profile\maps\h_kane_8717\audited_zone_summary.csv
+120353,Mohamed Salah,dominant_foot,True,618.3333333333328,99,23,23.232323232323232,87,20,13.645325314443973,6.354674685556027,1.4657034214368945,25,5,104.02777777777777,31.0,results\m6\profile\maps\mohamed_salah_120353\audited_zone_summary.csv
+120353,Mohamed Salah,head_or_other,False,0.0,0,0,,0,0,0.0,,,0,0,,,results\m6\profile\maps\mohamed_salah_120353\audited_zone_summary.csv
+120353,Mohamed Salah,weak_foot,True,159.44444444444431,12,5,41.666666666666664,11,5,1.7716344617157556,3.2283655382842444,2.822252619289029,4,3,100.13888888888889,37.0,results\m6\profile\maps\mohamed_salah_120353\audited_zone_summary.csv
+26150,R. Mahrez,dominant_foot,True,509.444444444444,35,5,14.285714285714286,28,5,3.2797963662767295,1.7202036337232705,1.5244848891872118,11,3,100.13888888888889,37.0,results\m6\profile\maps\r_mahrez_26150\audited_zone_summary.csv
+26150,R. Mahrez,head_or_other,False,0.0,0,0,,0,0,0.0,,,0,0,,,results\m6\profile\maps\r_mahrez_26150\audited_zone_summary.csv
+26150,R. Mahrez,weak_foot,False,0.0,0,0,,0,0,0.0,,,0,0,,,results\m6\profile\maps\r_mahrez_26150\audited_zone_summary.csv

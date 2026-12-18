@@ -1,0 +1,123 @@
+===== M6-PROFILE ZONE AUDIT =====
+
+Player: R. Mahrez
+Wyscout ID: 26150
+
+Physical zone membership is computed
+from actual shot coordinates and
+the selected grid-cell mask.
+
+Nearby historical shots are counted
+within 18m of the selected zone peak.
+They may be outside the blue boundary.
+
+All prepared shots can be visualized.
+Only records with historical OOF xG
+are used for goal-minus-xG evidence.
+
+=================================================================
+TYPE: Pé dominante
+=================================================================
+Physical foot: left
+
+Maximum zone identified: YES
+
+All historical shots: 59
+All historical goals: 10
+Eligible historical OOF shots: 48
+
+Shots INSIDE BLUE ZONE: 35
+Goals INSIDE BLUE ZONE: 5
+Conversion inside zone: 14.29%
+
+Eligible shots inside zone: 28
+Eligible goals inside zone: 5
+Eligible xG inside zone: 3.280
+Eligible goals - xG inside: +1.720
+
+Former-test shots inside: 11
+Former-test goals inside: 3
+
+Zone area: 509.44 m2
+Peak position: (100.14, 37.00)
+
+NEIGHBORHOOD AROUND PEAK (18m)
+Eligible shots nearby: 25
+Eligible goals nearby: 6
+Former-test shots nearby: 10
+Former-test goals nearby: 3
+Peak kernel support: 5.221
+Peak weighted goals - xG: +0.729
+
+=================================================================
+TYPE: Pé não dominante
+=================================================================
+Physical foot: right
+
+Maximum zone identified: NO
+
+All historical shots: 9
+All historical goals: 1
+Eligible historical OOF shots: 7
+
+Shots INSIDE BLUE ZONE: 0
+Goals INSIDE BLUE ZONE: 0
+Conversion inside zone: 0.00%
+
+Eligible shots inside zone: 0
+Eligible goals inside zone: 0
+Eligible xG inside zone: 0.000
+Eligible goals - xG inside: +0.000
+
+Former-test shots inside: 0
+Former-test goals inside: 0
+
+=================================================================
+TYPE: Cabeça/outra
+=================================================================
+Physical foot: head_or_other
+
+Maximum zone identified: NO
+
+All historical shots: 3
+All historical goals: 1
+Eligible historical OOF shots: 2
+
+Shots INSIDE BLUE ZONE: 0
+Goals INSIDE BLUE ZONE: 0
+Conversion inside zone: 0.00%
+
+Eligible shots inside zone: 0
+Eligible goals inside zone: 0
+Eligible xG inside zone: 0.000
+Eligible goals - xG inside: +0.000
+
+Former-test shots inside: 0
+Former-test goals inside: 0
+
+=================================================================
+IMPORTANT LIMITATIONS
+=================================================================
+
+1. Blue-zone shot counts refer to actual
+   coordinates assigned to raster cells.
+
+2. The 18m neighborhood is NOT identical
+   to the blue zone.
+
+3. Shots without historical OOF xG count
+   toward raw shot/goal totals, but not
+   toward goals-minus-xG calculations.
+
+4. Zones are selected using historical
+   outcomes and are descriptive.
+   These are not independent test results.
+
+5. Local outcome observations are already
+   involved in M6-Profile personalization.
+
+6. Goal locations do not independently
+   validate a selected maximum-danger zone.
+
+7. Wyscout head_or_other is not limited
+   to headed shots.

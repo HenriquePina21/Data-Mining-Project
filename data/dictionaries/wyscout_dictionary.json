@@ -1,0 +1,230 @@
+{
+    "101": {
+        "name": "Goal",
+        "frequency": 2007
+    },
+    "102": {
+        "name": "Own goal",
+        "frequency": 29
+    },
+    "201": {
+        "name": "Opportunity",
+        "frequency": 6414
+    },
+    "301": {
+        "name": "Assist",
+        "frequency": 617
+    },
+    "302": {
+        "name": "Key pass",
+        "frequency": 2283
+    },
+    "401": {
+        "name": "Left foot",
+        "frequency": 8329
+    },
+    "402": {
+        "name": "Right foot",
+        "frequency": 11470
+    },
+    "403": {
+        "name": "Head/body",
+        "frequency": 1334
+    },
+    "501": {
+        "name": "Free space right",
+        "frequency": 12604
+    },
+    "502": {
+        "name": "Free space left",
+        "frequency": 12611
+    },
+    "503": {
+        "name": "Take on left",
+        "frequency": 9473
+    },
+    "504": {
+        "name": "Take on right",
+        "frequency": 9481
+    },
+    "601": {
+        "name": "Anticipated",
+        "frequency": 3532
+    },
+    "602": {
+        "name": "Anticipation",
+        "frequency": 3604
+    },
+    "701": {
+        "name": "Lost",
+        "frequency": 68305
+    },
+    "702": {
+        "name": "Neutral",
+        "frequency": 40148
+    },
+    "703": {
+        "name": "Won",
+        "frequency": 68074
+    },
+    "801": {
+        "name": "High",
+        "frequency": 11574
+    },
+    "901": {
+        "name": "Through",
+        "frequency": 5885
+    },
+    "1001": {
+        "name": "Fairplay",
+        "frequency": 356
+    },
+    "1101": {
+        "name": "Direct",
+        "frequency": 336
+    },
+    "1102": {
+        "name": "Indirect",
+        "frequency": 14
+    },
+    "1201": {
+        "name": "Position: Goal low center",
+        "frequency": 1623
+    },
+    "1202": {
+        "name": "Position: Goal low right",
+        "frequency": 868
+    },
+    "1203": {
+        "name": "Position: Goal center",
+        "frequency": 1050
+    },
+    "1204": {
+        "name": "Position: Goal center left",
+        "frequency": 566
+    },
+    "1205": {
+        "name": "Position: Goal low left",
+        "frequency": 972
+    },
+    "1206": {
+        "name": "Position: Goal center right",
+        "frequency": 554
+    },
+    "1207": {
+        "name": "Position: Goal high center",
+        "frequency": 354
+    },
+    "1208": {
+        "name": "Position: Goal high left",
+        "frequency": 180
+    },
+    "1209": {
+        "name": "Position: Goal high right",
+        "frequency": 158
+    },
+    "1210": {
+        "name": "Position: Out low right",
+        "frequency": 612
+    },
+    "1211": {
+        "name": "Position: Out center left",
+        "frequency": 167
+    },
+    "1212": {
+        "name": "Position: Out low left",
+        "frequency": 612
+    },
+    "1213": {
+        "name": "Position: Out center right",
+        "frequency": 181
+    },
+    "1214": {
+        "name": "Position: Out high center",
+        "frequency": 422
+    },
+    "1215": {
+        "name": "Position: Out high left",
+        "frequency": 537
+    },
+    "1216": {
+        "name": "Position: Out high right",
+        "frequency": 628
+    },
+    "1217": {
+        "name": "Position: Post low right",
+        "frequency": 22
+    },
+    "1218": {
+        "name": "Position: Post center left",
+        "frequency": 13
+    },
+    "1219": {
+        "name": "Position: Post low left",
+        "frequency": 25
+    },
+    "1220": {
+        "name": "Position: Post center right",
+        "frequency": 16
+    },
+    "1221": {
+        "name": "Position: Post high center",
+        "frequency": 26
+    },
+    "1222": {
+        "name": "Position: Post high left",
+        "frequency": 30
+    },
+    "1223": {
+        "name": "Position: Post high right",
+        "frequency": 29
+    },
+    "1301": {
+        "name": "Feint",
+        "frequency": 352
+    },
+    "1302": {
+        "name": "Missed ball",
+        "frequency": 2363
+    },
+    "1401": {
+        "name": "Interception",
+        "frequency": 35336
+    },
+    "1601": {
+        "name": "Sliding tackle",
+        "frequency": 4110
+    },
+    "1701": {
+        "name": "Red card",
+        "frequency": 22
+    },
+    "1702": {
+        "name": "Yellow card",
+        "frequency": 1180
+    },
+    "1703": {
+        "name": "Second yellow card",
+        "frequency": 19
+    },
+    "1801": {
+        "name": "Accurate",
+        "frequency": 416443
+    },
+    "1802": {
+        "name": "Not accurate",
+        "frequency": 147544
+    },
+    "1901": {
+        "name": "Counter attack",
+        "frequency": 9401
+    },
+    "2001": {
+        "name": "Dangerous ball lost",
+        "frequency": 753
+    },
+    "2101": {
+        "name": "Blocked",
+        "frequency": 4486
+    }
+}

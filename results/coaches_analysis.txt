@@ -1,0 +1,61 @@
+===== COACHES.JSON EXPLORATION =====
+
+Total records: 208
+
+===== FIRST RECORD =====
+{
+    "wyId": 275580,
+    "shortName": "Cesar Domingo",
+    "firstName": "César Domingo",
+    "middleName": "",
+    "lastName": "Mendiondo López",
+    "birthDate": null,
+    "birthArea": {
+        "id": 76,
+        "alpha2code": "BR",
+        "alpha3code": "BRA",
+        "name": "Brazil"
+    },
+    "passportArea": {
+        "id": 76,
+        "alpha2code": "BR",
+        "alpha3code": "BRA",
+        "name": "Brazil"
+    },
+    "currentTeamId": 0
+}
+
+===== TOP-LEVEL FIELDS =====
+birthArea | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'dict': 208}
+birthDate | Present: 208/208 | Absent: 0 | Null/empty: 2 | Types: {'null': 2, 'str': 206}
+currentTeamId | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'int': 208}
+firstName | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'str': 208}
+lastName | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'str': 208}
+middleName | Present: 208/208 | Absent: 0 | Null/empty: 208 | Types: {'str': 208}
+passportArea | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'dict': 208}
+shortName | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'str': 208}
+wyId | Present: 208/208 | Absent: 0 | Null/empty: 0 | Types: {'int': 208}
+
+===== NESTED FIELD STRUCTURE =====
+birthArea: {'dict': 208}
+birthArea.alpha2code: {'str': 208}
+birthArea.alpha3code: {'str': 208}
+birthArea.id: {'int': 208}
+birthArea.name: {'str': 208}
+birthDate: {'null': 2, 'str': 206}
+currentTeamId: {'int': 208}
+firstName: {'str': 208}
+lastName: {'str': 208}
+middleName: {'str': 208}
+passportArea: {'dict': 208}
+passportArea.alpha2code: {'str': 208}
+passportArea.alpha3code: {'str': 208}
+passportArea.id: {'int': 208}
+passportArea.name: {'str': 208}
+shortName: {'str': 208}
+wyId: {'int': 208}
+
+===== IDENTIFIERS =====
+Records with wyId: 208
+Unique IDs: 208
+Duplicate IDs: 0

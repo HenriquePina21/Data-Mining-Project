@@ -1,0 +1,94 @@
+===== M4 LOCAL LOGISTIC PLAYER XG =====
+
+Training shots: 6585
+Test shots: 2216
+Players: 328
+
+===== CHRONOLOGICAL HISTORICAL XG =====
+
+Available OOF shots: 5160
+Warmup shots without OOF xG: 1425
+
+===== INTERNAL VALIDATION =====
+
+Internal train: 4939
+Validation: 1646
+Selected model: M4
+Bandwidth: 5.0
+Lambda: 1.0
+Validation Brier: 0.088193
+Validation Log Loss: 0.304934
+
+===== GLOBAL TEST PERFORMANCE =====
+
+Model | Brier | Log Loss | AUC | xG
+M1   | 0.084624 | 0.295430 | 0.760623 | 235.415
+M2   | 0.084314 | 0.294223 | 0.763333 | 245.410
+M3.1 | 0.085069 | 0.297442 | 0.755513 | 239.823
+M4   | 0.085283 | 0.297576 | 0.756912 | 251.523
+
+Actual goals: 239
+
+===== M4 VS EXISTING MODELS =====
+
+M4 - M1
+Brier difference: +0.00065861
+Brier CI 95%: [-0.0008468440750130206, 0.002115949000781792]
+Log Loss difference: +0.00214645
+Log Loss CI 95%: [-0.0022993745345858867, 0.006411137656429061]
+Players improved: 185
+
+M4 - M2
+Brier difference: +0.00096921
+Brier CI 95%: [5.530501780162982e-06, 0.001922871103733822]
+Log Loss difference: +0.00335307
+Log Loss CI 95%: [0.00029329367065608137, 0.00621631930097104]
+Players improved: 135
+
+M4 - M3.1
+Brier difference: +0.00021407
+Brier CI 95%: [-0.00044419613892686285, 0.0008581071746550322]
+Log Loss difference: +0.00013433
+Log Loss CI 95%: [-0.001819508645981502, 0.0020394177901703727]
+Players improved: 92
+
+===== TOP 20 PLAYERS BY TEST SHOTS =====
+
+Player | History | Shots | Goals | M1 xG | M2 xG | M3.1 xG | M4 xG | M4-M1 Brier
+ 120353 |      81 |    36 |     9 |  4.28 |  7.10 |    6.43 |  7.35 | -0.027546
+     54 |      49 |    28 |     4 |  1.40 |  1.72 |    1.73 |  1.86 | -0.003598
+   7936 |      30 |    28 |     3 |  1.97 |  1.64 |    1.49 |  1.44 | +0.013583
+  14703 |      36 |    27 |     4 |  4.00 |  4.50 |    4.21 |  4.56 | +0.002843
+   8717 |     107 |    27 |     5 |  3.62 |  4.27 |    4.16 |  4.88 | +0.003401
+ 230883 |      23 |    24 |     6 |  3.81 |  3.53 |    3.60 |  4.10 | -0.007027
+  11066 |      41 |    23 |     3 |  3.75 |  5.23 |    4.97 |  4.94 | +0.003566
+  12829 |      27 |    23 |     6 |  3.87 |  5.34 |    5.43 |  5.73 | -0.013948
+  25867 |       4 |    23 |     8 |  4.29 |  4.54 |    4.54 |  4.65 | -0.011648
+   3577 |      52 |    23 |     3 |  3.35 |  2.90 |    2.67 |  2.83 | -0.000633
+  15808 |      45 |    22 |     2 |  2.23 |  3.48 |    3.27 |  3.87 | +0.016109
+ 214654 |      18 |    22 |     1 |  3.20 |  4.36 |    4.24 |  4.76 | +0.019845
+  25747 |      36 |    21 |     3 |  3.29 |  3.75 |    3.46 |  3.41 | -0.000759
+ 285508 |       6 |    21 |     3 |  2.58 |  2.12 |    1.92 |  2.13 | +0.000419
+   8422 |      43 |    21 |     5 |  2.90 |  2.74 |    2.73 |  2.84 | -0.002411
+  12536 |      31 |    20 |     1 |  3.82 |  3.89 |    3.76 |  3.85 | +0.001426
+  25571 |      37 |    20 |     1 |  1.59 |  1.67 |    1.66 |  1.65 | +0.002982
+  20593 |      14 |    19 |     3 |  1.99 |  2.06 |    1.99 |  2.08 | +0.007483
+  26150 |      37 |    19 |     4 |  1.51 |  2.30 |    1.99 |  2.60 | -0.006675
+   8953 |      25 |    19 |     1 |  2.20 |  2.38 |    2.31 |  2.41 | +0.000075
+
+===== METHODOLOGICAL NOTES =====
+
+1. Local similarity uses physical coordinates.
+2. No fixed pitch zones are defined.
+3. M1 xG normalizes historical shot difficulty.
+4. Historical xG uses chronological OOF.
+5. Initial warmup shots are not used in
+   individual historical corrections.
+6. Lambda regularizes local logistic corrections.
+7. Players without usable history receive M1.
+8. Test outcomes never update player history.
+9. Parameters selected within official TRAIN.
+10. This is exploratory after inspecting
+    earlier official TEST results.
+11. Training periods and OOF folds share
+    chronological match-kickoff boundaries.

@@ -1,0 +1,21 @@
+{
+  "model": "M1 geometric xG",
+  "features": [
+    "distance_to_goal_m",
+    "shot_angle_deg"
+  ],
+  "train_shots": 6585,
+  "test_shots": 2216,
+  "train_goals": 693,
+  "test_goals": 239,
+  "brier": 0.08462418308704965,
+  "log_loss": 0.29542950168699844,
+  "auc": 0.7606226838771394,
+  "xg_sum": 235.41488281653756,
+  "goals": 239,
+  "coefficients_original_units": {
+    "intercept": -1.3075066445190933,
+    "distance_per_metre": -0.09158036226452883,
+    "angle_per_degree": 0.0212664837013796
+  }
+}

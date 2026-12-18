@@ -1,0 +1,74 @@
+===== M6 PLAYER DANGER PROFILE =====
+
+Player: Mohamed Salah
+Wyscout ID: 120353
+Preferred foot: left
+Grid resolution: 2.0 m
+
+===== MODEL =====
+Version: M6-Profile-v1
+Global: M6-B
+Profile parameters: {'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 10.0}
+
+===== FINISHING TYPES =====
+
+Type: Pé dominante — esquerdo
+Historical type shots (usable OOF): 102
+Minimum estimated xG: 1.768%
+Maximum estimated xG: 84.044%
+Mean estimated xG on pitch grid: 7.792%
+Mean absolute profile adjustment: 1.788 pp
+Maximum positive adjustment: +10.471 pp
+Maximum negative adjustment: +0.490 pp
+Median absolute kernel support: 0.684
+Grid cells without local history: 19.39%
+
+Type: Pé não dominante — direito
+Historical type shots (usable OOF): 13
+Minimum estimated xG: 1.382%
+Maximum estimated xG: 82.109%
+Mean estimated xG on pitch grid: 6.796%
+Mean absolute profile adjustment: 1.624 pp
+Maximum positive adjustment: +11.910 pp
+Maximum negative adjustment: +0.358 pp
+Median absolute kernel support: 0.015
+Grid cells without local history: 48.58%
+
+Type: Cabeça/outra
+Historical type shots (usable OOF): 6
+Minimum estimated xG: 1.375%
+Maximum estimated xG: 73.162%
+Mean estimated xG on pitch grid: 5.372%
+Mean absolute profile adjustment: 1.213 pp
+Maximum positive adjustment: +8.680 pp
+Maximum negative adjustment: +0.336 pp
+Median absolute kernel support: 0.000
+Grid cells without local history: 62.75%
+
+===== INTERPRETATION =====
+
+Danger maps estimate P(goal | player,
+position, physical shooting foot).
+
+Advantage maps show the difference
+between player profile and global xG.
+
+Evidence maps display the sum of
+Gaussian kernel weights, not a
+statistical confidence interval.
+
+The same color scale is used across
+all finishing types within each column.
+
+For both-footed players, both feet
+are classified as dominant.
+
+The historical archive is limited to
+the prepared M6 dataset.
+
+The head/other category corresponds
+to Wyscout tag 403, not exclusively
+to headers.
+
+These maps describe estimates, not
+proven finishing abilities.

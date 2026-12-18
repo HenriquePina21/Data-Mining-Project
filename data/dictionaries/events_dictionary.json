@@ -1,0 +1,206 @@
+{
+    "1": {
+        "name": "Duel",
+        "frequency": 176688,
+        "subevents": {
+            "10": {
+                "name": "Air duel",
+                "frequency": 37760
+            },
+            "11": {
+                "name": "Ground attacking duel",
+                "frequency": 53859
+            },
+            "12": {
+                "name": "Ground defending duel",
+                "frequency": 53737
+            },
+            "13": {
+                "name": "Ground loose ball duel",
+                "frequency": 31332
+            }
+        }
+    },
+    "2": {
+        "name": "Foul",
+        "frequency": 8138,
+        "subevents": {
+            "20": {
+                "name": "Foul",
+                "frequency": 7522
+            },
+            "21": {
+                "name": "Hand foul",
+                "frequency": 275
+            },
+            "22": {
+                "name": "Late card foul",
+                "frequency": 70
+            },
+            "23": {
+                "name": "Out of game foul",
+                "frequency": 97
+            },
+            "24": {
+                "name": "Protest",
+                "frequency": 84
+            },
+            "25": {
+                "name": "Simulation",
+                "frequency": 28
+            },
+            "26": {
+                "name": "Time lost foul",
+                "frequency": 48
+            },
+            "27": {
+                "name": "Violent Foul",
+                "frequency": 14
+            }
+        }
+    },
+    "3": {
+        "name": "Free Kick",
+        "frequency": 36423,
+        "subevents": {
+            "30": {
+                "name": "Corner",
+                "frequency": 3910
+            },
+            "31": {
+                "name": "Free Kick",
+                "frequency": 7279
+            },
+            "32": {
+                "name": "Free kick cross",
+                "frequency": 1693
+            },
+            "33": {
+                "name": "Free kick shot",
+                "frequency": 350
+            },
+            "34": {
+                "name": "Goal kick",
+                "frequency": 6061
+            },
+            "35": {
+                "name": "Penalty",
+                "frequency": 80
+            },
+            "36": {
+                "name": "Throw in",
+                "frequency": 17050
+            }
+        }
+    },
+    "4": {
+        "name": "Goalkeeper leaving line",
+        "frequency": 1266,
+        "subevents": {
+            "40": {
+                "name": "Goalkeeper leaving line",
+                "frequency": 1266
+            }
+        }
+    },
+    "5": {
+        "name": "Interruption",
+        "frequency": 27535,
+        "subevents": {
+            "50": {
+                "name": "Ball out of the field",
+                "frequency": 27331
+            },
+            "51": {
+                "name": "Whistle",
+                "frequency": 204
+            }
+        }
+    },
+    "6": {
+        "name": "Offside",
+        "frequency": 1558,
+        "subevents": {
+            "": {
+                "name": "",
+                "frequency": 1558
+            }
+        }
+    },
+    "7": {
+        "name": "Others on the ball",
+        "frequency": 51085,
+        "subevents": {
+            "70": {
+                "name": "Acceleration",
+                "frequency": 4892
+            },
+            "71": {
+                "name": "Clearance",
+                "frequency": 11784
+            },
+            "72": {
+                "name": "Touch",
+                "frequency": 34409
+            }
+        }
+    },
+    "8": {
+        "name": "Pass",
+        "frequency": 328657,
+        "subevents": {
+            "80": {
+                "name": "Cross",
+                "frequency": 12251
+            },
+            "81": {
+                "name": "Hand pass",
+                "frequency": 2474
+            },
+            "82": {
+                "name": "Head pass",
+                "frequency": 21332
+            },
+            "83": {
+                "name": "High pass",
+                "frequency": 25067
+            },
+            "84": {
+                "name": "Launch",
+                "frequency": 10247
+            },
+            "85": {
+                "name": "Simple pass",
+                "frequency": 251405
+            },
+            "86": {
+                "name": "Smart pass",
+                "frequency": 5881
+            }
+        }
+    },
+    "9": {
+        "name": "Save attempt",
+        "frequency": 3349,
+        "subevents": {
+            "90": {
+                "name": "Reflexes",
+                "frequency": 2124
+            },
+            "91": {
+                "name": "Save attempt",
+                "frequency": 1225
+            }
+        }
+    },
+    "10": {
+        "name": "Shot",
+        "frequency": 8451,
+        "subevents": {
+            "100": {
+                "name": "Shot",
+                "frequency": 8451
+            }
+        }
+    }
+}

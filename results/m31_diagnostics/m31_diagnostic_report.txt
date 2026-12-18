@@ -1,0 +1,161 @@
+===== M3.1 LOCAL HISTORY DIAGNOSIS =====
+
+Test shots: 2216
+Players: 328
+Goals: 239
+
+===== GLOBAL RESULTS =====
+
+M1 Brier: 0.084624
+M2 Brier: 0.084314
+M3.1 Brier: 0.085069
+
+M3.1 - M1 Brier: +0.000445
+M3.1 - M2 Brier: +0.000755
+
+===== LOCAL HISTORY AVAILABILITY =====
+
+Mean local weight: 5.2834
+Median local weight: 3.7325
+Mean effective N: 9.6715
+Median effective N: 7.1654
+
+===== RESULTS BY LOCAL WEIGHT =====
+
+----------------------------------------------------
+LOCAL WEIGHT GROUP: 0
+----------------------------------------------------
+Shots: 46
+Players: 22
+Percentage of test: 2.08%
+Goals: 1
+Mean local weight: 0.0000
+Median effective N: 0.0000
+Mean absolute correction: 0.000000
+M1 Brier: 0.025587
+M3.1 Brier: 0.025587
+M3.1 - M1 Brier: +0.000000
+M3.1 - M2 Brier: +0.000000
+
+----------------------------------------------------
+LOCAL WEIGHT GROUP: (0,0.5)
+----------------------------------------------------
+Shots: 243
+Players: 127
+Percentage of test: 10.97%
+Goals: 12
+Mean local weight: 0.1757
+Median effective N: 1.6749
+Mean absolute correction: 0.001495
+M1 Brier: 0.041663
+M3.1 Brier: 0.041616
+M3.1 - M1 Brier: -0.000046
+M3.1 - M2 Brier: -0.000098
+
+----------------------------------------------------
+LOCAL WEIGHT GROUP: [0.5,2)
+----------------------------------------------------
+Shots: 409
+Players: 188
+Percentage of test: 18.46%
+Goals: 37
+Mean local weight: 1.2248
+Median effective N: 2.6401
+Mean absolute correction: 0.010923
+M1 Brier: 0.071146
+M3.1 Brier: 0.071498
+M3.1 - M1 Brier: +0.000352
+M3.1 - M2 Brier: +0.000575
+
+----------------------------------------------------
+LOCAL WEIGHT GROUP: [2,5)
+----------------------------------------------------
+Shots: 627
+Players: 202
+Percentage of test: 28.29%
+Goals: 60
+Mean local weight: 3.3785
+Median effective N: 6.2166
+Mean absolute correction: 0.018855
+M1 Brier: 0.079132
+M3.1 Brier: 0.079449
+M3.1 - M1 Brier: +0.000317
+M3.1 - M2 Brier: +0.000252
+
+----------------------------------------------------
+LOCAL WEIGHT GROUP: 5+
+----------------------------------------------------
+Shots: 891
+Players: 124
+Percentage of test: 40.21%
+Goals: 129
+Mean local weight: 10.1525
+Median effective N: 14.7680
+Mean absolute correction: 0.031481
+M1 Brier: 0.109441
+M3.1 Brier: 0.110174
+M3.1 - M1 Brier: +0.000734
+M3.1 - M2 Brier: +0.001464
+
+===== RESULTS BY TOTAL PLAYER HISTORY =====
+
+History     0 | Shots   45 | Median local weight 0.000 | Median effective N 0.00 | Delta Brier +0.000000
+History   1-9 | Shots  436 | Median local weight 0.772 | Median effective N 1.98 | Delta Brier -0.000094
+History 10-29 | Shots  807 | Median local weight 3.080 | Median effective N 5.80 | Delta Brier +0.000450
+History 30-59 | Shots  778 | Median local weight 6.813 | Median effective N 12.80 | Delta Brier +0.001784
+History   60+ | Shots  150 | Median local weight 14.785 | Median effective N 28.84 | Delta Brier -0.004833
+
+===== TOP 20 PLAYERS BY TEST SHOTS =====
+
+Player | Train shots | Test shots | Median local weight | Delta Brier
+ 120353 |         104 |         36 |              25.260 | -0.023195
+     54 |          69 |         28 |               8.598 | -0.003138
+   7936 |          47 |         28 |               6.669 | +0.014626
+  14703 |          40 |         27 |               6.654 | +0.000691
+   8717 |         145 |         27 |              26.249 | +0.001424
+ 230883 |          31 |         24 |               5.121 | -0.001832
+  11066 |          56 |         23 |              10.776 | +0.005397
+  12829 |          37 |         23 |              10.006 | -0.014152
+  25867 |           4 |         23 |               1.214 | -0.009374
+   3577 |          56 |         23 |              12.759 | -0.000834
+  15808 |          57 |         22 |               7.369 | +0.006785
+ 214654 |          27 |         22 |               7.545 | +0.009875
+  25747 |          46 |         21 |               7.590 | -0.001350
+ 285508 |           9 |         21 |               1.677 | +0.001557
+   8422 |          46 |         21 |               7.411 | -0.000812
+  12536 |          33 |         20 |               5.606 | -0.000427
+  25571 |          43 |         20 |               4.941 | +0.003261
+  20593 |          15 |         19 |               2.822 | +0.007769
+  26150 |          52 |         19 |               7.668 | -0.000809
+   8953 |          26 |         19 |               3.622 | -0.000394
+
+===== TOP 10 LARGEST M3.1 CORRECTIONS =====
+
+Event | Player | Local weight | Effective N | M1 | M3.1 | Delta | Brier delta
+249635776 | 286831 | 3.062 | 5.20 | 0.514 | 0.333 | -0.180 | -0.1527
+251566979 | 15808 | 10.659 | 18.86 | 0.254 | 0.426 | +0.171 | +0.1166
+234941221 | 120353 | 13.780 | 40.65 | 0.408 | 0.566 | +0.158 | -0.1618
+232233252 | 8242 | 8.000 | 13.60 | 0.281 | 0.127 | -0.154 | -0.0629
+234940601 | 15808 | 7.653 | 15.02 | 0.514 | 0.664 | +0.151 | -0.1238
+238960212 | 9097 | 9.182 | 12.68 | 0.254 | 0.107 | -0.147 | -0.0532
+242913329 | 11066 | 14.459 | 23.88 | 0.269 | 0.413 | +0.144 | +0.0985
+238960567 | 8242 | 8.646 | 14.79 | 0.253 | 0.109 | -0.144 | -0.0522
+247564480 | 7936 | 6.488 | 11.15 | 0.335 | 0.191 | -0.144 | +0.2122
+234940378 | 120353 | 19.218 | 41.77 | 0.364 | 0.508 | +0.144 | -0.1623
+
+===== INTERPRETATION =====
+
+Negative Brier difference favors M3.1.
+Positive Brier difference favors the baseline.
+
+Local weight = sum of spatial similarity weights.
+It measures the amount of nearby weighted evidence.
+
+Effective N = sum(weights)^2 / sum(weights^2).
+It measures how concentrated the weights are.
+
+A high effective N with low local weight does
+NOT imply many nearby relevant attempts.
+
+This analysis is exploratory and uses test labels
+only to diagnose, not to refit the model.

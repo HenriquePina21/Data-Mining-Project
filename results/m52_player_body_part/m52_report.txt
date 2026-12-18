@@ -1,0 +1,117 @@
+===== M5.2 PLAYER + BODY-PART XG =====
+
+M5 regularization C: 10.0
+
+===== HISTORICAL OOF =====
+
+Usable historical shots: 5192
+
+===== INTERNAL VALIDATION =====
+
+Internal training: 4939
+Validation: 1646
+Usable internal OOF: 3942
+
+Model | Global lambda | Body lambda | Brier | Log Loss | AUC
+M5    |               |             | 0.087247 | 0.300200 | 0.769443
+M5-G  |           3.0 |             | 0.086796 | 0.298735 | 0.768110
+M5.2  |           3.0 |         3.0 | 0.087274 | 0.300579 | 0.762687
+M5.2  |           3.0 |        10.0 | 0.086897 | 0.299098 | 0.766789
+M5.2  |           3.0 |        30.0 | 0.086816 | 0.298807 | 0.767578
+M5.2  |           3.0 |       100.0 | 0.086800 | 0.298748 | 0.768047
+M5-G  |          10.0 |             | 0.086865 | 0.298709 | 0.770779
+M5.2  |          10.0 |         3.0 | 0.087122 | 0.299667 | 0.766804
+M5.2  |          10.0 |        10.0 | 0.086865 | 0.298653 | 0.770295
+M5.2  |          10.0 |        30.0 | 0.086845 | 0.298613 | 0.770929
+M5.2  |          10.0 |       100.0 | 0.086856 | 0.298668 | 0.770892
+M5-G  |          30.0 |             | 0.087058 | 0.299432 | 0.770557
+M5.2  |          30.0 |         3.0 | 0.087125 | 0.299617 | 0.767716
+M5.2  |          30.0 |        10.0 | 0.086962 | 0.298987 | 0.770711
+M5.2  |          30.0 |        30.0 | 0.086998 | 0.299173 | 0.770895
+M5.2  |          30.0 |       100.0 | 0.087036 | 0.299338 | 0.770636
+
+Selected model: M5-G
+Best M5.2 global lambda: 3.0
+Best M5.2 body-part lambda: 100.0
+
+===== OFFICIAL TEST =====
+
+Model | Brier | Log Loss | AUC | xG | Goals
+M5           | 0.082275 | 0.288328 | 0.778051 | 237.100 | 239
+M5-G         | 0.082752 | 0.288992 | 0.776963 | 249.994 | 239
+M5-G-matched | 0.082752 | 0.288992 | 0.776963 | 249.994 | 239
+M5.2         | 0.082757 | 0.289025 | 0.777025 | 250.226 | 239
+
+===== PAIRED MATCH BOOTSTRAP =====
+
+M5.2 minus M5
+  Delta Brier: +0.00048196
+  Brier CI95: [-0.0007401095345339609, 0.001549122550661184]
+  Delta Log Loss: +0.00069719
+  Log Loss CI95: [-0.003008240923402334, 0.004236472926748398]
+
+M5.2 minus M5-G
+  Delta Brier: +0.00000450
+  Brier CI95: [-3.441133910882625e-05, 4.06524250632192e-05]
+  Delta Log Loss: +0.00003285
+  Log Loss CI95: [-8.011340951413004e-05, 0.00014215787054057687]
+
+M5.2 minus M5-G-matched
+  Delta Brier: +0.00000450
+  Brier CI95: [-3.441133910882625e-05, 4.06524250632192e-05]
+  Delta Log Loss: +0.00003285
+  Log Loss CI95: [-8.011340951413004e-05, 0.00014215787054057687]
+
+Negative differences favor the candidate
+named after 'minus'.
+
+===== TEST CALIBRATION BY BODY PART =====
+
+Part | Model | Shots | Goals | xG | G-xG
+right_foot      M5            1150   118  117.97    +0.03
+right_foot      M5-G          1150   118  123.42    -5.42
+right_foot      M5-G-matched  1150   118  123.42    -5.42
+right_foot      M5.2          1150   118  123.38    -5.38
+left_foot       M5             738    85   74.99   +10.01
+left_foot       M5-G           738    85   82.88    +2.12
+left_foot       M5-G-matched   738    85   82.88    +2.12
+left_foot       M5.2           738    85   83.11    +1.89
+head_or_other   M5             328    36   44.14    -8.14
+head_or_other   M5-G           328    36   43.70    -7.70
+head_or_other   M5-G-matched   328    36   43.70    -7.70
+head_or_other   M5.2           328    36   43.73    -7.73
+
+===== EXAMPLE PLAYER OFFSETS =====
+
+Player | Part | Historical shots | Global | Body residual | Total
+H. Kane         head_or_other      14 +0.2971 +0.0207 +0.3178
+H. Kane         left_foot          29 +0.2971 +0.0217 +0.3188
+H. Kane         right_foot         64 +0.2971 -0.0328 +0.2643
+Mohamed Salah   head_or_other       5 +0.7201 +0.0028 +0.7229
+Mohamed Salah   left_foot          72 +0.7201 +0.0161 +0.7362
+Mohamed Salah   right_foot          8 +0.7201 +0.0010 +0.7211
+R. Mahrez       head_or_other       1 +0.8768 +0.0082 +0.8850
+R. Mahrez       left_foot          31 +0.8768 +0.0204 +0.8973
+R. Mahrez       right_foot          6 +0.8768 -0.0029 +0.8739
+
+===== LIMITATIONS =====
+
+1. M5.2 uses a global player offset and a
+   regularized player/body-part residual.
+2. The model does not yet include a local
+   player-specific spatial correction.
+3. Few shots with one body part produce
+   strongly shrunk estimates.
+4. Missing player/body-part histories use
+   zero body-part residual.
+5. Tag 403 is head OR another body part.
+6. Player offsets are associations, not
+   proven intrinsic finishing ability.
+7. Historical OOF predictions use earlier
+   chronological matches.
+8. M5 C was selected previously on the
+   internal validation, not fully nested.
+9. Previously inspected official test data
+   make these comparisons exploratory.
+10. Test outcomes were not used to fit
+    player corrections or choose lambdas.

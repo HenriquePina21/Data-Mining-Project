@@ -1,0 +1,131 @@
+===== PLAYER DANGER MAP =====
+
+Model: M5-G
+Description: M5 + global player correction
+Body part: left_foot
+
+Players: 3
+Probability bands: 5 pp
+Grid resolution: 1 m
+Minimum visual advantage: 0.5 pp
+Pitch: Opponent half only
+Opponent goal: Right
+
+===== MODEL PARAMETERS =====
+
+{
+  "description": "M5 + global player correction",
+  "body_part": "left_foot",
+  "m5_c": 10.0,
+  "global_lambda": 3.0,
+  "validation_brier": 0.08679637523288797
+}
+
+===== DANGER BANDS =====
+
+-------------------------------------------------------
+R. Mahrez
+-------------------------------------------------------
+Connected zones: 82
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.72%        2331.8
+   5-10  %         7.12%         491.3
+  10-15  %        12.19%         233.8
+  15-20  %        17.27%         144.6
+  20-25  %        22.41%          93.1
+  25-30  %        27.52%          65.4
+  30-35  %        32.52%          47.5
+  35-40  %        37.92%          35.7
+  40-45  %        42.56%          19.8
+  45-50  %        47.03%          19.8
+  50-55  %        51.94%          17.8
+  55-60  %        57.41%          11.9
+  60-65  %        62.92%          11.9
+  65-70  %        67.01%           5.9
+  70-75  %        71.33%           5.9
+  75-80  %        76.99%           7.9
+  80-85  %        83.15%           7.9
+  85-90  %        88.18%           4.0
+  90-95  %        92.44%           7.9
+  95-100 %        97.00%           5.9
+
+-------------------------------------------------------
+H. Kane
+-------------------------------------------------------
+Connected zones: 80
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.38%        2722.1
+   5-10  %         7.02%         384.3
+  10-15  %        12.20%         172.4
+  15-20  %        17.33%          89.2
+  20-25  %        22.32%          53.5
+  25-30  %        26.88%          31.7
+  30-35  %        32.04%          27.7
+  35-40  %        37.50%          19.8
+  40-45  %        42.56%           9.9
+  45-50  %        47.90%          11.9
+  50-55  %        51.55%           5.9
+  55-60  %        57.52%           7.9
+  60-65  %        64.01%           4.0
+  65-70  %        66.42%           4.0
+  70-75  %        71.60%           4.0
+  75-80  %        76.82%           5.9
+  80-85  %        83.34%           5.9
+  85-90  %        89.49%           2.0
+  90-95  %        92.28%           4.0
+  95-100 %        95.47%           4.0
+
+-------------------------------------------------------
+Mohamed Salah
+-------------------------------------------------------
+Connected zones: 84
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.61%        2438.8
+   5-10  %         7.10%         475.5
+  10-15  %        12.35%         217.9
+  15-20  %        17.34%         118.9
+  20-25  %        22.21%          83.2
+  25-30  %        27.27%          55.5
+  30-35  %        32.13%          39.6
+  35-40  %        36.97%          27.7
+  40-45  %        41.93%          21.8
+  45-50  %        47.28%          19.8
+  50-55  %        52.01%           9.9
+  55-60  %        57.63%          11.9
+  60-65  %        61.44%           7.9
+  65-70  %        67.39%           7.9
+  70-75  %        73.64%           5.9
+  75-80  %        77.08%           4.0
+  80-85  %        81.58%           5.9
+  85-90  %        87.77%           7.9
+  90-95  %        93.46%           4.0
+  95-100 %        96.51%           5.9
+
+===== BEST PLAYER BY POSITION =====
+
+R. Mahrez: 42.84%
+H. Kane: 0.00%
+Mohamed Salah: 0.00%
+No clear visual advantage: 57.16%
+
+===== LIMITATIONS =====
+
+1. Same shot coordinates for all players.
+2. Probabilities are model estimates.
+3. Zone means are not observed goal rates.
+4. Winner map is not a significance test.
+5. Gray means difference below threshold.
+6. M1 and M5 do not distinguish players.
+7. M2 and M5-G use global corrections.
+8. M3.1, M4, M4.1, M5.1 use spatial history.
+9. Maps extrapolate into low-data regions.
+10. M5 maps require a fixed body part.
+11. Tag 403 is head OR other body part.
+12. M2/M3.1 corrections are reconstructed.
+13. Historical results may be exploratory.
+14. Player rankings are not proven abilities.
+15. M5-G uses validation-selected global
+    lambda, not the test-best lambda.

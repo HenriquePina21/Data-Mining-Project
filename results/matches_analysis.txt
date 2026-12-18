@@ -1,0 +1,3480 @@
+===== WYSCOUT MATCHES EXPLORATION =====
+
+
+============================================================
+FILE: matches_England.json
+============================================================
+Total matches: 380
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4405654,
+    "gameweek": 38,
+    "teamsData": {
+        "1646": {
+            "scoreET": 0,
+            "coachId": 8880,
+            "side": "home",
+            "teamId": 1646,
+            "score": 1,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 77502,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 270828,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9164,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8516,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9179,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 532949,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9127,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 9206,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 93,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 10108,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8433,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8125,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9433,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8980,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8643,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 12242,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8925,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8284,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 9127,
+                        "playerOut": 9206,
+                        "minute": 61
+                    },
+                    {
+                        "playerIn": 9179,
+                        "playerOut": 93,
+                        "minute": 80
+                    },
+                    {
+                        "playerIn": 532949,
+                        "playerOut": 8284,
+                        "minute": 94
+                    }
+                ]
+            },
+            "scoreHT": 1
+        },
+        "1659": {
+            "scoreET": 0,
+            "coachId": 8934,
+            "side": "away",
+            "teamId": 1659,
+            "score": 2,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 11061,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9293,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20921,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 515791,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7989,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8296,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 11669,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 259531,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 245813,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 239411,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9277,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9285,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 62224,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9739,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8351,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8726,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 134102,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 9637,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 7989,
+                        "playerOut": 259531,
+                        "minute": 59
+                    },
+                    {
+                        "playerIn": 11669,
+                        "playerOut": 245813,
+                        "minute": 59
+                    },
+                    {
+                        "playerIn": 8296,
+                        "playerOut": 239411,
+                        "minute": 65
+                    }
+                ]
+            },
+            "scoreHT": 0
+        }
+    },
+    "seasonId": 181150,
+    "dateutc": "2018-05-13 14:00:00",
+    "winner": 1659,
+    "venue": "Turf Moor",
+    "wyId": 2500089,
+    "label": "Burnley - AFC Bournemouth, 1 - 2",
+    "date": "May 13, 2018 at 4:00:00 PM GMT+2",
+    "referees": [
+        {
+            "refereeId": 385705,
+            "role": "referee"
+        },
+        {
+            "refereeId": 385733,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 385922,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 388333,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 364
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.1646: dict
+teamsData.1646.scoreET: int
+teamsData.1646.coachId: int
+teamsData.1646.side: str
+teamsData.1646.teamId: int
+teamsData.1646.score: int
+teamsData.1646.scoreP: int
+teamsData.1646.hasFormation: int
+teamsData.1646.formation: dict
+teamsData.1646.formation.bench: list
+teamsData.1646.formation.bench[]: dict
+teamsData.1646.formation.bench[].playerId: int
+teamsData.1646.formation.bench[].ownGoals: str
+teamsData.1646.formation.bench[].redCards: str
+teamsData.1646.formation.bench[].goals: str
+teamsData.1646.formation.bench[].yellowCards: str
+teamsData.1646.formation.lineup: list
+teamsData.1646.formation.lineup[]: dict
+teamsData.1646.formation.lineup[].playerId: int
+teamsData.1646.formation.lineup[].ownGoals: str
+teamsData.1646.formation.lineup[].redCards: str
+teamsData.1646.formation.lineup[].goals: str
+teamsData.1646.formation.lineup[].yellowCards: str
+teamsData.1646.formation.substitutions: list
+teamsData.1646.formation.substitutions[]: dict
+teamsData.1646.formation.substitutions[].playerIn: int
+teamsData.1646.formation.substitutions[].playerOut: int
+teamsData.1646.formation.substitutions[].minute: int
+teamsData.1646.scoreHT: int
+teamsData.1659: dict
+teamsData.1659.scoreET: int
+teamsData.1659.coachId: int
+teamsData.1659.side: str
+teamsData.1659.teamId: int
+teamsData.1659.score: int
+teamsData.1659.scoreP: int
+teamsData.1659.hasFormation: int
+teamsData.1659.formation: dict
+teamsData.1659.formation.bench: list
+teamsData.1659.formation.bench[]: dict
+teamsData.1659.formation.bench[].playerId: int
+teamsData.1659.formation.bench[].ownGoals: str
+teamsData.1659.formation.bench[].redCards: str
+teamsData.1659.formation.bench[].goals: str
+teamsData.1659.formation.bench[].yellowCards: str
+teamsData.1659.formation.lineup: list
+teamsData.1659.formation.lineup[]: dict
+teamsData.1659.formation.lineup[].playerId: int
+teamsData.1659.formation.lineup[].ownGoals: str
+teamsData.1659.formation.lineup[].redCards: str
+teamsData.1659.formation.lineup[].goals: str
+teamsData.1659.formation.lineup[].yellowCards: str
+teamsData.1659.formation.substitutions: list
+teamsData.1659.formation.substitutions[]: dict
+teamsData.1659.formation.substitutions[].playerIn: int
+teamsData.1659.formation.substitutions[].playerOut: int
+teamsData.1659.formation.substitutions[].minute: int
+teamsData.1659.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 380/380 | Missing/empty: 0 | Types: int
+date | Present: 380/380 | Missing/empty: 0 | Types: str
+dateutc | Present: 380/380 | Missing/empty: 0 | Types: str
+duration | Present: 380/380 | Missing/empty: 0 | Types: str
+gameweek | Present: 380/380 | Missing/empty: 0 | Types: int
+label | Present: 380/380 | Missing/empty: 0 | Types: str
+referees | Present: 380/380 | Missing/empty: 0 | Types: list
+roundId | Present: 380/380 | Missing/empty: 0 | Types: int
+seasonId | Present: 380/380 | Missing/empty: 0 | Types: int
+status | Present: 380/380 | Missing/empty: 0 | Types: str
+teamsData | Present: 380/380 | Missing/empty: 0 | Types: dict
+venue | Present: 380/380 | Missing/empty: 0 | Types: str
+winner | Present: 380/380 | Missing/empty: 0 | Types: int
+wyId | Present: 380/380 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 380
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_European_Championship.json
+============================================================
+Total matches: 51
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4165474,
+    "gameweek": 0,
+    "teamsData": {
+        "9905": {
+            "scoreET": 1,
+            "coachId": 137521,
+            "side": "home",
+            "teamId": 9905,
+            "score": 0,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 222676,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3570,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25382,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20496,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3307,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14940,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 211885,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70106,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 101558,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70093,
+                        "assists": "1",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 32597,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70410,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 3322,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70403,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 258162,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7926,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 37762,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "98"
+                    },
+                    {
+                        "playerId": 70965,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "62"
+                    },
+                    {
+                        "playerId": 8126,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "119"
+                    },
+                    {
+                        "playerId": 28907,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "95"
+                    },
+                    {
+                        "playerId": 70134,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "123"
+                    },
+                    {
+                        "playerId": 70389,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "34"
+                    },
+                    {
+                        "playerId": 3305,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 32597,
+                        "assists": "0",
+                        "playerOut": 3322,
+                        "minute": 25
+                    },
+                    {
+                        "playerIn": 70093,
+                        "assists": "0",
+                        "playerOut": 70403,
+                        "minute": 66
+                    },
+                    {
+                        "playerIn": 70410,
+                        "assists": "0",
+                        "playerOut": 258162,
+                        "minute": 79
+                    }
+                ]
+            },
+            "scoreHT": 0
+        },
+        "4418": {
+            "scoreET": 0,
+            "coachId": 25549,
+            "side": "away",
+            "teamId": 4418,
+            "score": 0,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 7988,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25552,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3276,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25632,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70085,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25427,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 31528,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25701,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8143,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25575,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 134513,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 231139,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 25714,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26010,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7936,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "115"
+                    },
+                    {
+                        "playerId": 7915,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7858,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7855,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "107"
+                    },
+                    {
+                        "playerId": 25397,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "80"
+                    },
+                    {
+                        "playerId": 25437,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "97"
+                    },
+                    {
+                        "playerId": 3682,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25381,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25804,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 231139,
+                        "assists": "0",
+                        "playerOut": 25714,
+                        "minute": 58
+                    },
+                    {
+                        "playerIn": 25575,
+                        "assists": "0",
+                        "playerOut": 26010,
+                        "minute": 78
+                    },
+                    {
+                        "playerIn": 134513,
+                        "assists": "0",
+                        "playerOut": 25804,
+                        "minute": 110
+                    }
+                ]
+            },
+            "scoreHT": 0
+        }
+    },
+    "seasonId": 9291,
+    "dateutc": "2016-07-10 19:00:00",
+    "winner": 9905,
+    "venue": "Stade de France",
+    "wyId": 1694440,
+    "label": "Portugal - France, 1 - 0 (E)",
+    "date": "July 10, 2016 at 9:00:00 PM GMT+2",
+    "groupName": "Group F",
+    "referees": [
+        {
+            "refereeId": 381617,
+            "role": "referee"
+        },
+        {
+            "refereeId": 384978,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 384988,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 383185,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "ExtraTime",
+    "competitionId": 102
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.9905: dict
+teamsData.9905.scoreET: int
+teamsData.9905.coachId: int
+teamsData.9905.side: str
+teamsData.9905.teamId: int
+teamsData.9905.score: int
+teamsData.9905.scoreP: int
+teamsData.9905.hasFormation: int
+teamsData.9905.formation: dict
+teamsData.9905.formation.bench: list
+teamsData.9905.formation.bench[]: dict
+teamsData.9905.formation.bench[].playerId: int
+teamsData.9905.formation.bench[].assists: str
+teamsData.9905.formation.bench[].goals: str
+teamsData.9905.formation.bench[].ownGoals: str
+teamsData.9905.formation.bench[].redCards: str
+teamsData.9905.formation.bench[].yellowCards: str
+teamsData.9905.formation.lineup: list
+teamsData.9905.formation.lineup[]: dict
+teamsData.9905.formation.lineup[].playerId: int
+teamsData.9905.formation.lineup[].assists: str
+teamsData.9905.formation.lineup[].goals: str
+teamsData.9905.formation.lineup[].ownGoals: str
+teamsData.9905.formation.lineup[].redCards: str
+teamsData.9905.formation.lineup[].yellowCards: str
+teamsData.9905.formation.substitutions: list
+teamsData.9905.formation.substitutions[]: dict
+teamsData.9905.formation.substitutions[].playerIn: int
+teamsData.9905.formation.substitutions[].assists: str
+teamsData.9905.formation.substitutions[].playerOut: int
+teamsData.9905.formation.substitutions[].minute: int
+teamsData.9905.scoreHT: int
+teamsData.4418: dict
+teamsData.4418.scoreET: int
+teamsData.4418.coachId: int
+teamsData.4418.side: str
+teamsData.4418.teamId: int
+teamsData.4418.score: int
+teamsData.4418.scoreP: int
+teamsData.4418.hasFormation: int
+teamsData.4418.formation: dict
+teamsData.4418.formation.bench: list
+teamsData.4418.formation.bench[]: dict
+teamsData.4418.formation.bench[].playerId: int
+teamsData.4418.formation.bench[].assists: str
+teamsData.4418.formation.bench[].goals: str
+teamsData.4418.formation.bench[].ownGoals: str
+teamsData.4418.formation.bench[].redCards: str
+teamsData.4418.formation.bench[].yellowCards: str
+teamsData.4418.formation.lineup: list
+teamsData.4418.formation.lineup[]: dict
+teamsData.4418.formation.lineup[].playerId: int
+teamsData.4418.formation.lineup[].assists: str
+teamsData.4418.formation.lineup[].goals: str
+teamsData.4418.formation.lineup[].ownGoals: str
+teamsData.4418.formation.lineup[].redCards: str
+teamsData.4418.formation.lineup[].yellowCards: str
+teamsData.4418.formation.substitutions: list
+teamsData.4418.formation.substitutions[]: dict
+teamsData.4418.formation.substitutions[].playerIn: int
+teamsData.4418.formation.substitutions[].assists: str
+teamsData.4418.formation.substitutions[].playerOut: int
+teamsData.4418.formation.substitutions[].minute: int
+teamsData.4418.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+groupName: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 51/51 | Missing/empty: 0 | Types: int
+date | Present: 51/51 | Missing/empty: 0 | Types: str
+dateutc | Present: 51/51 | Missing/empty: 0 | Types: str
+duration | Present: 51/51 | Missing/empty: 0 | Types: str
+gameweek | Present: 51/51 | Missing/empty: 0 | Types: int
+groupName | Present: 51/51 | Missing/empty: 0 | Types: str
+label | Present: 51/51 | Missing/empty: 0 | Types: str
+referees | Present: 51/51 | Missing/empty: 0 | Types: list
+roundId | Present: 51/51 | Missing/empty: 0 | Types: int
+seasonId | Present: 51/51 | Missing/empty: 0 | Types: int
+status | Present: 51/51 | Missing/empty: 0 | Types: str
+teamsData | Present: 51/51 | Missing/empty: 0 | Types: dict
+venue | Present: 51/51 | Missing/empty: 0 | Types: str
+winner | Present: 51/51 | Missing/empty: 0 | Types: int
+wyId | Present: 51/51 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 51
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_France.json
+============================================================
+Total matches: 380
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4405655,
+    "gameweek": 38,
+    "teamsData": {
+        "3783": {
+            "scoreET": 0,
+            "coachId": 210513,
+            "side": "home",
+            "teamId": 3783,
+            "score": 0,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 38015,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 131321,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25947,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 493412,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 27004,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 234138,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 407699,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 437636,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "90"
+                    },
+                    {
+                        "playerId": 215281,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26131,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 229427,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25715,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26399,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 28908,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "45"
+                    },
+                    {
+                        "playerId": 15004,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25647,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "34"
+                    },
+                    {
+                        "playerId": 26528,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 289359,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": "null"
+            },
+            "scoreHT": 0
+        },
+        "3767": {
+            "scoreET": 0,
+            "coachId": 3265,
+            "side": "away",
+            "teamId": 3767,
+            "score": 0,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 14862,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15062,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20394,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 356237,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3314,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26603,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 472194,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 347200,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 40539,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25418,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 4452,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3315,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 209117,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25440,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 37824,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 231138,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25439,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 471774,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "9"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 26603,
+                        "playerOut": 347200,
+                        "minute": 83
+                    },
+                    {
+                        "playerIn": 472194,
+                        "playerOut": 40539,
+                        "minute": 83
+                    }
+                ]
+            },
+            "scoreHT": 0
+        }
+    },
+    "seasonId": 181189,
+    "dateutc": "2018-05-19 19:00:00",
+    "winner": 0,
+    "venue": "Stade Michel d'Ornano",
+    "wyId": 2501056,
+    "label": "Caen - PSG, 0 - 0",
+    "date": "May 19, 2018 at 9:00:00 PM GMT+2",
+    "referees": [
+        {
+            "refereeId": 384954,
+            "role": "referee"
+        },
+        {
+            "refereeId": 379365,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 381878,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 385534,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 412
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.3783: dict
+teamsData.3783.scoreET: int
+teamsData.3783.coachId: int
+teamsData.3783.side: str
+teamsData.3783.teamId: int
+teamsData.3783.score: int
+teamsData.3783.scoreP: int
+teamsData.3783.hasFormation: int
+teamsData.3783.formation: dict
+teamsData.3783.formation.bench: list
+teamsData.3783.formation.bench[]: dict
+teamsData.3783.formation.bench[].playerId: int
+teamsData.3783.formation.bench[].ownGoals: str
+teamsData.3783.formation.bench[].redCards: str
+teamsData.3783.formation.bench[].goals: str
+teamsData.3783.formation.bench[].yellowCards: str
+teamsData.3783.formation.lineup: list
+teamsData.3783.formation.lineup[]: dict
+teamsData.3783.formation.lineup[].playerId: int
+teamsData.3783.formation.lineup[].ownGoals: str
+teamsData.3783.formation.lineup[].redCards: str
+teamsData.3783.formation.lineup[].goals: str
+teamsData.3783.formation.lineup[].yellowCards: str
+teamsData.3783.formation.substitutions: str
+teamsData.3783.scoreHT: int
+teamsData.3767: dict
+teamsData.3767.scoreET: int
+teamsData.3767.coachId: int
+teamsData.3767.side: str
+teamsData.3767.teamId: int
+teamsData.3767.score: int
+teamsData.3767.scoreP: int
+teamsData.3767.hasFormation: int
+teamsData.3767.formation: dict
+teamsData.3767.formation.bench: list
+teamsData.3767.formation.bench[]: dict
+teamsData.3767.formation.bench[].playerId: int
+teamsData.3767.formation.bench[].ownGoals: str
+teamsData.3767.formation.bench[].redCards: str
+teamsData.3767.formation.bench[].goals: str
+teamsData.3767.formation.bench[].yellowCards: str
+teamsData.3767.formation.lineup: list
+teamsData.3767.formation.lineup[]: dict
+teamsData.3767.formation.lineup[].playerId: int
+teamsData.3767.formation.lineup[].ownGoals: str
+teamsData.3767.formation.lineup[].redCards: str
+teamsData.3767.formation.lineup[].goals: str
+teamsData.3767.formation.lineup[].yellowCards: str
+teamsData.3767.formation.substitutions: list
+teamsData.3767.formation.substitutions[]: dict
+teamsData.3767.formation.substitutions[].playerIn: int
+teamsData.3767.formation.substitutions[].playerOut: int
+teamsData.3767.formation.substitutions[].minute: int
+teamsData.3767.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 380/380 | Missing/empty: 0 | Types: int
+date | Present: 380/380 | Missing/empty: 0 | Types: str
+dateutc | Present: 380/380 | Missing/empty: 0 | Types: str
+duration | Present: 380/380 | Missing/empty: 0 | Types: str
+gameweek | Present: 380/380 | Missing/empty: 0 | Types: int
+label | Present: 380/380 | Missing/empty: 0 | Types: str
+referees | Present: 380/380 | Missing/empty: 0 | Types: list
+roundId | Present: 380/380 | Missing/empty: 0 | Types: int
+seasonId | Present: 380/380 | Missing/empty: 0 | Types: int
+status | Present: 380/380 | Missing/empty: 0 | Types: str
+teamsData | Present: 380/380 | Missing/empty: 0 | Types: dict
+venue | Present: 380/380 | Missing/empty: 0 | Types: str
+winner | Present: 380/380 | Missing/empty: 0 | Types: int
+wyId | Present: 380/380 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 380
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_Germany.json
+============================================================
+Total matches: 306
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4405517,
+    "gameweek": 34,
+    "teamsData": {
+        "2444": {
+            "scoreET": 0,
+            "coachId": 14710,
+            "side": "home",
+            "teamId": 2444,
+            "score": 1,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 15797,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 471945,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 391442,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 433100,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15811,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3416,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15085,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 209091,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14732,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14726,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14736,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14817,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 134383,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3345,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 224593,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14718,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70096,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14795,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "85"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 3416,
+                        "playerOut": 209091,
+                        "minute": 46
+                    },
+                    {
+                        "playerIn": 15085,
+                        "playerOut": 14732,
+                        "minute": 68
+                    },
+                    {
+                        "playerIn": 15811,
+                        "playerOut": 14726,
+                        "minute": 71
+                    }
+                ]
+            },
+            "scoreHT": 1
+        },
+        "2445": {
+            "scoreET": 0,
+            "coachId": 293398,
+            "side": "away",
+            "teamId": 2445,
+            "score": 4,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 356908,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 254649,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15924,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 345707,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15015,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 99410,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 347366,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 14845,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "2",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 328131,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 233910,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 235597,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 224971,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14715,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15032,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14754,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 340646,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70139,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 349099,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 99410,
+                        "playerOut": 14845,
+                        "minute": 70
+                    },
+                    {
+                        "playerIn": 347366,
+                        "playerOut": 328131,
+                        "minute": 77
+                    },
+                    {
+                        "playerIn": 15015,
+                        "playerOut": 233910,
+                        "minute": 87
+                    }
+                ]
+            },
+            "scoreHT": 2
+        }
+    },
+    "seasonId": 181137,
+    "dateutc": "2018-05-12 13:30:00",
+    "winner": 2445,
+    "venue": "Allianz Arena",
+    "wyId": 2517036,
+    "label": "Bayern M\\u00fcnchen - Stuttgart, 1 - 4",
+    "date": "May 12, 2018 at 3:30:00 PM GMT+2",
+    "referees": [
+        {
+            "refereeId": 379444,
+            "role": "referee"
+        },
+        {
+            "refereeId": 383889,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 383481,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 387146,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 426
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.2444: dict
+teamsData.2444.scoreET: int
+teamsData.2444.coachId: int
+teamsData.2444.side: str
+teamsData.2444.teamId: int
+teamsData.2444.score: int
+teamsData.2444.scoreP: int
+teamsData.2444.hasFormation: int
+teamsData.2444.formation: dict
+teamsData.2444.formation.bench: list
+teamsData.2444.formation.bench[]: dict
+teamsData.2444.formation.bench[].playerId: int
+teamsData.2444.formation.bench[].ownGoals: str
+teamsData.2444.formation.bench[].redCards: str
+teamsData.2444.formation.bench[].goals: str
+teamsData.2444.formation.bench[].yellowCards: str
+teamsData.2444.formation.lineup: list
+teamsData.2444.formation.lineup[]: dict
+teamsData.2444.formation.lineup[].playerId: int
+teamsData.2444.formation.lineup[].ownGoals: str
+teamsData.2444.formation.lineup[].redCards: str
+teamsData.2444.formation.lineup[].goals: str
+teamsData.2444.formation.lineup[].yellowCards: str
+teamsData.2444.formation.substitutions: list
+teamsData.2444.formation.substitutions[]: dict
+teamsData.2444.formation.substitutions[].playerIn: int
+teamsData.2444.formation.substitutions[].playerOut: int
+teamsData.2444.formation.substitutions[].minute: int
+teamsData.2444.scoreHT: int
+teamsData.2445: dict
+teamsData.2445.scoreET: int
+teamsData.2445.coachId: int
+teamsData.2445.side: str
+teamsData.2445.teamId: int
+teamsData.2445.score: int
+teamsData.2445.scoreP: int
+teamsData.2445.hasFormation: int
+teamsData.2445.formation: dict
+teamsData.2445.formation.bench: list
+teamsData.2445.formation.bench[]: dict
+teamsData.2445.formation.bench[].playerId: int
+teamsData.2445.formation.bench[].ownGoals: str
+teamsData.2445.formation.bench[].redCards: str
+teamsData.2445.formation.bench[].goals: str
+teamsData.2445.formation.bench[].yellowCards: str
+teamsData.2445.formation.lineup: list
+teamsData.2445.formation.lineup[]: dict
+teamsData.2445.formation.lineup[].playerId: int
+teamsData.2445.formation.lineup[].ownGoals: str
+teamsData.2445.formation.lineup[].redCards: str
+teamsData.2445.formation.lineup[].goals: str
+teamsData.2445.formation.lineup[].yellowCards: str
+teamsData.2445.formation.substitutions: list
+teamsData.2445.formation.substitutions[]: dict
+teamsData.2445.formation.substitutions[].playerIn: int
+teamsData.2445.formation.substitutions[].playerOut: int
+teamsData.2445.formation.substitutions[].minute: int
+teamsData.2445.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 306/306 | Missing/empty: 0 | Types: int
+date | Present: 306/306 | Missing/empty: 0 | Types: str
+dateutc | Present: 306/306 | Missing/empty: 0 | Types: str
+duration | Present: 306/306 | Missing/empty: 0 | Types: str
+gameweek | Present: 306/306 | Missing/empty: 0 | Types: int
+label | Present: 306/306 | Missing/empty: 0 | Types: str
+referees | Present: 306/306 | Missing/empty: 0 | Types: list
+roundId | Present: 306/306 | Missing/empty: 0 | Types: int
+seasonId | Present: 306/306 | Missing/empty: 0 | Types: int
+status | Present: 306/306 | Missing/empty: 0 | Types: str
+teamsData | Present: 306/306 | Missing/empty: 0 | Types: dict
+venue | Present: 306/306 | Missing/empty: 0 | Types: str
+winner | Present: 306/306 | Missing/empty: 0 | Types: int
+wyId | Present: 306/306 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 306
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_Italy.json
+============================================================
+Total matches: 380
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4406278,
+    "gameweek": 38,
+    "teamsData": {
+        "3162": {
+            "scoreET": 0,
+            "coachId": 251025,
+            "side": "home",
+            "teamId": 3162,
+            "score": 2,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 4792,
+                        "ownGoals": "2",
+                        "redCards": "93",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20972,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 256479,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 241675,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 260250,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69417,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20460,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 101635,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20575,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7926,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 208865,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 37745,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 21384,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20550,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 130,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 346908,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 376362,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "25"
+                    },
+                    {
+                        "playerId": 166534,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "63"
+                    },
+                    {
+                        "playerId": 20561,
+                        "ownGoals": "2",
+                        "redCards": "79",
+                        "goals": "0",
+                        "yellowCards": "33"
+                    },
+                    {
+                        "playerId": 40806,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 265865,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 228928,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7965,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "36"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 37745,
+                        "playerOut": 21384,
+                        "minute": 75
+                    },
+                    {
+                        "playerIn": 208865,
+                        "playerOut": 20550,
+                        "minute": 77
+                    },
+                    {
+                        "playerIn": 7926,
+                        "playerOut": 130,
+                        "minute": 83
+                    }
+                ]
+            },
+            "scoreHT": 2
+        },
+        "3161": {
+            "scoreET": 0,
+            "coachId": 101547,
+            "side": "away",
+            "teamId": 3161,
+            "score": 3,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 3543,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 405608,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20572,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 86785,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7982,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 70161,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 298212,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 241676,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 352993,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20626,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 20519,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 20556,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3344,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 21094,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "47"
+                    },
+                    {
+                        "playerId": 20571,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3431,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "23"
+                    },
+                    {
+                        "playerId": 138408,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 206314,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69968,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "12"
+                    },
+                    {
+                        "playerId": 14812,
+                        "ownGoals": "1",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 116349,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "83"
+                    },
+                    {
+                        "playerId": 135903,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 20626,
+                        "playerOut": 20556,
+                        "minute": 60
+                    },
+                    {
+                        "playerIn": 352993,
+                        "playerOut": 3344,
+                        "minute": 67
+                    },
+                    {
+                        "playerIn": 20519,
+                        "playerOut": 21094,
+                        "minute": 79
+                    }
+                ]
+            },
+            "scoreHT": 1
+        }
+    },
+    "seasonId": 181248,
+    "dateutc": "2018-05-20 18:45:00",
+    "winner": 3161,
+    "venue": "",
+    "wyId": 2576335,
+    "label": "Lazio - Internazionale, 2 - 3",
+    "date": "May 20, 2018 at 8:45:00 PM GMT+2",
+    "referees": [
+        {
+            "refereeId": 377206,
+            "role": "referee"
+        },
+        {
+            "refereeId": 384945,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 377241,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 524
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.3162: dict
+teamsData.3162.scoreET: int
+teamsData.3162.coachId: int
+teamsData.3162.side: str
+teamsData.3162.teamId: int
+teamsData.3162.score: int
+teamsData.3162.scoreP: int
+teamsData.3162.hasFormation: int
+teamsData.3162.formation: dict
+teamsData.3162.formation.bench: list
+teamsData.3162.formation.bench[]: dict
+teamsData.3162.formation.bench[].playerId: int
+teamsData.3162.formation.bench[].ownGoals: str
+teamsData.3162.formation.bench[].redCards: str
+teamsData.3162.formation.bench[].goals: str
+teamsData.3162.formation.bench[].yellowCards: str
+teamsData.3162.formation.lineup: list
+teamsData.3162.formation.lineup[]: dict
+teamsData.3162.formation.lineup[].playerId: int
+teamsData.3162.formation.lineup[].ownGoals: str
+teamsData.3162.formation.lineup[].redCards: str
+teamsData.3162.formation.lineup[].goals: str
+teamsData.3162.formation.lineup[].yellowCards: str
+teamsData.3162.formation.substitutions: list
+teamsData.3162.formation.substitutions[]: dict
+teamsData.3162.formation.substitutions[].playerIn: int
+teamsData.3162.formation.substitutions[].playerOut: int
+teamsData.3162.formation.substitutions[].minute: int
+teamsData.3162.scoreHT: int
+teamsData.3161: dict
+teamsData.3161.scoreET: int
+teamsData.3161.coachId: int
+teamsData.3161.side: str
+teamsData.3161.teamId: int
+teamsData.3161.score: int
+teamsData.3161.scoreP: int
+teamsData.3161.hasFormation: int
+teamsData.3161.formation: dict
+teamsData.3161.formation.bench: list
+teamsData.3161.formation.bench[]: dict
+teamsData.3161.formation.bench[].playerId: int
+teamsData.3161.formation.bench[].ownGoals: str
+teamsData.3161.formation.bench[].redCards: str
+teamsData.3161.formation.bench[].goals: str
+teamsData.3161.formation.bench[].yellowCards: str
+teamsData.3161.formation.lineup: list
+teamsData.3161.formation.lineup[]: dict
+teamsData.3161.formation.lineup[].playerId: int
+teamsData.3161.formation.lineup[].ownGoals: str
+teamsData.3161.formation.lineup[].redCards: str
+teamsData.3161.formation.lineup[].goals: str
+teamsData.3161.formation.lineup[].yellowCards: str
+teamsData.3161.formation.substitutions: list
+teamsData.3161.formation.substitutions[]: dict
+teamsData.3161.formation.substitutions[].playerIn: int
+teamsData.3161.formation.substitutions[].playerOut: int
+teamsData.3161.formation.substitutions[].minute: int
+teamsData.3161.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 380/380 | Missing/empty: 0 | Types: int
+date | Present: 380/380 | Missing/empty: 0 | Types: str
+dateutc | Present: 380/380 | Missing/empty: 0 | Types: str
+duration | Present: 380/380 | Missing/empty: 0 | Types: str
+gameweek | Present: 380/380 | Missing/empty: 0 | Types: int
+label | Present: 380/380 | Missing/empty: 0 | Types: str
+referees | Present: 380/380 | Missing/empty: 0 | Types: list
+roundId | Present: 380/380 | Missing/empty: 0 | Types: int
+seasonId | Present: 380/380 | Missing/empty: 0 | Types: int
+status | Present: 380/380 | Missing/empty: 0 | Types: str
+teamsData | Present: 380/380 | Missing/empty: 0 | Types: dict
+venue | Present: 380/380 | Missing/empty: 106 | Types: str
+winner | Present: 380/380 | Missing/empty: 0 | Types: int
+wyId | Present: 380/380 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 380
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_Spain.json
+============================================================
+Total matches: 380
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4406122,
+    "gameweek": 38,
+    "teamsData": {
+        "676": {
+            "scoreET": 0,
+            "coachId": 92894,
+            "side": "home",
+            "teamId": 676,
+            "score": 1,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 211885,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 4256,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25701,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 33,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3291,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3359,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8323,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 286390,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3802,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "1",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3353,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3476,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "75"
+                    },
+                    {
+                        "playerId": 3346,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 222770,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3341,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 15008,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3269,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "72"
+                    },
+                    {
+                        "playerId": 256634,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7972,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "43"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 8323,
+                        "playerOut": 286390,
+                        "minute": 54
+                    },
+                    {
+                        "playerIn": 3359,
+                        "playerOut": 3802,
+                        "minute": 67
+                    },
+                    {
+                        "playerIn": 3291,
+                        "playerOut": 3353,
+                        "minute": 82
+                    }
+                ]
+            },
+            "scoreHT": 0
+        },
+        "687": {
+            "scoreET": 0,
+            "coachId": 355598,
+            "side": "away",
+            "teamId": 687,
+            "score": 0,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 3677,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 86212,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 279571,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 395114,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3678,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 278289,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3282,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 261127,
+                        "ownGoals": "2",
+                        "redCards": "0",
+                        "goals": "0",
+                        "yellowCards": "53"
+                    },
+                    {
+                        "playerId": 278288,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3680,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 355599,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3667,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3676,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 225996,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3994,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3576,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 40770,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3828,
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "goals": "null",
+                        "yellowCards": "42"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 3282,
+                        "playerOut": 261127,
+                        "minute": 63
+                    },
+                    {
+                        "playerIn": 278289,
+                        "playerOut": 278288,
+                        "minute": 71
+                    },
+                    {
+                        "playerIn": 3678,
+                        "playerOut": 3680,
+                        "minute": 89
+                    }
+                ]
+            },
+            "scoreHT": 0
+        }
+    },
+    "seasonId": 181144,
+    "dateutc": "2018-05-20 18:45:00",
+    "winner": 676,
+    "venue": "Camp Nou",
+    "wyId": 2565922,
+    "label": "Barcelona - Real Sociedad, 1 - 0",
+    "date": "May 20, 2018 at 8:45:00 PM GMT+2",
+    "referees": [
+        {
+            "refereeId": 398931,
+            "role": "referee"
+        },
+        {
+            "refereeId": 398916,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 398961,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 395391,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 795
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.676: dict
+teamsData.676.scoreET: int
+teamsData.676.coachId: int
+teamsData.676.side: str
+teamsData.676.teamId: int
+teamsData.676.score: int
+teamsData.676.scoreP: int
+teamsData.676.hasFormation: int
+teamsData.676.formation: dict
+teamsData.676.formation.bench: list
+teamsData.676.formation.bench[]: dict
+teamsData.676.formation.bench[].playerId: int
+teamsData.676.formation.bench[].ownGoals: str
+teamsData.676.formation.bench[].redCards: str
+teamsData.676.formation.bench[].goals: str
+teamsData.676.formation.bench[].yellowCards: str
+teamsData.676.formation.lineup: list
+teamsData.676.formation.lineup[]: dict
+teamsData.676.formation.lineup[].playerId: int
+teamsData.676.formation.lineup[].ownGoals: str
+teamsData.676.formation.lineup[].redCards: str
+teamsData.676.formation.lineup[].goals: str
+teamsData.676.formation.lineup[].yellowCards: str
+teamsData.676.formation.substitutions: list
+teamsData.676.formation.substitutions[]: dict
+teamsData.676.formation.substitutions[].playerIn: int
+teamsData.676.formation.substitutions[].playerOut: int
+teamsData.676.formation.substitutions[].minute: int
+teamsData.676.scoreHT: int
+teamsData.687: dict
+teamsData.687.scoreET: int
+teamsData.687.coachId: int
+teamsData.687.side: str
+teamsData.687.teamId: int
+teamsData.687.score: int
+teamsData.687.scoreP: int
+teamsData.687.hasFormation: int
+teamsData.687.formation: dict
+teamsData.687.formation.bench: list
+teamsData.687.formation.bench[]: dict
+teamsData.687.formation.bench[].playerId: int
+teamsData.687.formation.bench[].ownGoals: str
+teamsData.687.formation.bench[].redCards: str
+teamsData.687.formation.bench[].goals: str
+teamsData.687.formation.bench[].yellowCards: str
+teamsData.687.formation.lineup: list
+teamsData.687.formation.lineup[]: dict
+teamsData.687.formation.lineup[].playerId: int
+teamsData.687.formation.lineup[].ownGoals: str
+teamsData.687.formation.lineup[].redCards: str
+teamsData.687.formation.lineup[].goals: str
+teamsData.687.formation.lineup[].yellowCards: str
+teamsData.687.formation.substitutions: list
+teamsData.687.formation.substitutions[]: dict
+teamsData.687.formation.substitutions[].playerIn: int
+teamsData.687.formation.substitutions[].playerOut: int
+teamsData.687.formation.substitutions[].minute: int
+teamsData.687.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 380/380 | Missing/empty: 0 | Types: int
+date | Present: 380/380 | Missing/empty: 0 | Types: str
+dateutc | Present: 380/380 | Missing/empty: 0 | Types: str
+duration | Present: 380/380 | Missing/empty: 0 | Types: str
+gameweek | Present: 380/380 | Missing/empty: 0 | Types: int
+label | Present: 380/380 | Missing/empty: 0 | Types: str
+referees | Present: 380/380 | Missing/empty: 0 | Types: list
+roundId | Present: 380/380 | Missing/empty: 0 | Types: int
+seasonId | Present: 380/380 | Missing/empty: 0 | Types: int
+status | Present: 380/380 | Missing/empty: 0 | Types: str
+teamsData | Present: 380/380 | Missing/empty: 0 | Types: dict
+venue | Present: 380/380 | Missing/empty: 0 | Types: str
+winner | Present: 380/380 | Missing/empty: 0 | Types: int
+wyId | Present: 380/380 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 380
+Duplicate IDs: 0
+
+============================================================
+FILE: matches_World_Cup.json
+============================================================
+Total matches: 64
+
+===== FIRST MATCH =====
+{
+    "status": "Played",
+    "roundId": 4165368,
+    "gameweek": 0,
+    "teamsData": {
+        "9598": {
+            "scoreET": 0,
+            "coachId": 122788,
+            "side": "away",
+            "teamId": 9598,
+            "score": 2,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 69964,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69353,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 212604,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69400,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 230626,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69404,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 135784,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14771,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 231713,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69411,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 135810,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 69616,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 105361,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69409,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "92"
+                    },
+                    {
+                        "playerId": 25393,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 135747,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14943,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "1",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3476,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8287,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69396,
+                        "assists": "1",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 69968,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 14812,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 69411,
+                        "assists": "0",
+                        "playerOut": 69616,
+                        "minute": 71
+                    },
+                    {
+                        "playerIn": 135810,
+                        "assists": "0",
+                        "playerOut": 105361,
+                        "minute": 81
+                    }
+                ]
+            },
+            "scoreHT": 1
+        },
+        "4418": {
+            "scoreET": 0,
+            "coachId": 25549,
+            "side": "home",
+            "teamId": 4418,
+            "score": 4,
+            "scoreP": 0,
+            "hasFormation": 1,
+            "formation": {
+                "bench": [
+                    {
+                        "playerId": 25418,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26196,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25552,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3276,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 28922,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25770,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 286390,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 231138,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26136,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 209091,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 8200,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 28115,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "lineup": [
+                    {
+                        "playerId": 31528,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "27"
+                    },
+                    {
+                        "playerId": 25437,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 26010,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 3309,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 7936,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 353833,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 340646,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25397,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 279545,
+                        "assists": "0",
+                        "goals": "0",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "41"
+                    },
+                    {
+                        "playerId": 3682,
+                        "assists": "0",
+                        "goals": "1",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    },
+                    {
+                        "playerId": 25381,
+                        "assists": "0",
+                        "goals": "null",
+                        "ownGoals": "0",
+                        "redCards": "0",
+                        "yellowCards": "0"
+                    }
+                ],
+                "substitutions": [
+                    {
+                        "playerIn": 8200,
+                        "assists": "0",
+                        "playerOut": 31528,
+                        "minute": 55
+                    },
+                    {
+                        "playerIn": 209091,
+                        "assists": "0",
+                        "playerOut": 25437,
+                        "minute": 73
+                    },
+                    {
+                        "playerIn": 28115,
+                        "assists": "0",
+                        "playerOut": 26010,
+                        "minute": 81
+                    }
+                ]
+            },
+            "scoreHT": 2
+        }
+    },
+    "seasonId": 10078,
+    "dateutc": "2018-07-15 15:00:00",
+    "winner": 4418,
+    "venue": "Olimpiyskiy stadion Luzhniki",
+    "wyId": 2058017,
+    "label": "France - Croatia, 4 - 2",
+    "date": "July 15, 2018 at 5:00:00 PM GMT+2",
+    "groupName": "",
+    "referees": [
+        {
+            "refereeId": 378051,
+            "role": "referee"
+        },
+        {
+            "refereeId": 378038,
+            "role": "firstAssistant"
+        },
+        {
+            "refereeId": 378060,
+            "role": "secondAssistant"
+        },
+        {
+            "refereeId": 377215,
+            "role": "fourthOfficial"
+        }
+    ],
+    "duration": "Regular",
+    "competitionId": 28
+}
+
+===== FIELD STRUCTURE =====
+status: str
+roundId: int
+gameweek: int
+teamsData: dict
+teamsData.9598: dict
+teamsData.9598.scoreET: int
+teamsData.9598.coachId: int
+teamsData.9598.side: str
+teamsData.9598.teamId: int
+teamsData.9598.score: int
+teamsData.9598.scoreP: int
+teamsData.9598.hasFormation: int
+teamsData.9598.formation: dict
+teamsData.9598.formation.bench: list
+teamsData.9598.formation.bench[]: dict
+teamsData.9598.formation.bench[].playerId: int
+teamsData.9598.formation.bench[].assists: str
+teamsData.9598.formation.bench[].goals: str
+teamsData.9598.formation.bench[].ownGoals: str
+teamsData.9598.formation.bench[].redCards: str
+teamsData.9598.formation.bench[].yellowCards: str
+teamsData.9598.formation.lineup: list
+teamsData.9598.formation.lineup[]: dict
+teamsData.9598.formation.lineup[].playerId: int
+teamsData.9598.formation.lineup[].assists: str
+teamsData.9598.formation.lineup[].goals: str
+teamsData.9598.formation.lineup[].ownGoals: str
+teamsData.9598.formation.lineup[].redCards: str
+teamsData.9598.formation.lineup[].yellowCards: str
+teamsData.9598.formation.substitutions: list
+teamsData.9598.formation.substitutions[]: dict
+teamsData.9598.formation.substitutions[].playerIn: int
+teamsData.9598.formation.substitutions[].assists: str
+teamsData.9598.formation.substitutions[].playerOut: int
+teamsData.9598.formation.substitutions[].minute: int
+teamsData.9598.scoreHT: int
+teamsData.4418: dict
+teamsData.4418.scoreET: int
+teamsData.4418.coachId: int
+teamsData.4418.side: str
+teamsData.4418.teamId: int
+teamsData.4418.score: int
+teamsData.4418.scoreP: int
+teamsData.4418.hasFormation: int
+teamsData.4418.formation: dict
+teamsData.4418.formation.bench: list
+teamsData.4418.formation.bench[]: dict
+teamsData.4418.formation.bench[].playerId: int
+teamsData.4418.formation.bench[].assists: str
+teamsData.4418.formation.bench[].goals: str
+teamsData.4418.formation.bench[].ownGoals: str
+teamsData.4418.formation.bench[].redCards: str
+teamsData.4418.formation.bench[].yellowCards: str
+teamsData.4418.formation.lineup: list
+teamsData.4418.formation.lineup[]: dict
+teamsData.4418.formation.lineup[].playerId: int
+teamsData.4418.formation.lineup[].assists: str
+teamsData.4418.formation.lineup[].goals: str
+teamsData.4418.formation.lineup[].ownGoals: str
+teamsData.4418.formation.lineup[].redCards: str
+teamsData.4418.formation.lineup[].yellowCards: str
+teamsData.4418.formation.substitutions: list
+teamsData.4418.formation.substitutions[]: dict
+teamsData.4418.formation.substitutions[].playerIn: int
+teamsData.4418.formation.substitutions[].assists: str
+teamsData.4418.formation.substitutions[].playerOut: int
+teamsData.4418.formation.substitutions[].minute: int
+teamsData.4418.scoreHT: int
+seasonId: int
+dateutc: str
+winner: int
+venue: str
+wyId: int
+label: str
+date: str
+groupName: str
+referees: list
+referees[]: dict
+referees[].refereeId: int
+referees[].role: str
+duration: str
+competitionId: int
+
+===== FIELD COVERAGE =====
+competitionId | Present: 64/64 | Missing/empty: 0 | Types: int
+date | Present: 64/64 | Missing/empty: 0 | Types: str
+dateutc | Present: 64/64 | Missing/empty: 0 | Types: str
+duration | Present: 64/64 | Missing/empty: 0 | Types: str
+gameweek | Present: 64/64 | Missing/empty: 0 | Types: int
+groupName | Present: 64/64 | Missing/empty: 16 | Types: str
+label | Present: 64/64 | Missing/empty: 0 | Types: str
+referees | Present: 64/64 | Missing/empty: 0 | Types: list
+roundId | Present: 64/64 | Missing/empty: 0 | Types: int
+seasonId | Present: 64/64 | Missing/empty: 0 | Types: int
+status | Present: 64/64 | Missing/empty: 0 | Types: str
+teamsData | Present: 64/64 | Missing/empty: 0 | Types: dict
+venue | Present: 64/64 | Missing/empty: 0 | Types: str
+winner | Present: 64/64 | Missing/empty: 0 | Types: int
+wyId | Present: 64/64 | Missing/empty: 0 | Types: int
+
+===== MATCH IDENTIFIERS =====
+Unique IDs: 64
+Duplicate IDs: 0
+
+===== OVERALL SUMMARY =====
+Total competitions/files: 7
+Total matches: 1941

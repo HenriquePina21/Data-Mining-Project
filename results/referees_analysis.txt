@@ -1,0 +1,58 @@
+===== REFEREES_RECOVERED.JSON EXPLORATION =====
+
+Total records: 626
+
+===== FIRST RECORD =====
+{
+    "wyId": 378217,
+    "shortName": "A. Guzmán",
+    "firstName": "Alexander",
+    "middleName": "",
+    "lastName": "Guzmán Bonilla",
+    "birthDate": null,
+    "birthArea": {
+        "id": 170,
+        "alpha2code": "CO",
+        "alpha3code": "COL",
+        "name": "Colombia"
+    },
+    "passportArea": {
+        "id": 170,
+        "alpha2code": "CO",
+        "alpha3code": "COL",
+        "name": "Colombia"
+    }
+}
+
+===== TOP-LEVEL FIELDS =====
+birthArea | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'dict': 626}
+birthDate | Present: 626/626 | Absent: 0 | Null/empty: 236 | Types: {'null': 236, 'str': 390}
+firstName | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'str': 626}
+lastName | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'str': 626}
+middleName | Present: 626/626 | Absent: 0 | Null/empty: 626 | Types: {'str': 626}
+passportArea | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'dict': 626}
+shortName | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'str': 626}
+wyId | Present: 626/626 | Absent: 0 | Null/empty: 0 | Types: {'int': 626}
+
+===== NESTED FIELD STRUCTURE =====
+birthArea: {'dict': 626}
+birthArea.alpha2code: {'str': 626}
+birthArea.alpha3code: {'str': 626}
+birthArea.id: {'int': 626}
+birthArea.name: {'str': 626}
+birthDate: {'null': 236, 'str': 390}
+firstName: {'str': 626}
+lastName: {'str': 626}
+middleName: {'str': 626}
+passportArea: {'dict': 626}
+passportArea.alpha2code: {'str': 625, 'null': 1}
+passportArea.alpha3code: {'str': 625, 'null': 1}
+passportArea.id: {'int': 626}
+passportArea.name: {'str': 625, 'null': 1}
+shortName: {'str': 626}
+wyId: {'int': 626}
+
+===== IDENTIFIERS =====
+Records with wyId: 626
+Unique IDs: 626
+Duplicate IDs: 0

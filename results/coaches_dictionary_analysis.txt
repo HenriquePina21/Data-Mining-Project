@@ -1,0 +1,245 @@
+===== COACHES DICTIONARY =====
+
+Total coaches: 208
+Missing birth dates: 2
+Unknown team references: 28
+
+===== UNKNOWN TEAMS =====
+15444: 1
+723: 1
+3235: 1
+5187: 1
+3254: 1
+9134: 1
+6407: 1
+22275: 1
+16444: 1
+12814: 1
+741: 1
+1630: 1
+4492: 1
+2472: 1
+3111: 1
+11255: 1
+5655: 1
+13510: 1
+1620: 1
+58165: 1
+8514: 1
+39800: 1
+3798: 1
+763: 1
+1642: 1
+1634: 1
+24: 1
+15633: 1
+
+===== COACHES =====
+101547 | Luciano Spalletti | Italy | Internazionale
+101575 | Leonid Slutsky | Russia | None
+107408 | Tae-Yong Shin | Korea Republic | None
+112633 | Juan Carlos Osorio Arbeláez | Colombia | None
+116503 | Diego Martín Alonso López | Uruguay | None
+117648 | Luis Francisco Zubeldía | Argentina | None
+122788 | Zlatko Dalic | Croatia | None
+134090 | Bert van Marwijk | Netherlands | None
+134151 | Vicente Del Bosque | Spain | None
+134365 | Joachim Löw | Germany | Germany
+134976 | Erik Hamrén | Sweden | None
+135480 | Giovanni De Biasi | Italy | None
+135542 | Marcel Koller | Switzerland | None
+136439 | Chris Coleman | Wales | None
+136612 | Carlos Manuel Brito Leal Queiróz | Portugal | None
+136636 | Michael O'Neill | Northern Ireland | None
+137379 | José Néstor Pekerman | Argentina | None
+137521 | Fernando Manuel Fernandes da Costa Santos | Portugal | None
+139142 | Óscar Washington Tabárez Silva | Uruguay | None
+140684 | Hervé Renard | France | None
+142913 | Gernot Rohr | Germany | None
+143326 | Aliou Cissé | Senegal | None
+145007 | Andries Jonker | Netherlands | None
+14710 | Josef Heynckes | Germany | None
+14735 | Bruno Labbadia | Germany | Wolfsburg
+14791 | Jürgen Klopp | Germany | Liverpool
+149026 | Tony Pulis | Wales | None
+149135 | Thierry Laurey | France | Strasbourg
+14977 | Christian Streich | Germany | Freiburg
+15005 | Lucien Favre | Switzerland | Borussia Dortmund
+15114 | Dieter Hecking | Germany | Borussia M'gladbach
+15470 | Heiko Herrlich | Germany | None
+15824 | Ralph Hasenhüttl | Austria | Southampton
+167037 | José  Mel Pérez | Spain | Las Palmas
+167044 | Pablo Javier Machín Díez | Spain | None
+16837 | Alois Schwartz | Germany | None
+169425 | Enrique  Sánchez Flores | Spain | None
+17121 | Dirk Schuster | Germany | None
+18572 | David Wagner | United States | None
+18702 | Martin Schmidt | Switzerland | Augsburg
+18987 | Pál Dárdai | Hungary | Hertha BSC
+190909 | Willy Sagnol | France | None
+198390 | Ivan Juric | Croatia | None
+19925 | André Breitenreiter | Germany | None
+20386 | Massimiliano Allegri | Italy | Juventus
+20407 | Ivan Gennaro Gattuso | Italy | Milan
+20454 | Antonio Conte | Italy | None
+20481 | Roberto Donadoni | Italy | None
+20508 | Claudio Ranieri | Italy | Roma
+20603 | Giuseppe Iachini | Italy | None
+20665 | Stefano Pioli | Italy | None
+206965 | Marc Wilmots | Belgium | None
+20747 | Massimo Oddo | Italy | None
+20860 | Davide Ballardini | Italy | None
+209010 | Claude Puel | France | None
+209364 | Nabil Maâloul | Tunisia | None
+210074 | Marcelino García Toral | Spain | Valencia
+210116 | Gian Piero Gasperini | Italy | Atalanta
+210119 | Eusebio Di Francesco | Italy | None
+210120 | Siniša Mihajlović | Serbia | Bologna
+210121 | Marco Giampaolo | Italy | Sampdoria
+210146 | Antoine Kombouare | France | Dijon
+210152 | Luigi Delneri | Italy | None
+210205 | Lars Lagerbäck | Sweden | None
+210252 | Maurizio Sarri | Italy | Chelsea
+210254 | Fabio Pecchia | Italy | None
+210513 | Patrice Garande | France | None
+21061 | Vincenzo Montella | Italy | Fiorentina
+210700 | Rafael Benítez Maudes | Spain | Newcastle United
+210701 | Vladimir Petković | Switzerland | None
+210902 | Bernd Storck | Germany | None
+211238 | Bruno Génésio | France | Olympique Lyonnais
+21155 | Walter Mazzarri | Italy | Torino
+21414 | Davide Nicola | Italy | None
+215903 | Mickaël Debeve | France | None
+21603 | Rolando Maran | Italy | Cagliari
+216136 | Sabri Lamouchi | France | None
+218066 | Óscar García Junyent | Spain | None
+220743 | Olivier Dall’Oglio | France | None
+225952 | Francisco  Escriba Segura | Spain | Celta de Vigo
+228372 | Sandro Schwarz | Germany | Mainz 05
+228386 | Christian Titz | Germany | None
+228969 | Pascal Dupraz | France | None
+230918 | Abelardo Fernández Antuña | Spain | Deportivo Alavés
+23551 | Massimo Rastelli | Italy | None
+240612 | Francisco José López Fernández | Spain | Levante
+246913 | Marco Baroni | Italy | None
+248800 | Mikhail Ivanovich Fomenko | Ukraine | None
+251025 | Simone Inzaghi | Italy | Lazio
+251044 | Luis Diego López Breijo | Uruguay | None
+251201 | Niko Kovač | Croatia | Bayern München
+254174 | Mauricio Pellegrino | Argentina | Leganés
+25549 | Didier Deschamps | France | France
+25606 | Jean Louis Garcia | France | None
+25683 | Julien Sablé | France | Saint-Étienne
+25691 | Rudi Garcia | France | Olympique Marseille
+25751 | Frédéric Hantz | France | None
+25842 | Christophe Galtier | France | Lille
+25926 | Jocelyn Gourvennec | France | Guingamp
+259751 | Markus  Gisdol | Germany | None
+26012 | Christian Gourcuff | France | None
+261661 | Christian Bucchi | Italy | Benevento
+261672 | Alexander Nouri | Germany | None
+26213 | Michel  Der Zakarian | Armenia | Montpellier
+26243 | Stéphane Moulin | France | Angers
+26272 | Philippe Hinschberger | France | None
+264893 | Stanislav Salamovich Cherchesov | Russia | None
+264939 | José Miguel Campos Rodríguez | Spain | None
+266521 | Peter Stöger | Austria | None
+266522 | Stefan  Ruthenbeck | Germany | None
+267136 | Josep  Guardiola i Sala | Spain | Manchester City
+267555 | Igor Tudor | Croatia | Udinese
+26812 | Christophe Pélissier | France | Amiens SC
+268775 | Frank de Boer | Netherlands | None
+268779 | Ronald Koeman | Netherlands | None
+268998 | Jan Kozák | Slovakia | None
+269087 | Carlo Ancelotti | Italy | Napoli
+269869 | Slaven Bilić | Croatia | None
+270032 | Fabio Pecchia | Italy | None
+270285 | Jean-Louis Gasset | France | Saint-Étienne
+272299 | Julian Nagelsmann | Germany | Hoffenheim
+272869 | Antonio Conte | Italy | None
+272970 | Lorenzo D'Anna | Italy | None
+275283 | Zinédine Zidane | France | Real Madrid
+275291 | Juan Rubén Uría Corral | Spain | None
+275580 | César Domingo Mendiondo López | Brazil | None
+276858 | Gareth Southgate | England | None
+28158 | José Pinot | France | None
+287082 | Walter Zenga | Italy | None
+292863 | Mauricio Roberto Pochettino Trossero | Argentina | Tottenham Hotspur
+292972 | José Ángel Ziganda Lacunza | Spain | None
+293398 | Tayfun Korkut | Turkey | None
+295160 | Francisco Martín Ayestarán Barandiarán | Spain | None
+296896 | Manuel Baum | Germany | None
+301696 | Juan Ramón López Muñiz | Spain | None
+32573 | Carlos Augusto Soares da Costa Faria Carvalhal | Portugal | None
+32637 | Fatih Terim | Turkey | None
+3265 | Unai Emery Etxegoien | Spain | Arsenal
+3295 | José Mario Felix dos Santos Mourinho | Portugal | None
+33204 | Héctor Raúl Cúper | Argentina | None
+333560 | Bernd Hollerbach | Germany | None
+333641 | Fernando  Ruiz Hierro | Spain | None
+333782 | Craig Shakespeare | England | None
+337062 | Javier Antonio Cabello Rubio | Spain | None
+3396 | Marcelo Alberto Bielsa Caldera | Argentina | None
+3427 | Diego Pablo Simeone | Argentina | Atlético Madrid
+3454 | José Miguel  González Martín del Campo | Spain | None
+3485 | José Luis Mendilibar Etxebarria | Spain | Eibar
+3500 | Javier Calleja Revilla | Spain | Villarreal
+355598 | Imanol Alguacil Barrenetxea | Spain | None
+357389 | Leonardo Semplici | Italy | SPAL
+360105 | Anghel Iordănescu | Romania | None
+360949 | Fernando Da Cruz | France | None
+3630 | Joaquín  de Jesús Caparrós Camino | Spain | None
+367510 | Florian Kohfeldt | Germany | Werder Bremen
+381291 | Paul Clement | England | None
+3880 | Juan Carlos Unzué Labiano | Spain | None
+391523 | Hannes Wolf | Germany | Hamburger SV
+40532 | Adenor Leonardo Bacchi | Brazil | Brazil
+4054 | José Manuel González López | Spain | None
+4107 | José Bordalás Jiménez | Spain | Getafe
+420376 | André Hofschneider | Germany | None
+4258 | Francisco Jémez Martín | Spain | None
+434992 | David Unsworth | England | None
+444778 | David Gallego Rodríguez | Spain | None
+447924 | Domenico Tedesco | Italy | None
+4784 | Eusebio Sacristán Mena | Spain | Girona
+484354 | Óscar Antonio Ramírez Hernández | Costa Rica | None
+51239 | Janne Andersson | Sweden | None
+5149 | Manuel Márquez Roca | Spain | None
+525079 | Cristóbal Parralo Aguilera | Spain | None
+5298 | Enrique Setién Solar | Spain | Real Betis
+531745 | Francisco de Míguel Moreno | Spain | Newcastle United
+5326 | Asier Garitano Aguirrezábal | Spain | None
+537833 | Francisco Ortiz Rivas | Spain | Las Palmas
+54577 | Åge Fridtjof Hareide | Norway | None
+546966 | Mladen Krstajić | Serbia | Serbia
+57369 | Heimir Hallgrímsson | Iceland | None
+638 | Peter Bosz | Netherlands | Bayer Leverkusen
+69952 | Ante Čačić | Croatia | None
+70160 | José Leonardo Nunes Alves Sousa Jardim | Portugal | Monaco
+71037 | Marco Alexandre Saraiva da Silva | Portugal | Everton
+7845 | Arsène Wenger | France | None
+7973 | Alan  Pardew | England | None
+8093 | Chris Hughton | Ireland Republic | Brighton & Hove Albion
+8214 | Michael  Appleton | England | None
+8235 | David  Moyes | Scotland | None
+82503 | Pavel Vrba | Czech Republic | None
+8329 | Paul  Lambert | Scotland | None
+8357 | Roy Hodgson | England | Crystal Palace
+83888 | Roberto De Zerbi | Italy | Sassuolo
+8512 | Martin O'Neill | Northern Ireland | None
+8541 | Sam Allardyce | England | None
+8605 | Roberto Martínez Montoliú | Spain | None
+86569 | Juan Antonio Pizzi Torroja | Spain | None
+86604 | Ricardo Alberto Gareca Nardi | Argentina | None
+8880 | Sean Dyche | England | Burnley
+8934 | Eddie Howe | England | AFC Bournemouth
+89543 | Jorge Luis Sampaoli Moya | Argentina | None
+90162 | Manuel Eduardo Berizzo | Argentina | None
+9054 | Mark Hughes | Wales | None
+9092 | Gustavo Augusto Poyet Domínguez | Uruguay | None
+90948 | Hernán Darío Gómez Jaramillo | Colombia | None
+92894 | Ernesto Valverde Tejedor | Spain | Barcelona
+93112 | Javier Gracia Carlos | Spain | Watford
+9454 | Gary Megson | England | None
+94654 | Akira Nishino | Japan | None
+99428 | Adam Nawałka | Poland | None

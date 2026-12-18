@@ -1,0 +1,246 @@
+===== M6-H PLAYER ZONE EXPLANATIONS =====
+
+These are illustrative positions selected
+from previously generated winner maps.
+They are not independent validation results.
+
+======================================================================
+Salah — pé direito — interior da área
+======================================================================
+
+Position: x=94.31m, y=33.00m
+Winner advantage: 1.683 pp
+Eligible grid cells in region: 47
+
+===== COMPARISON AT IDENTICAL POSITION =====
+
+Player               Global    Player      Type      M6-H
+Mohamed Salah       21.475%   24.931%   25.218%   25.969%
+R. Mahrez           21.475%   24.156%   24.230%   24.286%
+H. Kane             23.461%   25.800%   24.946%   23.775%
+
+===== WHY DO THE PROBABILITIES CHANGE? =====
+
+Mohamed Salah
+  Finish type: weak_foot
+  Global -> Player: +3.457 pp
+  Player -> Type:  +0.286 pp
+  Type -> Spatial: +0.752 pp
+  Total adjustment: +4.495 pp
+  Log-odds corrections (global/type/local): +0.1943 / +0.0152 / +0.0395
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 85
+  Same-type OOF shots: 8
+  Same-type goals: 2
+  Same-type adjusted xG: 1.085
+  Shots within 18m: 8
+  Sum of Gaussian weights: 2.6652
+  Effective weighted shots: 4.84
+  Weighted goals - expected: +0.4105
+  Weighted information: 0.3962
+
+R. Mahrez
+  Finish type: weak_foot
+  Global -> Player: +2.681 pp
+  Player -> Type:  +0.074 pp
+  Type -> Spatial: +0.057 pp
+  Total adjustment: +2.812 pp
+  Log-odds corrections (global/type/local): +0.1524 / +0.0040 / +0.0031
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 38
+  Same-type OOF shots: 6
+  Same-type goals: 1
+  Same-type adjusted xG: 0.758
+  Shots within 18m: 5
+  Sum of Gaussian weights: 1.9109
+  Effective weighted shots: 2.85
+  Weighted goals - expected: +0.0318
+  Weighted information: 0.2997
+
+H. Kane
+  Finish type: dominant_foot
+  Global -> Player: +2.339 pp
+  Player -> Type:  -0.854 pp
+  Type -> Spatial: -1.171 pp
+  Total adjustment: +0.313 pp
+  Log-odds corrections (global/type/local): +0.1260 / -0.0451 / -0.0636
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 117
+  Same-type OOF shots: 70
+  Same-type goals: 5
+  Same-type adjusted xG: 7.707
+  Shots within 18m: 57
+  Sum of Gaussian weights: 14.7951
+  Effective weighted shots: 27.49
+  Weighted goals - expected: -0.7813
+  Weighted information: 2.2928
+
+======================================================================
+Kane — pé direito — entrada da área
+======================================================================
+
+Position: x=88.47m, y=33.00m
+Winner advantage: 1.311 pp
+Eligible grid cells in region: 12
+
+===== COMPARISON AT IDENTICAL POSITION =====
+
+Player               Global    Player      Type      M6-H
+H. Kane             10.313%   11.538%   11.086%   10.231%
+Mohamed Salah        7.263%    8.685%    8.807%    8.919%
+R. Mahrez            7.263%    8.359%    8.389%    8.411%
+
+===== WHY DO THE PROBABILITIES CHANGE? =====
+
+H. Kane
+  Finish type: dominant_foot
+  Global -> Player: +1.226 pp
+  Player -> Type:  -0.453 pp
+  Type -> Spatial: -0.855 pp
+  Total adjustment: -0.082 pp
+  Log-odds corrections (global/type/local): +0.1260 / -0.0451 / -0.0899
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 117
+  Same-type OOF shots: 70
+  Same-type goals: 5
+  Same-type adjusted xG: 7.707
+  Shots within 18m: 64
+  Sum of Gaussian weights: 15.9451
+  Effective weighted shots: 36.68
+  Weighted goals - expected: -1.0415
+  Weighted information: 1.5908
+
+Mohamed Salah
+  Finish type: weak_foot
+  Global -> Player: +1.422 pp
+  Player -> Type:  +0.122 pp
+  Type -> Spatial: +0.113 pp
+  Total adjustment: +1.656 pp
+  Log-odds corrections (global/type/local): +0.1943 / +0.0152 / +0.0139
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 85
+  Same-type OOF shots: 8
+  Same-type goals: 2
+  Same-type adjusted xG: 1.085
+  Shots within 18m: 8
+  Sum of Gaussian weights: 2.2662
+  Effective weighted shots: 4.61
+  Weighted goals - expected: +0.1431
+  Weighted information: 0.2682
+
+R. Mahrez
+  Finish type: weak_foot
+  Global -> Player: +1.096 pp
+  Player -> Type:  +0.031 pp
+  Type -> Spatial: +0.021 pp
+  Total adjustment: +1.148 pp
+  Log-odds corrections (global/type/local): +0.1524 / +0.0040 / +0.0028
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 38
+  Same-type OOF shots: 6
+  Same-type goals: 1
+  Same-type adjusted xG: 0.758
+  Shots within 18m: 5
+  Sum of Gaussian weights: 1.8072
+  Effective weighted shots: 3.46
+  Weighted goals - expected: +0.0285
+  Weighted information: 0.2159
+
+======================================================================
+Mahrez — pé esquerdo — zona superior
+======================================================================
+
+Position: x=94.31m, y=47.00m
+Winner advantage: 0.519 pp
+Eligible grid cells in region: 17
+
+===== COMPARISON AT IDENTICAL POSITION =====
+
+Player               Global    Player      Type      M6-H
+R. Mahrez            7.150%    8.230%    8.652%    9.487%
+Mohamed Salah        7.150%    8.551%    9.053%    8.968%
+H. Kane              6.521%    7.333%    7.680%    7.888%
+
+===== WHY DO THE PROBABILITIES CHANGE? =====
+
+R. Mahrez
+  Finish type: dominant_foot
+  Global -> Player: +1.080 pp
+  Player -> Type:  +0.422 pp
+  Type -> Spatial: +0.835 pp
+  Total adjustment: +2.337 pp
+  Log-odds corrections (global/type/local): +0.1524 / +0.0546 / +0.1013
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 38
+  Same-type OOF shots: 31
+  Same-type goals: 6
+  Same-type adjusted xG: 2.721
+  Shots within 18m: 16
+  Sum of Gaussian weights: 5.3173
+  Effective weighted shots: 8.55
+  Weighted goals - expected: +1.0613
+  Weighted information: 0.4774
+
+Mohamed Salah
+  Finish type: dominant_foot
+  Global -> Player: +1.402 pp
+  Player -> Type:  +0.502 pp
+  Type -> Spatial: -0.085 pp
+  Total adjustment: +1.818 pp
+  Log-odds corrections (global/type/local): +0.1943 / +0.0625 / -0.0104
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 85
+  Same-type OOF shots: 72
+  Same-type goals: 16
+  Same-type adjusted xG: 12.248
+  Shots within 18m: 54
+  Sum of Gaussian weights: 22.7003
+  Effective weighted shots: 35.35
+  Weighted goals - expected: -0.1320
+  Weighted information: 2.6625
+
+H. Kane
+  Finish type: weak_foot
+  Global -> Player: +0.812 pp
+  Player -> Type:  +0.348 pp
+  Type -> Spatial: +0.208 pp
+  Total adjustment: +1.367 pp
+  Log-odds corrections (global/type/local): +0.1260 / +0.0501 / +0.0290
+
+  HISTORICAL EVIDENCE
+  All player OOF shots: 117
+  Same-type OOF shots: 31
+  Same-type goals: 9
+  Same-type adjusted xG: 5.995
+  Shots within 18m: 16
+  Sum of Gaussian weights: 3.3335
+  Effective weighted shots: 7.06
+  Weighted goals - expected: +0.3014
+  Weighted information: 0.4003
+
+======================================================================
+===== METHODOLOGICAL LIMITATIONS =====
+
+1. Positions were selected from prediction
+   maps; this is descriptive, not testing.
+2. The same physical foot and coordinates
+   are used for each player comparison.
+3. Global probability may differ because
+   dominant/weak classification differs.
+4. Historical OOF excludes warm-up events.
+5. Local records are already adjusted by
+   fitted player and type corrections.
+6. Sum of kernel weights and Kish effective
+   shots measure different things.
+7. Sparse or remote evidence must not be
+   interpreted as player superiority.
+8. Head/other is not pure heading.
+9. Maps express estimates, not significance.

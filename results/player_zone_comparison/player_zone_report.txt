@@ -1,0 +1,83 @@
+===== SPATIAL PLAYER COMPARISON =====
+
+MODEL: M4 LOCAL LOGISTIC XG
+Spatial bandwidth: 5.0 m
+Regularization lambda: 1.00
+
+===== SHOT LOCATION =====
+
+Distance from goal line: 7.00 m
+Lateral offset from goal center: +3.00 m
+Real distance to goal center: 7.62 m
+Shooting angle: 48.96 degrees
+
+===== GEOMETRIC REFERENCE =====
+
+M1 baseline xG: 0.2761
+
+===== PLAYER PROBABILITIES =====
+
+PLAYER: H. Kane (ID 8717)
+
+M4 probability: 40.12%
+Correction vs M1: +12.51 pp
+Log-odds correction: +0.5634
+
+LOCAL HISTORY:
+Historical OOF shots: 107
+Within 3 m: 8
+Within 5 m: 24
+Within 10 m: 52
+Local weight: 28.495
+Effective N: 44.79
+Weighted goals: 9.596
+Weighted geometric OOF xG: 6.233
+Historical evidence: Mais abundante
+
+------------------------------------------------
+
+PLAYER: C. Wilson (ID 11669)
+
+M4 probability: 43.96%
+Correction vs M1: +16.35 pp
+Log-odds correction: +0.7210
+
+LOCAL HISTORY:
+Historical OOF shots: 32
+Within 3 m: 2
+Within 5 m: 9
+Within 10 m: 15
+Local weight: 10.147
+Effective N: 15.69
+Weighted goals: 4.222
+Weighted geometric OOF xG: 2.169
+Historical evidence: Mais abundante
+
+------------------------------------------------
+
+===== DIRECT COMPARISON =====
+
+H. Kane: 40.12%
+C. Wilson: 43.96%
+
+Difference (first - second): -3.84 percentage points
+
+C. Wilson has a higher estimated scoring probability at the selected location.
+
+===== IMPORTANT LIMITATIONS =====
+
+These are conditional model estimates,
+not guarantees of scoring or conceding.
+
+Historical OOF xG is generated chronologically.
+The initial OOF warmup shots are excluded.
+
+Evidence labels are descriptive, not
+statistical confidence intervals.
+
+The model uses pitch geometry and individual
+historical finalization, but does not directly
+observe goalkeeper position or defensive pressure.
+
+Results remain exploratory because the official
+test set was used in earlier model development.

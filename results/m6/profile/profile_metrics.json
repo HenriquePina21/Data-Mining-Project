@@ -1,0 +1,71 @@
+{
+  "version": "M6-Profile-v1",
+  "objective": "Individual danger maps by position and finishing type",
+  "prepared_shots": 33777,
+  "original_train_shots": 31562,
+  "former_test_shots_added": 2215,
+  "usable_historical_probabilities": 27894,
+  "warmup_shots_without_oof": 5883,
+  "players_in_prepared_history": 2161,
+  "players_with_oof_history": 1976,
+  "competitions": {
+    "European_Championship": 1283,
+    "France": 6224,
+    "England": 8800,
+    "Spain": 5747,
+    "Germany": 5271,
+    "Italy": 6452
+  },
+  "global_model": "M6-B",
+  "global_parameters": {
+    "max_leaf_nodes": 7,
+    "max_iter": 150,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 100,
+    "l2_regularization": 10.0
+  },
+  "profile_parameters": {
+    "global_lambda": 30.0,
+    "type_lambda": 60.0,
+    "bandwidth_m": 6.0,
+    "local_lambda": 10.0
+  },
+  "example_predictions": [
+    {
+      "player": "Mohamed Salah",
+      "x_m": 94.0,
+      "y_m": 34.0,
+      "shot_foot": "left",
+      "global_xg": 0.25954967099971016,
+      "profile_xg": 0.33806826105378035,
+      "difference_pp": 7.851859005407019
+    },
+    {
+      "player": "H. Kane",
+      "x_m": 94.0,
+      "y_m": 34.0,
+      "shot_foot": "right",
+      "global_xg": 0.2292145897432813,
+      "profile_xg": 0.24591492322561986,
+      "difference_pp": 1.670033348233857
+    },
+    {
+      "player": "R. Mahrez",
+      "x_m": 94.0,
+      "y_m": 34.0,
+      "shot_foot": "left",
+      "global_xg": 0.25954967099971016,
+      "profile_xg": 0.3169853401612118,
+      "difference_pp": 5.743566916150167
+    }
+  ],
+  "limitations": [
+    "The original M6 prepared data does not contain all later matches from every Wyscout competition.",
+    "Historical OOF warmup shots are excluded from personalized offsets.",
+    "Personalization parameters were selected in earlier experiments.",
+    "The former official test is now training history, not evaluation.",
+    "Historical OOF baselines come from models trained with different amounts of earlier data.",
+    "The global reference is refitted using all currently prepared shots.",
+    "Maps describe model estimates, not statistically proven abilities."
+  ]
+}

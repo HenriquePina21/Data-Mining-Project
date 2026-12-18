@@ -1,0 +1,59 @@
+===== READABLE EVENTS REPORT =====
+
+Total events: 3251294
+Events without player ID: 274069
+
+===== EVENTS BY FILE =====
+events_England.json: 643150
+events_European_Championship.json: 78140
+events_France.json: 632807
+events_Germany.json: 519407
+events_Italy.json: 647372
+events_Spain.json: 628659
+events_World_Cup.json: 101759
+
+===== EVENT TYPES =====
+Pass: 1994165
+Duel: 1055771
+Others on the ball: 308325
+Free Kick: 229696
+Interruption: 157632
+Foul: 59187
+Shot: 51529
+Save attempt: 20968
+Offside: 9740
+Goalkeeper leaving line: 7431
+
+===== RESOLVED REFERENCES =====
+players: 3620375
+teams: 3894444
+matches: 3894444
+events: 3894444
+subevents: 3884704
+tags: 5508827
+
+===== UNKNOWN REFERENCES =====
+
+--- PLAYERS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- TEAMS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- MATCHES ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- EVENTS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- SUBEVENTS ---
+Unique unknown IDs: 0
+Total unresolved references: 0
+
+--- TAGS ---
+Unique unknown IDs: 0
+Total unresolved references: 0

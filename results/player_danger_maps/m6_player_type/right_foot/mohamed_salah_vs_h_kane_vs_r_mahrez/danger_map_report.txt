@@ -1,0 +1,60 @@
+===== M6 PLAYER DANGER MAPS =====
+
+Model: M6-Player-Type
+Body part: right_foot
+Grid resolution: 1.0 m
+Probability bands: 5.0 pp
+Minimum visual advantage: 0.5 pp
+
+===== PLAYERS =====
+
+Mohamed Salah
+  Player ID: 120353
+  Preferred foot: left
+  Shooting foot: right
+  Finish type: weak_foot
+  M6 training shots: 104
+  Minimum xG: 0.012059
+  Maximum xG: 0.822700
+  Mean absolute adjustment (pp): 0.9663
+  Mean effective local shots: 0.00
+
+H. Kane
+  Player ID: 8717
+  Preferred foot: right
+  Shooting foot: right
+  Finish type: dominant_foot
+  M6 training shots: 158
+  Minimum xG: 0.011016
+  Maximum xG: 0.802828
+  Mean absolute adjustment (pp): 0.3804
+  Mean effective local shots: 0.00
+
+R. Mahrez
+  Player ID: 26150
+  Preferred foot: left
+  Shooting foot: right
+  Finish type: weak_foot
+  M6 training shots: 52
+  Minimum xG: 0.011442
+  Maximum xG: 0.814822
+  Mean absolute adjustment (pp): 0.7070
+  Mean effective local shots: 0.00
+
+===== WINNER MAP =====
+Mohamed Salah: 6.24%
+H. Kane: 11.02%
+R. Mahrez: 0.00%
+Below visual advantage threshold: 82.74%
+
+===== LIMITATIONS =====
+Global probabilities can differ by player
+because preferred-foot classification differs.
+The same physical shooting foot is used
+for all players in each comparison.
+Both-footed players have two dominant feet.
+Head/other includes Wyscout tag 403.
+Spatial effective shots are diagnostic only.
+Winner differences are not significance tests.
+These maps can extrapolate to sparse regions.
+Do not interpret maps as causal advantages.

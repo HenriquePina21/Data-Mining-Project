@@ -1,0 +1,47 @@
+{
+  "model": "M3.1 spatial-coordinate xG",
+  "coordinate_coverage": {
+    "recovered": 8801,
+    "not_found": 0,
+    "invalid_positions": 0,
+    "train_with_coordinates": 6585,
+    "test_with_coordinates": 2216
+  },
+  "train_shots": 6585,
+  "test_shots": 2216,
+  "players": 328,
+  "selected_configuration": {
+    "model": "M3.1",
+    "bandwidth_m": 5.0,
+    "alpha": 1.0,
+    "brier": 0.08793263417484397,
+    "log_loss": 0.3035760615598263,
+    "xg": 169.25598208278785,
+    "goals": 182
+  },
+  "M1": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 235.41488241000002,
+    "brier": 0.08462418307463614,
+    "log_loss": 0.2954295015628217
+  },
+  "M2": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 245.40951829,
+    "brier": 0.08431357933004205,
+    "log_loss": 0.29422288565958316
+  },
+  "M3.1": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 239.82278111500466,
+    "brier": 0.08506871937811514,
+    "log_loss": 0.2974416275496665
+  },
+  "players_improved_vs_m1": 189,
+  "players_worsened_vs_m1": 117,
+  "players_improved_vs_m2": 154,
+  "players_worsened_vs_m2": 153
+}

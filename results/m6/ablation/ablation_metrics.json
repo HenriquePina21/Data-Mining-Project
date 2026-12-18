@@ -1,0 +1,299 @@
+{
+  "study": "M6 Hierarchical Ablation",
+  "selection_policy": "Fixed validation-selected configuration. No test-set tuning.",
+  "fixed_parameters": {
+    "global_lambda": 30.0,
+    "type_lambda": 60.0,
+    "bandwidth_m": 6.0,
+    "local_lambda": 10.0
+  },
+  "test_shots": 2215,
+  "test_goals": 239,
+  "validation_reference": {
+    "M6-Global": {
+      "brier": 0.08205480325634619,
+      "log_loss": 0.2880824116235093,
+      "auc": 0.7672815321041668
+    },
+    "M6-Player": {
+      "brier": 0.08198153312592245,
+      "log_loss": 0.2877794159832896,
+      "auc": 0.7675961037562608
+    },
+    "M6-Player-Type": {
+      "brier": 0.0819732763973528,
+      "log_loss": 0.28772830800476873,
+      "auc": 0.7675646201342261
+    },
+    "M6-H": {
+      "brier": 0.08194434253229262,
+      "log_loss": 0.28758550167476465,
+      "auc": 0.7678958595862206
+    }
+  },
+  "test_metrics": {
+    "M6-Global": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 239.81334035591107,
+      "brier": 0.08195903812102832,
+      "log_loss": 0.28476430593280333,
+      "auc": 0.786457362830959
+    },
+    "M6-Player": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 242.4109431183146,
+      "brier": 0.08194004023460158,
+      "log_loss": 0.2844354661348891,
+      "auc": 0.7877924211881491
+    },
+    "M6-Player-Type": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 242.99620111174954,
+      "brier": 0.0819377783415243,
+      "log_loss": 0.2844187402723559,
+      "auc": 0.7879851100232074
+    },
+    "M6-H": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 244.2553305904011,
+      "brier": 0.08200089054108628,
+      "log_loss": 0.28461396345722567,
+      "auc": 0.7875457371300798
+    }
+  },
+  "bootstrap": [
+    {
+      "reference": "M6-Global",
+      "candidate": "M6-Player",
+      "matches": 99,
+      "shots": 2215,
+      "iterations": 5000,
+      "delta_brier": -1.8997886426740604e-05,
+      "brier_ci95_lower": -0.00030235278872927024,
+      "brier_ci95_upper": 0.00021776575319481506,
+      "delta_log_loss": -0.00032883979791420545,
+      "log_loss_ci95_lower": -0.0011873678531317668,
+      "log_loss_ci95_upper": 0.000422835948291285
+    },
+    {
+      "reference": "M6-Player",
+      "candidate": "M6-Player-Type",
+      "matches": 99,
+      "shots": 2215,
+      "iterations": 5000,
+      "delta_brier": -2.261893077269884e-06,
+      "brier_ci95_lower": -8.262778139725543e-05,
+      "brier_ci95_upper": 7.187407226116524e-05,
+      "delta_log_loss": -1.6725862533267672e-05,
+      "log_loss_ci95_lower": -0.00025164640914582183,
+      "log_loss_ci95_upper": 0.00021149820088301122
+    },
+    {
+      "reference": "M6-Player-Type",
+      "candidate": "M6-H",
+      "matches": 99,
+      "shots": 2215,
+      "iterations": 5000,
+      "delta_brier": 6.31121995619949e-05,
+      "brier_ci95_lower": -0.00010900958414533699,
+      "brier_ci95_upper": 0.00023128630709897693,
+      "delta_log_loss": 0.00019522318486983858,
+      "log_loss_ci95_lower": -0.0003428435671259523,
+      "log_loss_ci95_upper": 0.0007158656108892094
+    },
+    {
+      "reference": "M6-Global",
+      "candidate": "M6-H",
+      "matches": 99,
+      "shots": 2215,
+      "iterations": 5000,
+      "delta_brier": 4.1852420057984434e-05,
+      "brier_ci95_lower": -0.00043373269383947664,
+      "brier_ci95_upper": 0.0004651781035675121,
+      "delta_log_loss": -0.00015034247557763457,
+      "log_loss_ci95_lower": -0.00158554560752608,
+      "log_loss_ci95_upper": 0.0011936073965618985
+    }
+  ],
+  "spatial_reliability_summary": {
+    "mean_abs_local_delta": 0.0239767238457687,
+    "median_abs_local_delta": 0.012826273895683768,
+    "maximum_abs_local_delta": 0.27762604031681903,
+    "mean_effective_local_shots": 5.859181744503777,
+    "median_effective_local_shots": 4.323435690726554,
+    "fraction_without_local_history": 0.09300225733634311,
+    "fraction_under_3_effective_shots": 0.37652370203160274
+  },
+  "spatial_reliability": [
+    {
+      "effective_shots_bucket": "0",
+      "shots": 206,
+      "goals": 12,
+      "mean_abs_local_delta": 0.0,
+      "max_abs_local_delta": 0.0,
+      "global_brier": 0.0548223127988462,
+      "player_type_brier": 0.05479222750218352,
+      "spatial_brier": 0.05479222750218352,
+      "delta_brier_spatial_vs_type": 0.0
+    },
+    {
+      "effective_shots_bucket": "[1,3)",
+      "shots": 628,
+      "goals": 64,
+      "mean_abs_local_delta": 0.010425731686454803,
+      "max_abs_local_delta": 0.09009921433984447,
+      "global_brier": 0.08170441213522128,
+      "player_type_brier": 0.08175712696191441,
+      "spatial_brier": 0.08178740372323569,
+      "delta_brier_spatial_vs_type": 3.0276761321279544e-05
+    },
+    {
+      "effective_shots_bucket": "[3,10)",
+      "shots": 1027,
+      "goals": 113,
+      "mean_abs_local_delta": 0.029252608088548127,
+      "max_abs_local_delta": 0.21035487064443134,
+      "global_brier": 0.08013329889689846,
+      "player_type_brier": 0.07997386118657784,
+      "spatial_brier": 0.07997519446451602,
+      "delta_brier_spatial_vs_type": 1.333277938178612e-06
+    },
+    {
+      "effective_shots_bucket": "10+",
+      "shots": 354,
+      "goals": 50,
+      "mean_abs_local_delta": 0.04666286811396928,
+      "max_abs_local_delta": 0.27762604031681903,
+      "global_brier": 0.10349888195898785,
+      "player_type_brier": 0.103752398277765,
+      "spatial_brier": 0.10408971590340783,
+      "delta_brier_spatial_vs_type": 0.00033731762564283285
+    }
+  ],
+  "by_finish_type": [
+    {
+      "finish_type": "dominant_foot",
+      "model": "M6-Global",
+      "shots": 1484,
+      "goals": 154,
+      "xg": 147.5873007647633,
+      "brier": 0.07696180974789182,
+      "log_loss": 0.2707698523212633,
+      "auc": 0.795369104579631
+    },
+    {
+      "finish_type": "dominant_foot",
+      "model": "M6-Player",
+      "shots": 1484,
+      "goals": 154,
+      "xg": 149.3663195707354,
+      "brier": 0.0770002248639856,
+      "log_loss": 0.2706231790567461,
+      "auc": 0.796177131139537
+    },
+    {
+      "finish_type": "dominant_foot",
+      "model": "M6-Player-Type",
+      "shots": 1484,
+      "goals": 154,
+      "xg": 149.77436441970553,
+      "brier": 0.07700433414140165,
+      "log_loss": 0.27063067348049913,
+      "auc": 0.7963431305536568
+    },
+    {
+      "finish_type": "dominant_foot",
+      "model": "M6-H",
+      "shots": 1484,
+      "goals": 154,
+      "xg": 150.49380869693243,
+      "brier": 0.07705007350772175,
+      "log_loss": 0.2708177610166888,
+      "auc": 0.7957255150864173
+    },
+    {
+      "finish_type": "weak_foot",
+      "model": "M6-Global",
+      "shots": 403,
+      "goals": 49,
+      "xg": 48.49352815279795,
+      "brier": 0.09156799539205503,
+      "log_loss": 0.30815339946444426,
+      "auc": 0.7953418655597833
+    },
+    {
+      "finish_type": "weak_foot",
+      "model": "M6-Player",
+      "shots": 403,
+      "goals": 49,
+      "xg": 49.3459549170648,
+      "brier": 0.09123278331971114,
+      "log_loss": 0.30720622478210213,
+      "auc": 0.7958318920788654
+    },
+    {
+      "finish_type": "weak_foot",
+      "model": "M6-Player-Type",
+      "shots": 403,
+      "goals": 49,
+      "xg": 49.47853904681491,
+      "brier": 0.09116002238549166,
+      "log_loss": 0.30703675033234895,
+      "auc": 0.7957165917214343
+    },
+    {
+      "finish_type": "weak_foot",
+      "model": "M6-H",
+      "shots": 403,
+      "goals": 49,
+      "xg": 49.81803928789826,
+      "brier": 0.09116512769844128,
+      "log_loss": 0.307083916877419,
+      "auc": 0.7962930935085898
+    },
+    {
+      "finish_type": "head_or_other",
+      "model": "M6-Global",
+      "shots": 328,
+      "goals": 36,
+      "xg": 43.73251143834979,
+      "brier": 0.09276232204026846,
+      "log_loss": 0.319343465890956,
+      "auc": 0.7181316590563166
+    },
+    {
+      "finish_type": "head_or_other",
+      "model": "M6-Player",
+      "shots": 328,
+      "goals": 36,
+      "xg": 43.698668630514355,
+      "brier": 0.09287208458428124,
+      "log_loss": 0.31895015604079613,
+      "auc": 0.7250285388127855
+    },
+    {
+      "finish_type": "head_or_other",
+      "model": "M6-Player-Type",
+      "shots": 328,
+      "goals": 36,
+      "xg": 43.743297645229084,
+      "brier": 0.09292761627830225,
+      "log_loss": 0.3190115240069232,
+      "auc": 0.7262652207001522
+    },
+    {
+      "finish_type": "head_or_other",
+      "model": "M6-H",
+      "shots": 328,
+      "goals": 36,
+      "xg": 43.94348260557041,
+      "brier": 0.09314060061150982,
+      "log_loss": 0.3194254670956977,
+      "auc": 0.7237918569254186
+    }
+  ]
+}

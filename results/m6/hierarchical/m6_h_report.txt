@@ -1,0 +1,45 @@
+===== M6 HIERARCHICAL SPATIAL XG =====
+
+Train shots: 31562
+Test shots: 2215
+Usable historical OOF: 25679
+Players with history: 1957
+
+===== INTERNAL VALIDATION =====
+M6-Global         Brier=0.082055 LogLoss=0.288082 Params={}
+M6-Player         Brier=0.082445 LogLoss=0.289443 Params={'global_lambda': 3.0}
+M6-Player         Brier=0.081982 LogLoss=0.287764 Params={'global_lambda': 10.0}
+M6-Player         Brier=0.081982 LogLoss=0.287779 Params={'global_lambda': 30.0}
+M6-Player-Type    Brier=0.082172 LogLoss=0.288316 Params={'global_lambda': 30.0, 'type_lambda': 5.0}
+M6-Player-Type    Brier=0.081978 LogLoss=0.287708 Params={'global_lambda': 30.0, 'type_lambda': 20.0}
+M6-Player-Type    Brier=0.081973 LogLoss=0.287728 Params={'global_lambda': 30.0, 'type_lambda': 60.0}
+M6-H              Brier=0.082017 LogLoss=0.287772 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 3.0}
+M6-H              Brier=0.081944 LogLoss=0.287586 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 10.0}
+M6-H              Brier=0.081958 LogLoss=0.287660 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 30.0}
+M6-H              Brier=0.082172 LogLoss=0.288267 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 10.0, 'local_lambda': 3.0}
+M6-H              Brier=0.081969 LogLoss=0.287650 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 10.0, 'local_lambda': 10.0}
+M6-H              Brier=0.081962 LogLoss=0.287665 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 10.0, 'local_lambda': 30.0}
+M6-H              Brier=0.082306 LogLoss=0.288721 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 15.0, 'local_lambda': 3.0}
+M6-H              Brier=0.081996 LogLoss=0.287735 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 15.0, 'local_lambda': 10.0}
+M6-H              Brier=0.081967 LogLoss=0.287680 Params={'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 15.0, 'local_lambda': 30.0}
+
+===== SELECTED MODEL =====
+M6-H
+{'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 10.0}
+
+===== OFFICIAL TEST =====
+Global: Brier=0.081959, LogLoss=0.284764, AUC=0.786457
+Selected: Brier=0.082001, LogLoss=0.284614, AUC=0.787546
+
+===== INTERPRETATION =====
+
+Global reference is M6.
+Personalization uses historical global OOF.
+Player, type and spatial corrections are
+regularized separately.
+Sparse histories shrink towards global xG.
+Selection uses internal validation only.
+Test results are exploratory.
+
+Note: OOF warm-up events are not used
+to estimate player corrections.

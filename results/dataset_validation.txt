@@ -1,0 +1,131 @@
+===== DATASET VALIDATION V2 =====
+
+Total events: 3251294
+Invalid records: 0
+
+===== ORIGINAL VS CLEANED =====
+events_England_cleaned.json | Original: 643150 | Cleaned: 643150 | Difference: 0
+events_European_Championship_cleaned.json | Original: 78140 | Cleaned: 78140 | Difference: 0
+events_France_cleaned.json | Original: 632807 | Cleaned: 632807 | Difference: 0
+events_Germany_cleaned.json | Original: 519407 | Cleaned: 519407 | Difference: 0
+events_Italy_cleaned.json | Original: 647372 | Cleaned: 647372 | Difference: 0
+events_Spain_cleaned.json | Original: 628659 | Cleaned: 628659 | Difference: 0
+events_World_Cup_cleaned.json | Original: 101759 | Cleaned: 101759 | Difference: 0
+
+===== EVENT IDENTIFIERS =====
+Unique IDs: 3251294
+Duplicates: 0
+
+===== MISSING IDENTIFIERS / NAMES =====
+player: 226038
+subEvent_id: 8182
+
+===== UNRESOLVED FLAGS =====
+subEvent: 8182
+
+===== EVENTS BY COMPETITION =====
+Italian first division: 647372
+English first division: 643150
+French first division: 632807
+Spanish first division: 628659
+German first division: 519407
+World Cup: 101759
+European Championship: 78140
+
+===== EVENT TYPES =====
+Pass: 1665508
+Duel: 879083
+Others on the ball: 257240
+Free Kick: 193273
+Interruption: 130097
+Foul: 51049
+Shot: 43078
+Save attempt: 17619
+Offside: 8182
+Goalkeeper leaving line: 6165
+
+===== SUBEVENT TYPES =====
+Simple pass: 1286004
+Ground attacking duel: 279991
+Ground defending duel: 278703
+Touch: 174535
+Air duel: 168407
+Ground loose ball duel: 151982
+High pass: 130215
+Ball out of the field: 129180
+Head pass: 96911
+Throw in: 85080
+Cross: 62333
+Clearance: 56819
+Foul: 47143
+Launch: 45738
+Free Kick: 45566
+Shot: 43078
+Goal kick: 31797
+Smart pass: 30303
+Acceleration: 25886
+Corner: 19316
+Hand pass: 14004
+Reflexes: 10805
+Free kick cross: 8647
+UNKNOWN: 8182
+Save attempt: 6814
+Goalkeeper leaving line: 6165
+Free kick shot: 2209
+Hand foul: 2078
+Whistle: 917
+Penalty: 658
+Protest: 598
+Out of game foul: 499
+Late card foul: 317
+Time lost foul: 221
+Simulation: 110
+Violent Foul: 83
+
+===== SHOT ATTEMPTS =====
+Shot: 43078
+Free kick shot: 2209
+Penalty: 658
+Total shots: 45945
+Total goals tagged: 5106
+Goal percentage: 11.11%
+
+===== GOALS BY SHOT TYPE =====
+Shot: 4492
+Penalty: 477
+Free kick shot: 137
+
+===== MATCH PERIODS =====
+1H: 1628459
+2H: 1617928
+E1: 2421
+E2: 2339
+P: 147
+
+===== POSITION QUALITY =====
+Total positions: 6501847
+Invalid positions: 5
+Events without positions: 0
+
+===== INVALID POSITION EXAMPLES =====
+{"event_id": 225765702, "position": {"y": 101, "x": 28}}
+{"event_id": 225765704, "position": {"y": 101, "x": 28}}
+{"event_id": 198907641, "position": {"y": 47, "x": -1}}
+{"event_id": 259750995, "position": {"y": 101, "x": 60}}
+{"event_id": 259750997, "position": {"y": 101, "x": 60}}
+
+===== TIME QUALITY =====
+Invalid eventSec: 0
+Negative eventSec: 0
+
+===== FIELD COVERAGE =====
+event | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'dict': 3251294}
+eventSec | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'Decimal': 3251270, 'int': 24}
+id | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'int': 3251294}
+match | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'dict': 3251294}
+matchPeriod | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'str': 3251294}
+player | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'dict': 3251294}
+positions | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'list': 3251294}
+subEvent | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'dict': 3251294}
+tags | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'list': 3251294}
+team | Present: 3251294/3251294 | Missing/empty: 0 | Types: {'dict': 3251294}

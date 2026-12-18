@@ -1,0 +1,66 @@
+===== WYSCOUT TAG DICTIONARY =====
+
+Total de eventos: 643150
+Tags distintas: 57
+
+===== TAGS ENCONTRADAS =====
+101 | Goal | Frequency: 2007
+102 | Own goal | Frequency: 29
+201 | Opportunity | Frequency: 6414
+301 | Assist | Frequency: 617
+302 | Key pass | Frequency: 2283
+401 | Left foot | Frequency: 8329
+402 | Right foot | Frequency: 11470
+403 | Head/body | Frequency: 1334
+501 | Free space right | Frequency: 12604
+502 | Free space left | Frequency: 12611
+503 | Take on left | Frequency: 9473
+504 | Take on right | Frequency: 9481
+601 | Anticipated | Frequency: 3532
+602 | Anticipation | Frequency: 3604
+701 | Lost | Frequency: 68305
+702 | Neutral | Frequency: 40148
+703 | Won | Frequency: 68074
+801 | High | Frequency: 11574
+901 | Through | Frequency: 5885
+1001 | Fairplay | Frequency: 356
+1101 | Direct | Frequency: 336
+1102 | Indirect | Frequency: 14
+1201 | Position: Goal low center | Frequency: 1623
+1202 | Position: Goal low right | Frequency: 868
+1203 | Position: Goal center | Frequency: 1050
+1204 | Position: Goal center left | Frequency: 566
+1205 | Position: Goal low left | Frequency: 972
+1206 | Position: Goal center right | Frequency: 554
+1207 | Position: Goal high center | Frequency: 354
+1208 | Position: Goal high left | Frequency: 180
+1209 | Position: Goal high right | Frequency: 158
+1210 | Position: Out low right | Frequency: 612
+1211 | Position: Out center left | Frequency: 167
+1212 | Position: Out low left | Frequency: 612
+1213 | Position: Out center right | Frequency: 181
+1214 | Position: Out high center | Frequency: 422
+1215 | Position: Out high left | Frequency: 537
+1216 | Position: Out high right | Frequency: 628
+1217 | Position: Post low right | Frequency: 22
+1218 | Position: Post center left | Frequency: 13
+1219 | Position: Post low left | Frequency: 25
+1220 | Position: Post center right | Frequency: 16
+1221 | Position: Post high center | Frequency: 26
+1222 | Position: Post high left | Frequency: 30
+1223 | Position: Post high right | Frequency: 29
+1301 | Feint | Frequency: 352
+1302 | Missed ball | Frequency: 2363
+1401 | Interception | Frequency: 35336
+1601 | Sliding tackle | Frequency: 4110
+1701 | Red card | Frequency: 22
+1702 | Yellow card | Frequency: 1180
+1703 | Second yellow card | Frequency: 19
+1801 | Accurate | Frequency: 416443
+1802 | Not accurate | Frequency: 147544
+1901 | Counter attack | Frequency: 9401
+2001 | Dangerous ball lost | Frequency: 753
+2101 | Blocked | Frequency: 4486
+
+===== TAGS DESCONHECIDAS =====
+None

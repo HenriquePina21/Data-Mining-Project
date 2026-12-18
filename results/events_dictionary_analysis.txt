@@ -1,0 +1,69 @@
+===== WYSCOUT EVENTS DICTIONARY =====
+
+Total events: 643150
+Distinct event types: 10
+Distinct event/subevent pairs: 36
+
+===== EVENT TYPES AND SUBTYPES =====
+
+[1] Duel | Frequency: 176688
+    [10] Air duel | Frequency: 37760
+    [11] Ground attacking duel | Frequency: 53859
+    [12] Ground defending duel | Frequency: 53737
+    [13] Ground loose ball duel | Frequency: 31332
+
+[2] Foul | Frequency: 8138
+    [20] Foul | Frequency: 7522
+    [21] Hand foul | Frequency: 275
+    [22] Late card foul | Frequency: 70
+    [23] Out of game foul | Frequency: 97
+    [24] Protest | Frequency: 84
+    [25] Simulation | Frequency: 28
+    [26] Time lost foul | Frequency: 48
+    [27] Violent Foul | Frequency: 14
+
+[3] Free Kick | Frequency: 36423
+    [30] Corner | Frequency: 3910
+    [31] Free Kick | Frequency: 7279
+    [32] Free kick cross | Frequency: 1693
+    [33] Free kick shot | Frequency: 350
+    [34] Goal kick | Frequency: 6061
+    [35] Penalty | Frequency: 80
+    [36] Throw in | Frequency: 17050
+
+[4] Goalkeeper leaving line | Frequency: 1266
+    [40] Goalkeeper leaving line | Frequency: 1266
+
+[5] Interruption | Frequency: 27535
+    [50] Ball out of the field | Frequency: 27331
+    [51] Whistle | Frequency: 204
+
+[6] Offside | Frequency: 1558
+    [] UNNAMED | Frequency: 1558
+
+[7] Others on the ball | Frequency: 51085
+    [70] Acceleration | Frequency: 4892
+    [71] Clearance | Frequency: 11784
+    [72] Touch | Frequency: 34409
+
+[8] Pass | Frequency: 328657
+    [80] Cross | Frequency: 12251
+    [81] Hand pass | Frequency: 2474
+    [82] Head pass | Frequency: 21332
+    [83] High pass | Frequency: 25067
+    [84] Launch | Frequency: 10247
+    [85] Simple pass | Frequency: 251405
+    [86] Smart pass | Frequency: 5881
+
+[9] Save attempt | Frequency: 3349
+    [90] Reflexes | Frequency: 2124
+    [91] Save attempt | Frequency: 1225
+
+[10] Shot | Frequency: 8451
+    [100] Shot | Frequency: 8451
+
+===== INCONSISTENT EVENT NAMES =====
+None
+
+===== UNNAMED EVENTS =====
+Event 6, Subevent 

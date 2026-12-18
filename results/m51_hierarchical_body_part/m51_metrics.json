@@ -1,0 +1,134 @@
+{
+  "model": "M5.1 hierarchical body-part xG",
+  "m5_c": 10.0,
+  "internal_validation": {
+    "internal_train_shots": 4939,
+    "validation_shots": 1646,
+    "oof_shots": 3942,
+    "baseline": {
+      "model": "M5",
+      "global_lambda": "",
+      "local_lambda": "",
+      "bandwidth_m": "",
+      "shots": 1646,
+      "goals": 182,
+      "xg": 167.65859666309433,
+      "goals_minus_xg": 14.341403336905671,
+      "brier": 0.08724690234060722,
+      "log_loss": 0.300199638161681,
+      "auc": 0.7694428181108508
+    },
+    "best_personalized": {
+      "model": "M5.1",
+      "global_lambda": 10.0,
+      "local_lambda": 10.0,
+      "bandwidth_m": 8.0,
+      "shots": 1646,
+      "goals": 182,
+      "xg": 172.8205715250971,
+      "goals_minus_xg": 9.179428474902892,
+      "brier": 0.0868021562883571,
+      "log_loss": 0.29850093536538075,
+      "auc": 0.7708502221821893
+    },
+    "selected": {
+      "model": "M5.1",
+      "global_lambda": 10.0,
+      "local_lambda": 10.0,
+      "bandwidth_m": 8.0,
+      "shots": 1646,
+      "goals": 182,
+      "xg": 172.8205715250971,
+      "goals_minus_xg": 9.179428474902892,
+      "brier": 0.0868021562883571,
+      "log_loss": 0.29850093536538075,
+      "auc": 0.7708502221821893
+    }
+  },
+  "selected_configuration": {
+    "model": "M5.1",
+    "m5_c": 10.0,
+    "global_lambda": 10.0,
+    "local_lambda": 10.0,
+    "bandwidth_m": 8.0
+  },
+  "historical_oof": {
+    "usable_shots": 5192,
+    "players": 388,
+    "folds": [
+      {
+        "fold": 1,
+        "train_shots": 1393,
+        "validation_shots": 1140,
+        "validation_first_date": "2017-09-23 16:30:00+00:00",
+        "brier": 0.08352107699519619,
+        "log_loss": 0.2909714594346578,
+        "goals": 121,
+        "xg": 115.2103058497783
+      },
+      {
+        "fold": 2,
+        "train_shots": 2533,
+        "validation_shots": 1423,
+        "validation_first_date": "2017-11-05 16:30:00+00:00",
+        "brier": 0.08354228583216781,
+        "log_loss": 0.2893511834244933,
+        "goals": 151,
+        "xg": 153.16624924109908
+      },
+      {
+        "fold": 3,
+        "train_shots": 3956,
+        "validation_shots": 1413,
+        "validation_first_date": "2017-12-16 12:30:00+00:00",
+        "brier": 0.08418253874158614,
+        "log_loss": 0.2939828993629312,
+        "goals": 152,
+        "xg": 147.19504420025052
+      },
+      {
+        "fold": 4,
+        "train_shots": 5369,
+        "validation_shots": 1216,
+        "validation_first_date": "2018-01-14 16:00:00+00:00",
+        "brier": 0.08839648852397156,
+        "log_loss": 0.3025152436819008,
+        "goals": 136,
+        "xg": 124.78988191488025
+      }
+    ]
+  },
+  "official_test_metrics": {
+    "M5": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 237.09954688794306,
+      "goals_minus_xg": 1.9004531120569368,
+      "brier": 0.08227503690632892,
+      "log_loss": 0.2883276763651393,
+      "auc": 0.7780511446488171
+    },
+    "M5.1": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 246.67054874979883,
+      "goals_minus_xg": -7.670548749798826,
+      "brier": 0.08238382066033015,
+      "log_loss": 0.2881751719583998,
+      "auc": 0.7791506085675647
+    }
+  },
+  "paired_bootstrap": {
+    "delta_brier": 0.00010878375400122103,
+    "brier_ci95": [
+      -0.0008122671677721473,
+      0.0008640734848318925
+    ],
+    "delta_log_loss": -0.00015250440673948216,
+    "log_loss_ci95": [
+      -0.0028439047762704828,
+      0.002306906707539028
+    ],
+    "matches": 99
+  }
+}

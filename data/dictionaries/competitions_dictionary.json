@@ -1,0 +1,86 @@
+{
+    "524": {
+        "id": 524,
+        "name": "Italian first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "380",
+            "name": "Italy",
+            "alpha2code": "IT",
+            "alpha3code": "ITA"
+        }
+    },
+    "364": {
+        "id": 364,
+        "name": "English first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "0",
+            "name": "England",
+            "alpha2code": "",
+            "alpha3code": "XEN"
+        }
+    },
+    "795": {
+        "id": 795,
+        "name": "Spanish first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "724",
+            "name": "Spain",
+            "alpha2code": "ES",
+            "alpha3code": "ESP"
+        }
+    },
+    "412": {
+        "id": 412,
+        "name": "French first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "250",
+            "name": "France",
+            "alpha2code": "FR",
+            "alpha3code": "FRA"
+        }
+    },
+    "426": {
+        "id": 426,
+        "name": "German first division",
+        "format": "Domestic league",
+        "type": "club",
+        "area": {
+            "id": "276",
+            "name": "Germany",
+            "alpha2code": "DE",
+            "alpha3code": "DEU"
+        }
+    },
+    "102": {
+        "id": 102,
+        "name": "European Championship",
+        "format": "International cup",
+        "type": "international",
+        "area": {
+            "id": 0,
+            "name": "",
+            "alpha2code": "",
+            "alpha3code": "XEU"
+        }
+    },
+    "28": {
+        "id": 28,
+        "name": "World Cup",
+        "format": "International cup",
+        "type": "international",
+        "area": {
+            "id": 0,
+            "name": "",
+            "alpha2code": "",
+            "alpha3code": "XWO"
+        }
+    }
+}

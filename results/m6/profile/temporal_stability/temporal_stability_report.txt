@@ -1,0 +1,202 @@
+===== M6-PROFILE TEMPORAL STABILITY =====
+
+OLD: model trained on original M6 train.
+CURRENT: model trained on prepared train+test.
+Future outcomes are not used to select
+OLD maximum-danger zones.
+
+This is a retrospective, post-hoc check:
+the former test has already been inspected.
+
+Grid resolution: 2.0m
+Selection bandwidth: 6.0m
+Max neighborhood radius: 18.0m
+
+======================================================================
+PLAYER: Mohamed Salah
+======================================================================
+
+FINISH TYPE: dominant_foot
+Physical foot: left
+Old historical OOF shots: 72
+Current eligible historical shots: 102
+Old zone exists: True
+Current zone exists: True
+Old area: 641.67m2
+Current area: 618.33m2
+Zone IoU: 0.906
+Future shots in old zone: 27
+Future goals in old zone: 5
+Old global xG, future zone: 4.206
+Old profile xG, future zone: 5.339
+Goals - old global xG: +0.794
+Goals - old profile xG: -0.339
+Brier profile - global: -0.002850
+
+FINISH TYPE: weak_foot
+Physical foot: right
+Old historical OOF shots: 8
+Current eligible historical shots: 13
+Old zone exists: False
+Current zone exists: True
+Old area: 0.00m2
+Current area: 159.44m2
+Zone IoU: 0.000
+Future shots in old zone: 0
+Future goals in old zone: 0
+Old global xG, future zone: 0.000
+Old profile xG, future zone: 0.000
+Goals - old global xG: +0.000
+Goals - old profile xG: +0.000
+Brier: N/A (no future zone shots)
+
+FINISH TYPE: head_or_other
+Physical foot: head_or_other
+Old historical OOF shots: 5
+Current eligible historical shots: 6
+Old zone exists: False
+Current zone exists: False
+Old area: 0.00m2
+Current area: 0.00m2
+Zone IoU: N/A
+Future shots in old zone: 0
+Future goals in old zone: 0
+Old global xG, future zone: 0.000
+Old profile xG, future zone: 0.000
+Goals - old global xG: +0.000
+Goals - old profile xG: +0.000
+Brier: N/A (no future zone shots)
+======================================================================
+PLAYER: H. Kane
+======================================================================
+
+FINISH TYPE: dominant_foot
+Physical foot: right
+Old historical OOF shots: 70
+Current eligible historical shots: 88
+Old zone exists: True
+Current zone exists: True
+Old area: 132.22m2
+Current area: 303.33m2
+Zone IoU: 0.383
+Future shots in old zone: 1
+Future goals in old zone: 0
+Old global xG, future zone: 0.161
+Old profile xG, future zone: 0.173
+Goals - old global xG: -0.161
+Goals - old profile xG: -0.173
+Brier profile - global: +0.003920
+
+FINISH TYPE: weak_foot
+Physical foot: left
+Old historical OOF shots: 31
+Current eligible historical shots: 37
+Old zone exists: True
+Current zone exists: True
+Old area: 466.67m2
+Current area: 513.33m2
+Zone IoU: 0.853
+Future shots in old zone: 4
+Future goals in old zone: 1
+Old global xG, future zone: 0.403
+Old profile xG, future zone: 0.508
+Goals - old global xG: +0.597
+Goals - old profile xG: +0.492
+Brier profile - global: -0.011962
+
+FINISH TYPE: head_or_other
+Physical foot: head_or_other
+Old historical OOF shots: 16
+Current eligible historical shots: 19
+Old zone exists: True
+Current zone exists: True
+Old area: 252.78m2
+Current area: 299.44m2
+Zone IoU: 0.797
+Future shots in old zone: 3
+Future goals in old zone: 0
+Old global xG, future zone: 0.455
+Old profile xG, future zone: 0.590
+Goals - old global xG: -0.455
+Goals - old profile xG: -0.590
+Brier profile - global: +0.017592
+======================================================================
+PLAYER: R. Mahrez
+======================================================================
+
+FINISH TYPE: dominant_foot
+Physical foot: left
+Old historical OOF shots: 31
+Current eligible historical shots: 48
+Old zone exists: True
+Current zone exists: True
+Old area: 217.78m2
+Current area: 509.44m2
+Zone IoU: 0.385
+Future shots in old zone: 7
+Future goals in old zone: 0
+Old global xG, future zone: 0.709
+Old profile xG, future zone: 0.872
+Goals - old global xG: -0.709
+Goals - old profile xG: -0.872
+Brier profile - global: +0.005926
+
+FINISH TYPE: weak_foot
+Physical foot: right
+Old historical OOF shots: 6
+Current eligible historical shots: 7
+Old zone exists: False
+Current zone exists: False
+Old area: 0.00m2
+Current area: 0.00m2
+Zone IoU: N/A
+Future shots in old zone: 0
+Future goals in old zone: 0
+Old global xG, future zone: 0.000
+Old profile xG, future zone: 0.000
+Goals - old global xG: +0.000
+Goals - old profile xG: +0.000
+Brier: N/A (no future zone shots)
+
+FINISH TYPE: head_or_other
+Physical foot: head_or_other
+Old historical OOF shots: 1
+Current eligible historical shots: 2
+Old zone exists: False
+Current zone exists: False
+Old area: 0.00m2
+Current area: 0.00m2
+Zone IoU: N/A
+Future shots in old zone: 0
+Future goals in old zone: 0
+Old global xG, future zone: 0.000
+Old profile xG, future zone: 0.000
+Goals - old global xG: +0.000
+Goals - old profile xG: +0.000
+Brier: N/A (no future zone shots)
+
+======================================================================
+INTERPRETATION
+======================================================================
+
+Zone IoU close to 1 means the two
+spatial regions overlap strongly.
+
+A Brier difference below zero favors
+the old personalized profile.
+
+A positive future goals-minus-xG
+does not prove individual finishing skill.
+
+Few future shots mean estimates are
+highly uncertain and inconclusive.
+
+The comparison changes BOTH the learned
+profile and the amount of history used.
+
+The OLD zone is selected without future
+outcomes, but this test period has already
+been examined in earlier experiments.
+
+No new hyperparameters were selected
+using these future outcomes.

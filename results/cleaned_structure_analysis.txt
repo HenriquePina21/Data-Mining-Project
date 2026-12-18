@@ -1,0 +1,404 @@
+===== CLEANED DATASET STRUCTURE =====
+
+
+===== EVENT 1 =====
+
+--- id ---
+{
+    "type": "int",
+    "value": 177959171
+}
+
+--- event ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 8,
+        "name": "Pass",
+        "resolved": true
+    }
+}
+
+--- subEvent ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 85,
+        "name": "Simple pass",
+        "resolved": true
+    }
+}
+
+--- player ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "position",
+        "nationality",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "A. Lacazette",
+        "position": "Forward",
+        "nationality": "Guadeloupe",
+        "id": 25413,
+        "resolved": true
+    }
+}
+
+--- team ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "country",
+        "type",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "Arsenal",
+        "country": "England",
+        "type": "club",
+        "id": 1609,
+        "resolved": true
+    }
+}
+
+--- match ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "date_utc",
+        "competition_id",
+        "competition_name",
+        "home_team",
+        "away_team",
+        "resolved"
+    ],
+    "value": {
+        "id": 2499719,
+        "name": "Arsenal - Leicester City, 4 - 3",
+        "date_utc": "2017-08-11 18:45:00",
+        "competition_id": 364,
+        "competition_name": "English first division",
+        "home_team": "Arsenal",
+        "away_team": "Leicester City",
+        "resolved": true
+    }
+}
+
+--- tags ---
+{
+    "type": "list",
+    "length": 1,
+    "first_item": {
+        "id": 1801,
+        "name": "Accurate",
+        "resolved": true
+    }
+}
+
+--- positions ---
+{
+    "type": "list",
+    "length": 2,
+    "first_item": {
+        "y": 49,
+        "x": 49
+    }
+}
+
+--- eventSec ---
+{
+    "type": "Decimal",
+    "value": "2.7586489999999912"
+}
+
+--- matchPeriod ---
+{
+    "type": "str",
+    "value": "1H"
+}
+
+===== EVENT 2 =====
+
+--- id ---
+{
+    "type": "int",
+    "value": 177959172
+}
+
+--- event ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 8,
+        "name": "Pass",
+        "resolved": true
+    }
+}
+
+--- subEvent ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 83,
+        "name": "High pass",
+        "resolved": true
+    }
+}
+
+--- player ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "position",
+        "nationality",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "R. Holding",
+        "position": "Defender",
+        "nationality": "England",
+        "id": 370224,
+        "resolved": true
+    }
+}
+
+--- team ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "country",
+        "type",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "Arsenal",
+        "country": "England",
+        "type": "club",
+        "id": 1609,
+        "resolved": true
+    }
+}
+
+--- match ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "date_utc",
+        "competition_id",
+        "competition_name",
+        "home_team",
+        "away_team",
+        "resolved"
+    ],
+    "value": {
+        "id": 2499719,
+        "name": "Arsenal - Leicester City, 4 - 3",
+        "date_utc": "2017-08-11 18:45:00",
+        "competition_id": 364,
+        "competition_name": "English first division",
+        "home_team": "Arsenal",
+        "away_team": "Leicester City",
+        "resolved": true
+    }
+}
+
+--- tags ---
+{
+    "type": "list",
+    "length": 1,
+    "first_item": {
+        "id": 1801,
+        "name": "Accurate",
+        "resolved": true
+    }
+}
+
+--- positions ---
+{
+    "type": "list",
+    "length": 2,
+    "first_item": {
+        "y": 78,
+        "x": 31
+    }
+}
+
+--- eventSec ---
+{
+    "type": "Decimal",
+    "value": "4.946850000000012"
+}
+
+--- matchPeriod ---
+{
+    "type": "str",
+    "value": "1H"
+}
+
+===== EVENT 3 =====
+
+--- id ---
+{
+    "type": "int",
+    "value": 177959173
+}
+
+--- event ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 8,
+        "name": "Pass",
+        "resolved": true
+    }
+}
+
+--- subEvent ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "resolved"
+    ],
+    "value": {
+        "id": 82,
+        "name": "Head pass",
+        "resolved": true
+    }
+}
+
+--- player ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "position",
+        "nationality",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "M. Özil",
+        "position": "Midfielder",
+        "nationality": "Germany",
+        "id": 3319,
+        "resolved": true
+    }
+}
+
+--- team ---
+{
+    "type": "dict",
+    "keys": [
+        "name",
+        "country",
+        "type",
+        "id",
+        "resolved"
+    ],
+    "value": {
+        "name": "Arsenal",
+        "country": "England",
+        "type": "club",
+        "id": 1609,
+        "resolved": true
+    }
+}
+
+--- match ---
+{
+    "type": "dict",
+    "keys": [
+        "id",
+        "name",
+        "date_utc",
+        "competition_id",
+        "competition_name",
+        "home_team",
+        "away_team",
+        "resolved"
+    ],
+    "value": {
+        "id": 2499719,
+        "name": "Arsenal - Leicester City, 4 - 3",
+        "date_utc": "2017-08-11 18:45:00",
+        "competition_id": 364,
+        "competition_name": "English first division",
+        "home_team": "Arsenal",
+        "away_team": "Leicester City",
+        "resolved": true
+    }
+}
+
+--- tags ---
+{
+    "type": "list",
+    "length": 1,
+    "first_item": {
+        "id": 1801,
+        "name": "Accurate",
+        "resolved": true
+    }
+}
+
+--- positions ---
+{
+    "type": "list",
+    "length": 2,
+    "first_item": {
+        "y": 75,
+        "x": 51
+    }
+}
+
+--- eventSec ---
+{
+    "type": "Decimal",
+    "value": "6.54218800000001"
+}
+
+--- matchPeriod ---
+{
+    "type": "str",
+    "value": "1H"
+}

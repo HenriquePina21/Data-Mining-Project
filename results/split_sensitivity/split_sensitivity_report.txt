@@ -1,0 +1,176 @@
+===== PREMIER LEAGUE XG SPLIT SENSITIVITY =====
+
+Model: M1 Logistic Regression
+Features: distance + angle
+Dataset: Premier League 2017/18
+Penalties: excluded
+
+Splits: 70/30, 75/25, 80/20
+Chronological, by shot count, whole matches.
+
+IMPORTANT: These test periods overlap.
+Comparisons are descriptive sensitivity checks.
+Do not select a final split based on best scores.
+
+==========================================================
+SPLIT 70/30
+==========================================================
+
+Train shots: 6123
+Test shots: 2678
+Train matches: 261
+Test matches: 119
+Train goals: 640
+Test goals: 292
+Actual train ratio: 69.57%
+
+Last train kickoff: 2018-02-10T12:30:00+00:00
+First test kickoff: 2018-02-10T15:00:00+00:00
+
+--- OVERALL METRICS ---
+
+Brier: 0.084927
+Log Loss: 0.295227
+ROC AUC: 0.765740
+ECE: 0.008751
+Predicted goals: 283.613
+Actual goals: 292
+
+--- HIGH XG (0.30-0.60) ---
+
+Train shots: 277
+Train goals: 102
+Test shots: 105
+Test goals: 55
+Train conversion: 36.82%
+Train mean xG: 39.42%
+Test conversion: 52.38%
+Test mean xG: 40.42%
+Test calibration residual: +11.97 pp
+Train/test conversion difference: +15.56 pp
+
+--- HIGH XG SIMULATION ---
+
+Null hypothesis: calibrated individual
+M1 probabilities with independent shots.
+
+Expected goals: 42.436
+Actual goals: 55
+Goal difference: +12.564
+SD: 4.957
+Approximate z-score: 2.534
+Monte Carlo two-sided p-value: 0.01120
+Simulated 95% goal interval: [33, 52]
+
+==========================================================
+SPLIT 75/25
+==========================================================
+
+Train shots: 6585
+Test shots: 2216
+Train matches: 281
+Test matches: 99
+Train goals: 693
+Test goals: 239
+Actual train ratio: 74.82%
+
+Last train kickoff: 2018-03-03T12:30:00+00:00
+First test kickoff: 2018-03-03T15:00:00+00:00
+
+--- OVERALL METRICS ---
+
+Brier: 0.084624
+Log Loss: 0.295430
+ROC AUC: 0.760623
+ECE: 0.007342
+Predicted goals: 235.415
+Actual goals: 239
+
+--- HIGH XG (0.30-0.60) ---
+
+Train shots: 300
+Train goals: 111
+Test shots: 76
+Test goals: 40
+Train conversion: 37.00%
+Train mean xG: 40.01%
+Test conversion: 52.63%
+Test mean xG: 39.71%
+Test calibration residual: +12.92 pp
+Train/test conversion difference: +15.63 pp
+
+--- HIGH XG SIMULATION ---
+
+Null hypothesis: calibrated individual
+M1 probabilities with independent shots.
+
+Expected goals: 30.181
+Actual goals: 40
+Goal difference: +9.819
+SD: 4.218
+Approximate z-score: 2.328
+Monte Carlo two-sided p-value: 0.02265
+Simulated 95% goal interval: [22, 38]
+
+==========================================================
+SPLIT 80/19
+==========================================================
+
+Train shots: 7055
+Test shots: 1746
+Train matches: 302
+Test matches: 78
+Train goals: 744
+Test goals: 188
+Actual train ratio: 80.16%
+
+Last train kickoff: 2018-03-17T14:00:00+00:00
+First test kickoff: 2018-03-17T15:00:00+00:00
+
+--- OVERALL METRICS ---
+
+Brier: 0.083182
+Log Loss: 0.289899
+ROC AUC: 0.773163
+ECE: 0.012647
+Predicted goals: 188.285
+Actual goals: 188
+
+--- HIGH XG (0.30-0.60) ---
+
+Train shots: 318
+Train goals: 120
+Test shots: 64
+Test goals: 37
+Train conversion: 37.74%
+Train mean xG: 39.80%
+Test conversion: 57.81%
+Test mean xG: 40.78%
+Test calibration residual: +17.03 pp
+Train/test conversion difference: +20.08 pp
+
+--- HIGH XG SIMULATION ---
+
+Null hypothesis: calibrated individual
+M1 probabilities with independent shots.
+
+Expected goals: 26.101
+Actual goals: 37
+Goal difference: +10.899
+SD: 3.867
+Approximate z-score: 2.818
+Monte Carlo two-sided p-value: 0.00610
+Simulated 95% goal interval: [19, 34]
+
+==========================================================
+INTERPRETATION NOTES
+==========================================================
+
+1. High-xG train predictions are in-sample.
+2. High-xG groups are defined by each fitted model.
+3. Small groups have high statistical uncertainty.
+4. Simulation assumes independent shot outcomes
+   and treats fitted probabilities as fixed.
+5. P-values are exploratory, not causal evidence.
+6. Nested test periods are not independent.
+7. Keep the official 75/25 test as reference.

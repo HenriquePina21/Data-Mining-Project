@@ -1,0 +1,94 @@
+===== M2 PERSONALIZED XG - ALL PLAYERS =====
+
+Training shots: 6585
+Test shots: 2216
+Test players: 328
+Players with history: 307
+Players without history: 21
+
+===== INTERNAL VALIDATION =====
+
+Internal train shots: 4939
+Internal validation shots: 1646
+Last internal training kickoff: 2018-01-01T12:30:00+00:00
+First internal validation kickoff: 2018-01-01T15:00:00+00:00
+
+Lambda | Brier | Log Loss
+None     | 0.088769 | 0.305811
+200.0    | 0.088703 | 0.305576
+100.0    | 0.088642 | 0.305358
+50.0     | 0.088531 | 0.304968
+25.0     | 0.088347 | 0.304337
+10.0     | 0.087997 | 0.303204
+5.0      | 0.087750 | 0.302525
+1.0      | 0.088072 | 0.304974
+0.0      | 0.093755 | 1.152750
+
+Selected lambda: 5.0
+
+===== GLOBAL TEST PERFORMANCE =====
+
+M1 GEOMETRIC
+Brier: 0.084624
+Log Loss: 0.295430
+ROC AUC: 0.760623
+Expected goals: 235.415
+
+M2 PERSONALIZED
+Brier: 0.084314
+Log Loss: 0.294223
+ROC AUC: 0.763333
+Expected goals: 245.410
+
+Actual goals: 239
+
+===== PAIRED DIFFERENCES M2 - M1 =====
+
+Brier: -0.00031060
+95% CI: [-0.00137404, +0.00061562]
+
+Log Loss: -0.00120662
+95% CI: [-0.00436619, +0.00164856]
+
+===== PLAYER SUMMARY =====
+
+Players with improved Brier: 179
+Players with worsened Brier: 128
+
+TOP 20 PLAYERS BY TEST SHOTS
+
+Player ID | History | Test shots | Goals | M1 xG | M2 xG | Brier difference
+   120353 |     104 |         36 |     9 |  4.285 |  7.105 | -0.024717
+       54 |      69 |         28 |     4 |  1.403 |  1.717 | -0.002667
+     7936 |      47 |         28 |     3 |  1.966 |  1.644 | +0.005262
+     8717 |     145 |         27 |     5 |  3.619 |  4.271 | -0.001266
+    14703 |      40 |         27 |     4 |  4.001 |  4.505 | +0.001692
+   230883 |      31 |         24 |     6 |  3.806 |  3.528 | +0.003837
+     3577 |      56 |         23 |     3 |  3.350 |  2.898 | -0.001167
+    11066 |      56 |         23 |     3 |  3.749 |  5.232 | +0.006895
+    12829 |      37 |         23 |     6 |  3.866 |  5.338 | -0.012963
+    25867 |       4 |         23 |     8 |  4.292 |  4.537 | -0.004213
+    15808 |      57 |         22 |     2 |  2.225 |  3.481 | +0.004371
+   214654 |      27 |         22 |     1 |  3.195 |  4.358 | +0.013225
+     8422 |      46 |         21 |     5 |  2.901 |  2.739 | +0.002253
+    25747 |      46 |         21 |     3 |  3.295 |  3.749 | -0.000546
+   285508 |       9 |         21 |     3 |  2.582 |  2.116 | -0.000115
+    12536 |      33 |         20 |     1 |  3.821 |  3.886 | +0.001261
+    25571 |      43 |         20 |     1 |  1.594 |  1.675 | +0.000562
+     8953 |      26 |         19 |     1 |  2.198 |  2.381 | +0.001239
+    20593 |      15 |         19 |     3 |  1.987 |  2.060 | -0.000425
+    26150 |      52 |         19 |     4 |  1.512 |  2.299 | -0.012184
+
+===== NOTES =====
+
+1. All official TEST shots are evaluated.
+2. Each player receives an individual correction.
+3. Players without history use M1.
+4. One global lambda is selected internally.
+5. Test outcomes are never used for correction.
+6. Player history is frozen at test cutoff.
+7. Historical training xG is in-sample.
+8. Player-level estimates can be noisy.
+9. Global confidence intervals are clustered
+   by match, not by player.
+10. Do not tune on official test results.

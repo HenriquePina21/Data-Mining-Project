@@ -1,0 +1,28 @@
+===== PREMIER LEAGUE SHOTS DATASET =====
+
+Events read: 643150
+Total shots: 8881
+Total goals: 988
+Conversion rate: 11.12%
+Duplicate shot IDs: 0
+Missing player IDs: 1
+Invalid coordinates: 0
+Shootout attempts: 0
+Eligible for baseline: 8881
+
+===== SHOT TYPES =====
+Shot: 8451 shots, 914 goals, 10.82%
+Free kick shot: 350 shots, 18 goals, 5.14%
+Penalty: 80 shots, 56 goals, 70.00%
+
+===== COORDINATE QUALITY =====
+standard: 8870
+long_range_or_orientation_check: 11
+
+===== SPATIAL FEATURES =====
+Minimum distance: 1.25 m
+Maximum distance: 80.92 m
+Average distance: 18.59 m
+Minimum angle: 0.95 degrees
+Maximum angle: 180.00 degrees
+Average angle: 24.00 degrees

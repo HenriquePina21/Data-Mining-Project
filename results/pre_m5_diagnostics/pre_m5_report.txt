@@ -1,0 +1,75 @@
+===== PRE-M5 DIAGNOSTICS =====
+
+Total non-penalty shots: 8801
+Train shots: 6585
+Test shots: 2216
+
+===== BODY PART BY SPLIT =====
+
+train right_foot          Shots= 3415 Goals= 337 Conversion=  9.87%
+train left_foot           Shots= 2181 Goals= 214 Conversion=  9.81%
+test  right_foot          Shots= 1150 Goals= 118 Conversion= 10.26%
+train head_or_other       Shots=  989 Goals= 142 Conversion= 14.36%
+test  left_foot           Shots=  738 Goals=  85 Conversion= 11.52%
+test  head_or_other       Shots=  328 Goals=  36 Conversion= 10.98%
+
+===== HISTORICAL OOF CALIBRATION =====
+
+OOF shots: 5160
+
+ALL                          n= 5160 G= 555 xG=  529.69 G-xG=  +25.31
+fold_1                       n= 1108 G= 116 xG=  111.70 G-xG=   +4.30
+fold_2                       n= 1423 G= 151 xG=  149.46 G-xG=   +1.54
+fold_3                       n= 1413 G= 152 xG=  144.37 G-xG=   +7.63
+fold_4                       n= 1216 G= 136 xG=  124.15 G-xG=  +11.85
+body_part_left_foot          n= 1725 G= 181 xG=  151.84 G-xG=  +29.16
+body_part_right_foot         n= 2678 G= 267 xG=  221.58 G-xG=  +45.42
+body_part_head_or_other      n=  757 G= 107 xG=  156.27 G-xG=  -49.27
+xg_0.000_0.025               n=  683 G=  14 xG=   12.99 G-xG=   +1.01
+xg_0.025_0.050               n= 1232 G=  37 xG=   44.40 G-xG=   -7.40
+xg_0.050_0.100               n= 1384 G= 116 xG=  102.14 G-xG=  +13.86
+xg_0.100_0.150               n=  827 G= 117 xG=  101.25 G-xG=  +15.75
+xg_0.150_0.200               n=  411 G=  75 xG=   70.28 G-xG=   +4.72
+xg_0.200_0.300               n=  363 G=  92 xG=   87.40 G-xG=   +4.60
+xg_0.300_0.400               n=  139 G=  39 xG=   47.91 G-xG=   -8.91
+xg_0.400_0.600               n=   98 G=  48 xG=   47.03 G-xG=   +0.97
+xg_0.600_0.800               n=   21 G=  15 xG=   14.57 G-xG=   +0.43
+xg_0.800_1.000               n=    2 G=   2 xG=    1.73 G-xG=   +0.27
+
+===== PLAYERS WITH MOST SHOTS =====
+
+   8717 H. Kane                 Shots=172 Goals=27 L= 43 R=104 H/O= 25
+ 120353 Mohamed Salah           Shots=140 Goals=31 L=117 R= 15 H/O=  8
+     54 C. Eriksen              Shots= 97 Goals=11 L= 27 R= 69 H/O=  1
+ 377071 Richarlison             Shots= 92 Goals= 5 L= 25 R= 42 H/O= 25
+  38021 K. De Bruyne            Shots= 91 Goals= 7 L= 24 R= 67 H/O=  0
+   8325 S. Agüero               Shots= 87 Goals=17 L= 18 R= 55 H/O= 14
+   3361 A. Sánchez              Shots= 83 Goals= 8 L=  4 R= 74 H/O=  5
+   3577 S. Rondón               Shots= 79 Goals= 7 L= 14 R= 38 H/O= 27
+   7905 R. Lukaku               Shots= 79 Goals=16 L= 51 R= 14 H/O= 14
+  15808 Roberto Firmino         Shots= 79 Goals=14 L= 20 R= 46 H/O= 13
+  11066 R. Sterling             Shots= 79 Goals=17 L= 31 R= 48 H/O=  0
+   7936 P. Pogba                Shots= 75 Goals= 6 L= 11 R= 53 H/O= 11
+   3324 Álvaro Morata           Shots= 74 Goals=11 L= 12 R= 41 H/O= 21
+  26150 R. Mahrez               Shots= 71 Goals=12 L= 59 R=  9 H/O=  3
+  13484 D. Alli                 Shots= 70 Goals= 9 L=  8 R= 51 H/O= 11
+  14911 Son Heung-Min           Shots= 70 Goals=12 L= 27 R= 40 H/O=  3
+  25747 S. Mané                 Shots= 67 Goals=10 L= 20 R= 37 H/O= 10
+   8422 W. Zaha                 Shots= 67 Goals= 9 L= 16 R= 47 H/O=  4
+  14703 M. Arnautović           Shots= 67 Goals=11 L= 18 R= 40 H/O=  9
+  49876 G. Xhaka                Shots= 66 Goals= 1 L= 63 R=  3 H/O=  0
+  49872 X. Shaqiri              Shots= 66 Goals= 8 L= 59 R=  6 H/O=  1
+   8958 J. Rodriguez            Shots= 66 Goals= 6 L=  7 R= 42 H/O= 17
+   9419 T. Ince                 Shots= 64 Goals= 2 L= 55 R=  6 H/O=  3
+  25413 A. Lacazette            Shots= 63 Goals=12 L= 16 R= 46 H/O=  1
+  25571 J. Ayew                 Shots= 63 Goals= 6 L=  7 R= 51 H/O=  5
+
+===== NOTES =====
+
+1. Raw conversion rates are descriptive only.
+2. They must not be used directly as player xG.
+3. Tag 403 means head OR other body part.
+4. OOF estimates exclude warmup rows without xG.
+5. Calibration is evaluated on historical train
+   events only, not the official test.
+6. This script does not train a new model.

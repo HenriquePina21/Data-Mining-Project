@@ -1,0 +1,7 @@
+split,body_part,shots,goals,conversion_pct
+train,right_foot,3415,337,9.8682
+train,left_foot,2181,214,9.812
+test,right_foot,1150,118,10.2609
+train,head_or_other,989,142,14.3579
+test,left_foot,738,85,11.5176
+test,head_or_other,328,36,10.9756

@@ -1,0 +1,211 @@
+===== SHOTS EXPLORATORY ANALYSIS =====
+
+Total shots: 45945
+Total goals: 5106
+Overall conversion: 11.11%
+
+===== SHOTS BY COMPETITION =====
+Category                                 Shots      Goals   Conversion
+Italian first division                    9347        978       10.46%
+French first division                     8977        998       11.12%
+English first division                    8881        988       11.12%
+Spanish first division                    8545        993       11.62%
+German first division                     7290        833       11.43%
+World Cup                                 1573        183       11.63%
+European Championship                     1332        133        9.98%
+
+===== SHOTS BY TYPE =====
+Category                                 Shots      Goals   Conversion
+Shot                                     43078       4492       10.43%
+Free kick shot                            2209        137        6.20%
+Penalty                                    658        477       72.49%
+
+===== SHOTS BY MATCH PERIOD =====
+Category                                 Shots      Goals   Conversion
+2H                                       24621       2862       11.62%
+1H                                       21166       2185       10.32%
+P                                           76         54       71.05%
+E2                                          48          4        8.33%
+E1                                          34          1        2.94%
+
+===== SHOTS BY PLAYER POSITION =====
+Category                                 Shots      Goals   Conversion
+Forward                                  19489       2850       14.62%
+Midfielder                               19177       1653        8.62%
+Defender                                  7269        602        8.28%
+Goalkeeper                                   7          1       14.29%
+UNKNOWN                                      3          0        0.00%
+
+===== SHOTS BY FILE =====
+events_England_cleaned.json: 8881
+events_European_Championship_cleaned.json: 1332
+events_France_cleaned.json: 8977
+events_Germany_cleaned.json: 7290
+events_Italy_cleaned.json: 9347
+events_Spain_cleaned.json: 8545
+events_World_Cup_cleaned.json: 1573
+
+===== DATA QUALITY =====
+Missing player IDs: 3
+Missing shot positions: 0
+Invalid first positions: 0
+
+Unresolved references:
+
+Invalid positions by shot type:
+
+===== MATCH STATISTICS =====
+Matches containing shots: 1941
+Average shots per match: 23.67
+
+===== FIRST 15 SHOT EXAMPLES =====
+
+Event: 177959212
+Match: 2499719
+Competition: English first division
+Player: A. Lacazette
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 41, 'x': 88}
+Goal: True
+
+Event: 177959247
+Match: 2499719
+Competition: English first division
+Player: R. Mahrez
+Team: Leicester City
+Type: Shot
+Period: 1H
+Position: {'y': 52, 'x': 85}
+Goal: False
+
+Event: 177959280
+Match: 2499719
+Competition: English first division
+Player: S. Okazaki
+Team: Leicester City
+Type: Shot
+Period: 1H
+Position: {'y': 52, 'x': 96}
+Goal: True
+
+Event: 177959289
+Match: 2499719
+Competition: English first division
+Player: A. Oxlade-Chamberlain
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 33, 'x': 81}
+Goal: False
+
+Event: 177959429
+Match: 2499719
+Competition: English first division
+Player: A. Oxlade-Chamberlain
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 30, 'x': 75}
+Goal: False
+
+Event: 177959606
+Match: 2499719
+Competition: English first division
+Player: D. Welbeck
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 39, 'x': 90}
+Goal: False
+
+Event: 177959611
+Match: 2499719
+Competition: English first division
+Player: G. Xhaka
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 36, 'x': 69}
+Goal: False
+
+Event: 177959714
+Match: 2499719
+Competition: English first division
+Player: D. Welbeck
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 58, 'x': 86}
+Goal: False
+
+Event: 177959740
+Match: 2499719
+Competition: English first division
+Player: S. Kolašinac
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 32, 'x': 90}
+Goal: False
+
+Event: 177959749
+Match: 2499719
+Competition: English first division
+Player: Mohamed Elneny
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 36, 'x': 73}
+Goal: False
+
+Event: 177959759
+Match: 2499719
+Competition: English first division
+Player: J. Vardy
+Team: Leicester City
+Type: Shot
+Period: 1H
+Position: {'y': 54, 'x': 94}
+Goal: True
+
+Event: 177959853
+Match: 2499719
+Competition: English first division
+Player: S. Okazaki
+Team: Leicester City
+Type: Shot
+Period: 1H
+Position: {'y': 58, 'x': 92}
+Goal: False
+
+Event: 177959948
+Match: 2499719
+Competition: English first division
+Player: G. Xhaka
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 40, 'x': 72}
+Goal: False
+
+Event: 177960131
+Match: 2499719
+Competition: English first division
+Player: A. Lacazette
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 48, 'x': 87}
+Goal: False
+
+Event: 177960130
+Match: 2499719
+Competition: English first division
+Player: D. Welbeck
+Team: Arsenal
+Type: Shot
+Period: 1H
+Position: {'y': 50, 'x': 92}
+Goal: True

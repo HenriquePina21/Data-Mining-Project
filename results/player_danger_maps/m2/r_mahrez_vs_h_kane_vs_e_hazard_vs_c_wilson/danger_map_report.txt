@@ -1,0 +1,149 @@
+===== PLAYER DANGER MAP =====
+
+Model: M2
+Description: Reconstructed global M2 correction
+
+Players: 4
+Probability bands: 5 pp
+Grid resolution: 1 m
+Pitch: Opponent half only
+Opponent goal: right side
+
+===== MODEL PARAMETERS =====
+
+{
+  "global_lambda": 5.0,
+  "description": "Reconstructed global M2 correction"
+}
+
+===== DANGER BANDS =====
+
+-------------------------------------------------------
+R. Mahrez
+-------------------------------------------------------
+Connected zones: 68
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.76%        2547.7
+   5-10  %         7.09%         493.3
+  10-15  %        12.19%         208.0
+  15-20  %        17.38%         116.9
+  20-25  %        22.55%          59.4
+  25-30  %        27.37%          37.6
+  30-35  %        32.27%          23.8
+  35-40  %        36.94%          19.8
+  40-45  %        42.93%          11.9
+  45-50  %        46.82%           9.9
+  50-55  %        52.92%           7.9
+  55-60  %        58.80%           4.0
+  60-65  %        61.05%           4.0
+  65-70  %        67.80%           7.9
+  70-75  %        74.33%           2.0
+  75-80  %        78.02%           5.9
+  85-90  %        87.31%           5.9
+  90-95  %        92.66%           4.0
+
+-------------------------------------------------------
+H. Kane
+-------------------------------------------------------
+Connected zones: 52
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.57%        2747.8
+   5-10  %         7.03%         422.0
+  10-15  %        12.09%         166.4
+  15-20  %        17.11%          83.2
+  20-25  %        22.02%          43.6
+  25-30  %        27.37%          31.7
+  30-35  %        32.13%          13.9
+  35-40  %        37.85%          15.8
+  40-45  %        42.41%           5.9
+  45-50  %        46.78%           5.9
+  50-55  %        53.29%           7.9
+  55-60  %        58.72%           2.0
+  60-65  %        62.62%           5.9
+  65-70  %        68.83%           2.0
+  70-75  %        73.03%           5.9
+  80-85  %        82.46%           4.0
+  85-90  %        87.11%           2.0
+  90-95  %        90.59%           4.0
+
+-------------------------------------------------------
+E. Hazard
+-------------------------------------------------------
+Connected zones: 60
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.80%        2490.3
+   5-10  %         7.06%         513.1
+  10-15  %        12.17%         219.9
+  15-20  %        17.21%         118.9
+  20-25  %        22.24%          69.3
+  25-30  %        27.22%          41.6
+  30-35  %        32.25%          27.7
+  35-40  %        36.99%          19.8
+  40-45  %        41.85%          11.9
+  45-50  %        47.15%          13.9
+  50-55  %        52.36%           5.9
+  55-60  %        55.54%           4.0
+  60-65  %        61.48%           7.9
+  65-70  %        67.43%           4.0
+  70-75  %        70.98%           4.0
+  75-80  %        77.51%           5.9
+  80-85  %        80.35%           2.0
+  85-90  %        86.80%           4.0
+  90-95  %        92.20%           5.9
+
+-------------------------------------------------------
+C. Wilson
+-------------------------------------------------------
+Connected zones: 63
+
+Band       Mean probability    Area (m2)
+   0-5   %         1.60%        2712.2
+   5-10  %         7.04%         437.8
+  10-15  %        12.25%         180.3
+  15-20  %        17.35%          81.2
+  20-25  %        22.27%          47.5
+  25-30  %        27.26%          27.7
+  30-35  %        31.91%          19.8
+  35-40  %        37.90%          13.9
+  40-45  %        41.71%           7.9
+  45-50  %        47.35%           7.9
+  50-55  %        53.31%           4.0
+  55-60  %        57.05%           5.9
+  60-65  %        63.73%           5.9
+  65-70  %        69.84%           2.0
+  70-75  %        73.24%           4.0
+  75-80  %        75.40%           2.0
+  80-85  %        83.14%           4.0
+  85-90  %        87.63%           2.0
+  90-95  %        90.99%           4.0
+
+===== BEST PLAYER BY POSITION =====
+
+R. Mahrez: 0.00%
+H. Kane: 0.00%
+E. Hazard: 6.38%
+C. Wilson: 0.00%
+No clear visual advantage: 93.62%
+
+===== LIMITATIONS =====
+
+1. Same geometric shot coordinates for everyone.
+2. Probability zones are model estimates.
+3. Zone mean is not observed goal frequency.
+4. Winner map compares predicted probabilities,
+   not statistically confirmed player abilities.
+5. Gray means difference below visual threshold.
+6. M1 has identical probabilities for players
+   at the same spatial location.
+7. M2 uses a global player odds correction.
+8. M3.1, M4 and M4.1 use local spatial evidence.
+9. Maps may extrapolate into sparsely observed
+   regions of the opponent half.
+10. M2/M3.1 corrections are reconstructed;
+    equivalence with original implementations
+    should be checked before scientific use.
+11. Model selection and interpretation remain
+    exploratory on previously inspected data.

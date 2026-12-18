@@ -1,0 +1,3753 @@
+===== PLAYERS DICTIONARY =====
+
+Total de jogadores: 3603
+
+===== POSITIONS =====
+Midfielder: 1257
+Defender: 1200
+Forward: 720
+Goalkeeper: 426
+
+===== NATIONALITIES =====
+Spain: 473
+Italy: 450
+France: 307
+Germany: 245
+England: 171
+Brazil: 93
+Portugal: 74
+Senegal: 59
+Serbia: 58
+Croatia: 58
+Poland: 52
+Nigeria: 50
+Morocco: 46
+Turkey: 42
+Congo DR: 41
+Ghana: 40
+Côte d'Ivoire: 39
+Ireland Republic: 39
+Belgium: 38
+Switzerland: 36
+Russia: 36
+Slovakia: 35
+Argentina: 35
+Netherlands: 34
+Austria: 34
+Colombia: 34
+Algeria: 33
+Iceland: 32
+Tunisia: 32
+Wales: 32
+Denmark: 31
+Sweden: 31
+Romania: 31
+Albania: 31
+Czech Republic: 29
+Korea Republic: 28
+Hungary: 27
+Japan: 26
+Jamaica: 26
+Cameroon: 25
+Ukraine: 25
+Mali: 24
+Egypt: 24
+Northern Ireland: 24
+Saudi Arabia: 23
+Peru: 22
+Iran: 22
+Panama: 21
+Costa Rica: 20
+Mexico: 19
+Bosnia-Herzegovina: 17
+United States: 17
+Scotland: 17
+Greece: 16
+Uruguay: 15
+Slovenia: 14
+Martinique: 12
+Cape Verde Islands: 11
+Guinea: 11
+Congo: 10
+Chile: 10
+Norway: 10
+Guadeloupe: 9
+Finland: 8
+Curaçao: 8
+Suriname: 8
+Venezuela: 7
+Gambia: 6
+Paraguay: 6
+Togo: 6
+Australia: 6
+Mauritania: 5
+Angola: 5
+Benin: 5
+Macedonia FYR: 5
+Burkina Faso: 4
+South Africa: 4
+Montenegro: 4
+Central African Republic: 4
+Bulgaria: 4
+Kenya: 3
+Dominican Republic: 3
+French Guiana: 3
+Gabon: 3
+Luxembourg: 3
+Sierra Leone: 3
+Canada: 3
+Lithuania: 2
+New Caledonia: 2
+Chad: 2
+Guyana: 2
+Comoros: 2
+Ethiopia: 2
+Haiti: 2
+Kosovo: 2
+Ecuador: 2
+St. Lucia: 2
+Latvia: 2
+Iraq: 1
+Afghanistan: 1
+China PR: 1
+Honduras: 1
+Mozambique: 1
+Burundi: 1
+Eritrea: 1
+Reunion: 1
+Libya: 1
+Korea DPR: 1
+Niger: 1
+Mauritius: 1
+Indonesia: 1
+Trinidad and Tobago: 1
+Liechtenstein: 1
+Tanzania: 1
+Tajikistan: 1
+Guinea-Bissau: 1
+Philippines: 1
+Rwanda: 1
+Laos: 1
+Kazakhstan: 1
+Sudan: 1
+Lebanon: 1
+Samoa: 1
+São Tomé e Príncipe: 1
+Cuba: 1
+Equatorial Guinea: 1
+Estonia: 1
+Armenia: 1
+Israel: 1
+Grenada: 1
+New Zealand: 1
+Bermuda: 1
+Zambia: 1
+Barbados: 1
+Montserrat: 1
+Zimbabwe: 1
+Bangladesh: 1
+
+===== PLAYERS =====
+32777 | H. Tekin | Goalkeeper | Turkey
+393228 | M. Sarr | Defender | Senegal
+393230 | O. Mandanda | Goalkeeper | France
+32793 | A. N'Diaye | Midfielder | Senegal
+393247 | I. Konaté | Defender | France
+33 | J. Cillessen | Goalkeeper | Netherlands
+36 | T. Alderweireld | Defender | Belgium
+48 | J. Vertonghen | Defender | Belgium
+229427 | A. Djiku | Defender | France
+54 | C. Eriksen | Midfielder | Denmark
+65596 | M. Sabitzer | Midfielder | Austria
+66 | K. Sigþórsson | Forward | Iceland
+393284 | C. Traoré | Defender | France
+77 | N. Moisander | Defender | Finland
+91 | C. Benschop | Forward | Curaçao
+93 | J. Guðmunds­son | Midfielder | Iceland
+99 | P. Tytoń | Goalkeeper | Poland
+102 | Marcelo | Defender | Brazil
+110 | J. Willems | Defender | Curaçao
+131184 | Ali Adnan | Defender | Iraq
+114 | K. Strootman | Midfielder | Netherlands
+118 | M. Depay | Forward | Ghana
+122 | D. Mertens | Forward | Belgium
+123 | O. Toivonen | Forward | Sweden
+130 | S. de Vrij | Defender | Netherlands
+142 | K. El Ahmadi | Midfielder | Morocco
+151 | J. Guidetti | Forward | Sweden
+32923 | V. Babacan | Goalkeeper | Turkey
+159 | J. Gouweleeuw | Defender | Netherlands
+174 | F. Đuričić | Midfielder | Serbia
+32959 | P. Pekarík | Defender | Slovakia
+192 | J. Vuković | Defender | Serbia
+32968 | N. Amrabat | Forward | Morocco
+131321 | C. Kouakou | Forward | Côte d'Ivoire
+254 | R. Rosales | Defender | Venezuela
+261 | N. Chadli | Midfielder | Morocco
+295176 | R. Gosens | Defender | Netherlands
+229697 | Y. Bammou | Forward | Morocco
+328021 | F. Le Joncour | Defender | France
+65880 | André Ramalho | Defender | Brazil
+393566 | D. Borsellini | Goalkeeper | Italy
+16443 | L. Balogun | Defender | Nigeria
+295273 | G. Donsah | Midfielder | Ghana
+382 | Suk Hyun-Jun | Forward | Korea Republic
+383 | D. Tadić | Midfielder | Serbia
+394 | B. Nuytinck | Defender | Netherlands
+405 | L. Schöne | Midfielder | Denmark
+376908 | A. Jallow | Midfielder | Gambia
+33235 | B. Stancu | Forward | Romania
+328190 | G. Kobel | Goalkeeper | Switzerland
+360992 | D. Zakaria | Midfielder | Congo DR
+625 | M. de Roon | Midfielder | Netherlands
+230020 | A. Iwobi | Midfielder | England
+328333 | L. Pellegrini | Midfielder | Italy
+328336 | M. Fares | Forward | Algeria
+295569 | Otávio | Midfielder | Brazil
+393881 | H. Toledo | Forward | Argentina
+703 | M. Yoshida | Defender | Japan
+426692 | B. Passi | Defender | Congo
+426702 | H. Mendyl | Defender | Côte d'Ivoire
+426714 | A. Caci | Midfielder | France
+5481 | Guerrero | Forward | Spain
+786 | R. Mazáň | Defender | Slovakia
+394006 | M. Terrier | Forward | France
+394008 | T. Efouba Ayissi | Defender | France
+332821 | T. Ebuehi | Defender | Nigeria
+328488 | P. Burner | Defender | France
+295761 | S. Grandsir | Forward | France
+404285 | Víctor López | Defender | Spain
+131959 | J. Seri | Midfielder | Côte d'Ivoire
+263091 | Gumbau | Midfielder | Spain
+263105 | Pablo Maffeo | Defender | Spain
+99381 | A. Jędrzejczyk | Defender | Poland
+99391 | M. Rybus | Defender | Poland
+99410 | M. Kamiński | Defender | Poland
+66654 | K. Onisiwo | Midfielder | Austria
+99425 | A. Rudņevs | Forward | Russia
+99430 | Ł. Skorupski | Goalkeeper | Poland
+99437 | P. Olkowski | Defender | Poland
+99452 | A. Milik | Forward | Poland
+99453 | P. Nakoulma | Forward | Burkina Faso
+20771 | G. Pegolo | Goalkeeper | Italy
+99511 | M. Stępiński | Forward | Poland
+230626 | D. Ćaleta-Car | Defender | Croatia
+240507 | E. Gertmonas | Goalkeeper | Lithuania
+69874 | H. Milić | Defender | Croatia
+492782 | J. Klinsmann | Goalkeeper | Germany
+263432 | F. Vicari | Defender | Italy
+263433 | A. Ferrari | Defender | Italy
+230687 | E. Berggreen | Forward | Croatia
+99633 | I. Lewczuk | Defender | Poland
+361779 | C. Keita | Defender | Mali
+329026 | Carlos Calderón | Midfielder | Spain
+99661 | T. Cionek | Defender | Poland
+361807 | R. Bentancur | Midfielder | Uruguay
+296341 | Bernardo | Defender | Brazil
+99749 | R. Gikiewicz | Goalkeeper | Poland
+263591 | A. Deiola | Midfielder | Italy
+263614 | N. Amiri | Midfielder | Afghanistan
+230857 | Yeray | Defender | Spain
+230862 | Lekue | Defender | Spain
+198120 | Ali Gabr | Defender | Egypt
+230895 | Pere Pons | Midfielder | Spain
+230897 | Fede Cartabia | Midfielder | Italy
+99833 | B. Bereszyński | Defender | Poland
+38241 | Ó. Skúlason | Midfielder | Iceland
+165425 | D. Kohr | Midfielder | Germany
+99902 | P. Zieliński | Midfielder | Poland
+263766 | Jemerson | Defender | Brazil
+263802 | Y. Tielemans | Midfielder | Congo DR
+263803 | T. Castagne | Defender | Belgium
+1712 | K. Tete | Defender | Ghana
+1722 | V. Fischer | Forward | Denmark
+1729 | R. Bazoer | Midfielder | Curaçao
+1751 | O. Tannane | Forward | Morocco
+231138 | P. Kimpembe | Defender | Congo DR
+231139 | K. Coman | Forward | France
+263948 | Gabigol | Forward | Brazil
+231184 | M. Sissako | Forward | Mauritania
+34592 | Ş. Özbayraklı | Defender | Turkey
+102629 | A. Semenov | Defender | Russia
+493412 | Y. Armougom | Defender | France
+493415 | K. Zohi | Forward | Côte d'Ivoire
+395114 | Zubeldía | Midfielder | Spain
+132972 | G. Gope-Fenepej | Forward | New Caledonia
+264084 | P. Gollini | Goalkeeper | Italy
+284322 | E. Ponce | Forward | Spain
+388099 | E. Bearzotti | Midfielder | Italy
+20802 | E. Viviano | Goalkeeper | Italy
+395636 | Maxi Gómez | Forward | Uruguay
+264778 | M. El Id | Midfielder | Mauritania
+166534 | T. Strakosha | Goalkeeper | Albania
+330387 | M. Coco | Midfielder | France
+35477 | J. Pohjanpalo | Forward | Finland
+115146 | M. Trauco | Defender | Peru
+22313 | V. Laurini | Defender | France
+264989 | F. Mubele | Forward | Congo DR
+265172 | A. Barák | Midfielder | Czech Republic
+297957 | M. Akanji | Defender | Nigeria
+134174 | Samu Castillejo | Midfielder | Spain
+363560 | F. Manojlović | Goalkeeper | Serbia
+134249 | Rubén Sobrino | Forward | Spain
+101581 | V. Berezutski | Defender | Russia
+363648 | J. Villalba | Forward | Paraguay
+265366 | W. Ndidi | Midfielder | Nigeria
+265368 | A. Shehu | Defender | Nigeria
+101555 | T. Hubočan | Defender | Slovakia
+101558 | Bruno Alves | Defender | Brazil
+396475 | A. Hakimi | Defender | Morocco
+167104 | Eloi Amagat | Midfielder | Spain
+3267 | Guaita | Goalkeeper | Spain
+3269 | Jordi Alba | Defender | Spain
+3270 | Barragán | Defender | Spain
+101576 | I. Akinfeev | Goalkeeper | Russia
+3276 | A. Rami | Defender | Morocco
+3277 | Víctor Ruíz | Defender | Spain
+167119 | Sabin Merino | Forward | Spain
+3280 | É. Banega | Midfielder | Spain
+3281 | Juan Bernat | Defender | Spain
+3282 | Canales | Midfielder | Spain
+3286 | Dani Parejo | Midfielder | Spain
+3287 | Portu | Midfielder | Spain
+101592 | K. Honda | Midfielder | Japan
+3289 | M. Topal | Midfielder | Turkey
+3290 | Aduriz | Forward | Spain
+3291 | Paco Alcácer | Forward | Spain
+3293 | P. Piatti | Forward | Italy
+3296 | Adán | Goalkeeper | Spain
+3299 | Fernando Pacheco | Goalkeeper | Spain
+298212 | Dalbert | Defender | Brazil
+101606 | A. Musa | Forward | Nigeria
+3304 | Nacho | Defender | Spain
+3306 | Sergio Ramos | Defender | Spain
+3307 | Ricardo Carvalho | Defender | Portugal
+3308 | Pedro Mendes | Defender | Portugal
+3309 | R. Varane | Defender | Martinique
+3310 | Marcelo | Defender | Spain
+134383 | N. Süle | Defender | Germany
+3313 | José Callejón | Forward | Spain
+3315 | L. Diarra | Midfielder | Mali
+3317 | Granero | Midfielder | Spain
+3318 | S. Khedira | Midfielder | Tunisia
+3319 | M. Özil | Midfielder | Germany
+3320 | N. Şahin | Midfielder | Turkey
+3321 | K. Benzema | Forward | Algeria
+3322 | Cristiano Ronaldo | Forward | Portugal
+3323 | G. Higuaín | Forward | Argentina
+3325 | Juanfran | Defender | Spain
+3330 | Oier | Goalkeeper | Spain
+101635 | F. Caicedo | Forward | Spain
+3334 | Dani Alves | Defender | Spain
+3335 | Bartra | Defender | Spain
+3337 | Fontàs | Defender | Spain
+3338 | Sergi Gómez | Defender | Spain
+3339 | Montoya | Defender | Spain
+3340 | Muniesa | Defender | Spain
+134413 | A. Cragno | Goalkeeper | Italy
+3344 | Rafinha | Midfielder | Spain
+3345 | Thiago Alcântara | Midfielder | Brazil
+3346 | Sergio Busquets | Midfielder | Spain
+3347 | Sergi Roberto | Defender | Spain
+134420 | F. Costa | Defender | Italy
+3349 | J. dos Santos | Midfielder | Spain
+3353 | Iniesta | Midfielder | Spain
+134427 | D. Rugani | Defender | Italy
+134429 | L. Capezzi | Midfielder | Italy
+3358 | Cristian Tello | Forward | Spain
+3359 | L. Messi | Forward | Spain
+134435 | A. Grassi | Midfielder | Italy
+101669 | A. Dzyuba | Forward | Russia
+3384 | A. Guardado | Midfielder | Spain
+101699 | A. Samedov | Midfielder | Russia
+3397 | Arrizabalaga | Goalkeeper | Spain
+3398 | Raúl Fernández | Goalkeeper | Spain
+3399 | Iraizoz | Goalkeeper | Spain
+134475 | R. Piscitelli | Goalkeeper | Italy
+3407 | Ramalho | Defender | Angola
+3408 | Saborit | Defender | Spain
+3409 | San José | Midfielder | Spain
+3414 | Iturraspe | Midfielder | Spain
+3416 | Javi Martínez | Midfielder | Spain
+3420 | Susaeta | Midfielder | Spain
+3421 | De Marcos | Defender | Spain
+3423 | Ibai Gómez | Midfielder | Spain
+3425 | Muniain | Forward | Spain
+3428 | Sergio Asenjo | Goalkeeper | Spain
+134503 | C. Lenglet | Defender | France
+3433 | D. Godín | Defender | Spain
+3434 | Filipe Luis | Defender | Italy
+134508 | S. Fofana | Midfielder | Mali
+101742 | C. Ansaldi | Defender | Italy
+3443 | Koke | Midfielder | Spain
+3445 | E. Salvio | Midfielder | Argentina
+3447 | Juanfran | Defender | Spain
+3448 | A. Turan | Midfielder | Turkey
+3450 | R. Falcao | Forward | Colombia
+3451 | Adrián López | Forward | Spain
+3458 | Sergio Rico | Goalkeeper | Spain
+3460 | Coke | Defender | Spain
+3463 | F. Fazio | Defender | Italy
+3464 | Luna | Defender | Spain
+3465 | Fernando Navarro | Defender | Spain
+3466 | Alexis | Defender | Spain
+134540 | L. Kurzawa | Defender | Poland
+3470 | Campaña | Midfielder | Spain
+3474 | Jesús Navas | Midfielder | Spain
+3475 | D. Perotti | Forward | Spain
+3476 | I. Rakitić | Midfielder | Croatia
+3484 | Luis Alberto | Midfielder | Spain
+134557 | A. Çalık | Defender | Turkey
+3486 | Andrés Fernández | Goalkeeper | Spain
+3488 | Asier Riesgo | Goalkeeper | Spain
+101795 | L. Traoré | Forward | Côte d'Ivoire
+101796 | M. Ureña | Forward | Costa Rica
+3496 | Sergio Postigo | Defender | Spain
+3503 | Raúl García | Midfielder | Spain
+3509 | M. Shojaei | Midfielder | Iran
+3510 | Timor | Midfielder | Spain
+3517 | Kike Sola | Forward | Spain
+3519 | Diego López | Goalkeeper | Spain
+101825 | I. Smolnikov | Defender | Russia
+3526 | M. Musacchio | Defender | Italy
+265673 | Bernardo Silva | Midfielder | France
+3531 | C. Zapata | Defender | Colombia
+3534 | Jaume Costa | Defender | Spain
+3535 | J. de Guzmán | Midfielder | Netherlands
+3538 | M. Wakaso | Midfielder | Ghana
+3539 | H. Pérez | Midfielder | Spain
+3541 | Bruno | Midfielder | Spain
+3542 | Trigueros | Midfielder | Spain
+101847 | M. Carcela-González | Midfielder | Morocco
+3548 | G. Rossi | Forward | Italy
+3551 | W. Caballero | Goalkeeper | Spain
+3554 | Rubén | Goalkeeper | Spain
+364005 | F. Valverde | Midfielder | Uruguay
+462312 | Ían Pino | Defender | Spain
+3562 | Sergio Sánchez | Defender | Spain
+3563 | Isco | Midfielder | Spain
+3566 | Camacho | Midfielder | Spain
+3568 | Recio | Midfielder | Spain
+3570 | Eliseu | Defender | Cape Verde Islands
+3571 | Joaquín | Midfielder | Spain
+3572 | Portillo | Midfielder | Spain
+3573 | J. Toulalan | Midfielder | France
+3576 | Juanmi | Forward | Spain
+3595 | Beñat | Midfielder | Spain
+3604 | Rubén Castro | Forward | Spain
+3605 | Jorge Molina | Forward | Spain
+134708 | D. Origi | Forward | Kenya
+3642 | Ramis | Defender | Spain
+3644 | Bigas | Defender | Spain
+3645 | Chory Castro | Midfielder | Spain
+3650 | Tomás Pina | Midfielder | Spain
+3663 | Toño | Goalkeeper | Spain
+3667 | De La Bella | Defender | Spain
+3671 | Íñigo Martínez | Defender | Spain
+3672 | Carlos Martínez | Defender | Spain
+3676 | Illarramendi | Midfielder | Spain
+3677 | Rubén Pardo | Midfielder | Spain
+3678 | Xabi Prieto | Midfielder | Spain
+3680 | Zurutuza | Midfielder | Spain
+3681 | Agirretxe | Forward | Spain
+3682 | A. Griezmann | Forward | France
+3685 | C. Vela | Forward | Spain
+3692 | Bernardo Espinosa | Defender | Spain
+3695 | Álvaro González | Defender | Spain
+134769 | Y. Carrasco | Forward | Spain
+3704 | P. Diop | Midfielder | France
+3705 | Adrián | Midfielder | Spain
+3708 | Jairo Samperio | Midfielder | Spain
+3710 | K. Babacar | Forward | Senegal
+3714 | C. Stuani | Forward | Italy
+3719 | Roberto | Goalkeeper | Spain
+265864 | N. Maksimović | Midfielder | Serbia
+265865 | S. Milinković-Savić | Midfielder | Serbia
+134797 | Hernani | Midfielder | Portugal
+3735 | Juankar | Defender | Spain
+3736 | F. Zuculini | Midfielder | Italy
+3750 | Balenziaga | Defender | Spain
+3779 | Bueno | Forward | Spain
+3785 | Kiko Casilla | Goalkeeper | Spain
+3788 | Jordi Amat | Defender | Spain
+3791 | Z. Feddal | Defender | Spain
+3795 | H. Moreno | Defender | Mexico
+3798 | Dídac Vilá | Defender | Spain
+167641 | S. Lobotka | Midfielder | Slovakia
+3802 | Philippe Coutinho | Forward | Brazil
+3803 | Sergi Darder | Midfielder | Spain
+3806 | Javi López | Defender | Spain
+3816 | Sergio García | Forward | Spain
+397033 | B. Soumaré | Midfielder | Mali
+3821 | Sergio Álvarez | Goalkeeper | Spain
+3822 | Rubén Blanco | Goalkeeper | Spain
+3823 | Yoel | Goalkeeper | Spain
+3827 | Hugo Mallo | Defender | Spain
+397046 | H. Aouar | Midfielder | Algeria
+3840 | Iago Aspas | Forward | Spain
+3843 | F. Orellana | Midfielder | Chile
+102157 | Y. Gazinskiy | Midfielder | Russia
+3856 | Molinero | Defender | Spain
+69396 | D. Vida | Defender | Croatia
+69400 | M. Badelj | Midfielder | Croatia
+3866 | M. Iturra | Midfielder | Italy
+69404 | M. Kovačić | Midfielder | Croatia
+69409 | Š. Vrsaljko | Defender | Croatia
+3874 | Kike García | Forward | Spain
+69411 | A. Kramarić | Forward | Croatia
+101604 | P. Wernbloom | Midfielder | Sweden
+134951 | L. Lacroix | Defender | Brazil
+3885 | L. Cabrera | Defender | Spain
+3915 | K. Navas | Goalkeeper | Spain
+3916 | G. Cabral | Defender | Spain
+3919 | Iván López | Defender | Spain
+3920 | Pedro López | Defender | Spain
+3934 | N. El Zhar | Midfielder | Morocco
+3937 | Roger | Forward | Spain
+397178 | M. Rashford | Forward | England
+3963 | Cuéllar | Goalkeeper | Spain
+3970 | Gálvez | Defender | Spain
+3974 | D. Suárez | Defender | Uruguay
+69513 | A. Budimir | Forward | Croatia
+69525 | M. Pavlović | Defender | Croatia
+3994 | Moyà | Goalkeeper | Spain
+4003 | Miguel Torres | Defender | Spain
+4009 | M. Lacen | Midfielder | Algeria
+4013 | Rubén Pérez | Midfielder | Spain
+4014 | Pedro León | Midfielder | Spain
+4015 | Pablo Sarabia | Midfielder | Spain
+397239 | Luca Pellegrini | Defender | Italy
+135103 | A. Christensen | Defender | Denmark
+4048 | Sergi Enrich | Forward | Spain
+4065 | J. Murillo | Defender | Colombia
+135150 | A. Cornelius | Forward | Denmark
+69616 | A. Rebić | Forward | Croatia
+4086 | Bóveda | Defender | Spain
+397303 | Ferrán Torres | Midfielder | Spain
+4094 | Ander Capa | Defender | Spain
+4113 | Etxeita | Defender | Spain
+4131 | Ángel | Forward | Spain
+135207 | H. Magnússon | Defender | Iceland
+266286 | Marlon | Defender | Brazil
+4180 | Lombán | Defender | Spain
+364641 | S. Pontisso | Midfielder | Italy
+364644 | A. Dioussé | Midfielder | Senegal
+4232 | Pedro Alcalá | Defender | Spain
+299154 | S. Moutoussamy | Midfielder | Congo DR
+331923 | K. N'Doram | Midfielder | Chad
+4256 | Aleix Vidal | Midfielder | Spain
+4272 | Ximo Navarro | Defender | Spain
+4278 | Borja García | Midfielder | Spain
+4303 | David López | Defender | Spain
+4319 | Dani Giménez | Goalkeeper | Spain
+364772 | C. Awaziem | Defender | Nigeria
+22566 | A. Florenzi | Midfielder | Italy
+4326 | Tito | Defender | Spain
+4332 | Javi Fuego | Midfielder | Spain
+4338 | Diego Costa | Forward | Spain
+4343 | Dani Pacheco | Midfielder | Brazil
+82644 | D. Pavelka | Midfielder | Czech Republic
+4348 | M. Barbosa | Goalkeeper | Italy
+4350 | Raúl Lizoáin | Goalkeeper | Spain
+4355 | David García | Defender | Spain
+4358 | Laguardia | Defender | Spain
+4360 | Juanpe | Defender | Spain
+4361 | Javi Castellano | Midfielder | Spain
+4362 | Momo | Midfielder | Spain
+4363 | Vicente Gómez | Midfielder | Spain
+4365 | Roque Mesa | Midfielder | Spain
+4371 | Dani Castellano | Defender | Spain
+364820 | Loren Morón | Forward | Spain
+4375 | Vitolo | Midfielder | Spain
+364850 | J. Firpo | Defender | Dominican Republic
+364860 | Rodri | Midfielder | Spain
+364870 | Adrián Diéguez | Defender | Spain
+4424 | Jonny | Defender | Spain
+4440 | Borja Valle | Forward | Spain
+69978 | T. Jurić | Forward | Croatia
+101623 | D. Glushakov | Midfielder | Russia
+4452 | Yuri Berchiche | Defender | Spain
+4476 | Iago Herrerín | Goalkeeper | Spain
+4488 | Saúl | Midfielder | Spain
+364937 | Zhang Yuning | Forward | China PR
+4498 | Lucas Vázquez | Forward | Spain
+4501 | Daniel Carvajal | Defender | Spain
+4509 | Omar Mascarell | Midfielder | Spain
+4511 | Pedro Mosquera | Midfielder | Spain
+4513 | D. Cheryshev | Midfielder | Spain
+233910 | A. Donis | Forward | Greece
+70083 | Danilo | Defender | Brazil
+70084 | Alex Sandro | Defender | Brazil
+70086 | N. Otamendi | Defender | Argentina
+70088 | Rolando | Defender | Portugal
+70090 | C. Săpunaru | Defender | Romania
+70093 | João Moutinho | Midfielder | Portugal
+70095 | C. Rodríguez | Midfielder | Italy
+70096 | J. Rodríguez | Midfielder | Colombia
+70100 | M. Janko | Forward | Austria
+70112 | E. Garay | Defender | Spain
+70120 | Javi García | Midfielder | Spain
+70122 | N. Matić | Midfielder | Slovakia
+70123 | A. Witsel | Midfielder | Martinique
+70125 | Nolito | Forward | Spain
+4593 | Sergio Mora | Midfielder | Spain
+70134 | Rui Patrício | Goalkeeper | Portugal
+70136 | S. Arias | Defender | Colombia
+70139 | E. Insúa | Defender | Spain
+70140 | Daniel Carriço | Defender | Portugal
+70156 | A. Carrillo | Midfielder | Peru
+70161 | T. Berni | Goalkeeper | Italy
+70168 | E. Echiejile | Defender | Nigeria
+299557 | Á. Nagy | Midfielder | Hungary
+135747 | D. Subašić | Goalkeeper | Croatia
+4683 | A. Szymanowski | Midfielder | Poland
+508686 | M. Lizak | Goalkeeper | Poland
+299618 | N. Nández | Midfielder | Italy
+135788 | J. Elez | Defender | Croatia
+70273 | J. Oblak | Goalkeeper | Slovenia
+135810 | M. Pjaca | Forward | Croatia
+266885 | M. Olunga | Forward | Kenya
+234138 | J. Repas | Midfielder | Slovenia
+266917 | A. Traoré | Midfielder | Mali
+4780 | David Juncà | Defender | Spain
+4786 | Iván Balliu | Defender | Albania
+4789 | Carles Planas | Defender | Spain
+4792 | Patric | Defender | Spain
+4805 | Arbilla | Defender | Spain
+134369 | M. Meyer | Midfielder | Germany
+4814 | A. Aguilar | Midfielder | Colombia
+135901 | Pedro Rebocho | Defender | Portugal
+135913 | Rony Lopes | Midfielder | Portugal
+70381 | Ricardo Pereira | Defender | Cape Verde Islands
+70389 | Cédric Soares | Defender | Portugal
+70403 | Adrien Silva | Midfielder | Portugal
+70410 | Éder | Forward | Portugal
+4879 | Carles Gil | Midfielder | Spain
+4892 | José Gayá | Defender | Spain
+4911 | Jozabed | Midfielder | Spain
+70451 | Luisinho | Defender | Portugal
+332605 | Ramadan Sobhi | Midfielder | Egypt
+4936 | David Simón | Defender | Spain
+136011 | M. Gaćinović | Midfielder | Bosnia-Herzegovina
+37714 | Y. El Ghanassy | Midfielder | Morocco
+37725 | C. Kouyaté | Midfielder | Belgium
+37732 | L. Biglia | Midfielder | Italy
+37734 | G. Gillet | Midfielder | Belgium
+4969 | Tana | Midfielder | Spain
+70507 | Paulo Oliveira | Defender | Portugal
+37745 | J. Lukaku | Defender | Congo DR
+234359 | P. Schick | Forward | Czech Republic
+267134 | R. Martínez | Forward | Colombia
+365441 | R. van Drongelen | Defender | Netherlands
+37762 | William Carvalho | Midfielder | Portugal
+37796 | D. Miličević | Midfielder | Bosnia-Herzegovina
+3441 | Gabi | Midfielder | Spain
+267185 | C. Dell'Orco | Defender | Italy
+37824 | T. Meunier | Defender | Belgium
+37831 | C. Bacca | Forward | Colombia
+37836 | M. Lestienne | Midfielder | Belgium
+37896 | E. Kawashima | Goalkeeper | Japan
+5147 | Choco Lozano | Forward | Honduras
+234527 | A. Halilović | Midfielder | Croatia
+234533 | S. Perica | Forward | Croatia
+169002 | Diego Rico | Defender | Spain
+5167 | Mariano Díaz | Forward | Dominican Republic
+70711 | Mexer | Defender | Mozambique
+37948 | A. Finnbogason | Forward | Iceland
+5195 | Omar Ramos | Midfielder | Spain
+38015 | S. Peeters | Midfielder | Belgium
+38021 | K. De Bruyne | Midfielder | Belgium
+5268 | Sergio León | Forward | Spain
+5290 | Mikel Rico | Midfielder | Spain
+5295 | O. Ighalo | Forward | Italy
+70834 | Guilherme | Midfielder | Brazil
+38079 | D. Opare | Defender | Ghana
+38082 | Felipe | Defender | Italy
+38084 | B. Bjarnason | Midfielder | Iceland
+224801 | I. Bebou | Forward | Germany
+38093 | M. Batshuayi | Forward | Congo DR
+38094 | I. Ezekiel | Forward | Nigeria
+38095 | S. Gakpé | Forward | Togo
+103668 | I. Kutepov | Defender | Russia
+103682 | R. Zobnin | Midfielder | Russia
+5383 | Toño | Defender | Spain
+5400 | Gerard Moreno | Forward | Spain
+70956 | Rúben Semedo | Defender | Cape Verde Islands
+70959 | Edgar Ié | Defender | Portugal
+70965 | João Mário | Midfielder | Angola
+365880 | D. Kamada | Midfielder | Japan
+70974 | Iuri Medeiros | Forward | Portugal
+70975 | Bruma | Forward | Portugal
+70981 | Marçal | Defender | Brazil
+300373 | A. Barreca | Defender | Italy
+5472 | Luis Hernández | Defender | Spain
+5542 | Dani García | Midfielder | Spain
+300485 | Malcom | Forward | Brazil
+5653 | M. Mantovani | Defender | Italy
+28251 | D. Alcibiade | Defender | France
+38436 | C. Santos | Forward | Germany
+5677 | Bruno | Defender | Spain
+443324 | Douglas Luiz | Midfielder | Brazil
+366197 | M. Sündermann | Goalkeeper | Germany
+300669 | A. Balić | Midfielder | Croatia
+38532 | E. Zukanović | Defender | Bosnia-Herzegovina
+366217 | K. Danso | Defender | Ghana
+5791 | Juanpi | Midfielder | Spain
+333477 | A. Nübel | Goalkeeper | Germany
+284960 | L. Venuti | Defender | Italy
+497355 | W. Geubbels | Forward | France
+300784 | Jorge | Defender | Brazil
+333571 | L. Torreira | Midfielder | Spain
+5907 | Sergi Samper | Midfielder | Spain
+5911 | Sandro | Forward | Spain
+300830 | A. Ounas | Forward | Algeria
+366374 | K. Soni | Midfielder | Cameroon
+366401 | A. Zambo Anguissa | Midfielder | Cameroon
+137041 | L. Zima | Goalkeeper | Czech Republic
+137048 | S. Simič | Defender | Croatia
+268180 | R. Bajić | Forward | Bosnia-Herzegovina
+282804 | K. Laimer | Midfielder | Austria
+137143 | D. Boldor | Defender | Romania
+235450 | A. Diallo | Defender | Senegal
+366528 | D. Bertaud | Goalkeeper | France
+366542 | J. Reine-Adelaide | Midfielder | France
+366546 | L. Mothiba | Forward | South Africa
+301013 | J. Gelin | Defender | France
+301016 | R. Perraud | Defender | France
+301017 | M. Thuram | Forward | France
+366563 | V. Selimovic | Defender | Serbia
+71654 | Ederson | Goalkeeper | Portugal
+366571 | F. Maouassa | Midfielder | France
+366581 | J. Gnagnon | Defender | Côte d'Ivoire
+279555 | Iván Alejo | Midfielder | Spain
+6165 | F. Andone | Forward | Spain
+71703 | V. Lindelöf | Defender | Sweden
+235555 | R. Loftus-Cheek | Midfielder | Jamaica
+6210 | Aday | Defender | Spain
+235597 | T. Baumgartl | Defender | Germany
+137298 | J. Silva | Defender | Italy
+235606 | T. Kehrer | Defender | Burundi
+333913 | K. Lasagna | Forward | Italy
+350569 | L. Šimić | Defender | Croatia
+6281 | Zaldúa | Defender | Spain
+6292 | K. Kodro | Forward | Bosnia-Herzegovina
+366760 | L. Coulibaly | Midfielder | France
+399576 | T. Stavitski | Midfielder | Finland
+6363 | Serantes | Goalkeeper | Spain
+6365 | Bustinza | Defender | Spain
+6370 | Eraso | Midfielder | Spain
+399599 | A. Isak | Forward | Eritrea
+399673 | E. Rolón | Midfielder | Argentina
+399676 | Pablo Fornals | Midfielder | Spain
+203113 | I. Sylla | Defender | Guinea
+6513 | Raúl García | Defender | Spain
+101616 | J. Ďurica | Defender | Slovakia
+6577 | Pedro López | Goalkeeper | Spain
+367146 | N. Janvier | Midfielder | France
+301635 | B. Kamara | Goalkeeper | Mauritania
+498357 | I. Niane | Forward | Senegal
+72397 | Simy | Forward | Nigeria
+334552 | F. Kamano | Forward | Guinea
+101704 | A. Yusupov | Midfielder | Russia
+170738 | S. Väisänen | Defender | Finland
+101705 | A. Kokorin | Forward | Russia
+6914 | Álex Alegría | Forward | Spain
+269060 | P. Hernández | Midfielder | Chile
+6925 | Héctor | Defender | Spain
+6950 | Pablo Ínsua | Defender | Spain
+101707 | F. Smolov | Forward | Russia
+269152 | G. Simeone | Forward | Argentina
+246928 | W. Barrios | Midfielder | Colombia
+105328 | O. Kucher | Defender | Ukraine
+105333 | Willian | Midfielder | Brazil
+105334 | Douglas Costa | Midfielder | Portugal
+105339 | Fernandinho | Midfielder | Brazil
+334720 | R. Bensebaini | Defender | Algeria
+269188 | P. Jaroszyński | Defender | Poland
+269189 | B. Kapustka | Midfielder | Poland
+105361 | I. Strinić | Defender | Croatia
+105378 | Y. Konoplyanka | Midfielder | Ukraine
+138174 | K. Linetty | Midfielder | Poland
+334817 | L. Boyé | Forward | Argentina
+236528 | N. Elvedi | Defender | Switzerland
+367621 | D. Geiger | Midfielder | Germany
+105523 | Danilo Avelar | Defender | Italy
+105541 | Lucas Pérez | Forward | Spain
+105587 | M. Koval | Goalkeeper | Ukraine
+7302 | Albentosa | Defender | Spain
+105612 | S. Rybalka | Midfielder | Ukraine
+105616 | B. Ideye | Forward | Nigeria
+105619 | A. Mehmedi | Forward | Switzerland
+105622 | A. Yarmolenko | Forward | Ukraine
+138408 | M. Škriniar | Defender | Slovakia
+269490 | F. Kath | Midfielder | Germany
+138493 | V. Yurchenko | Midfielder | Ukraine
+400684 | S. Tanasijević | Defender | Serbia
+86340 | C. Sánchez | Midfielder | Argentina
+269676 | V. Janssen | Forward | Netherlands
+40301 | Lucas Lima | Defender | Brazil
+50411 | A. Prijović | Forward | Serbia
+7585 | Manu García | Midfielder | Spain
+7623 | Léo Baptistão | Forward | Spain
+302542 | Nacho Vidal | Defender | Spain
+302550 | Brais Méndez | Midfielder | Spain
+237034 | Gonçalo Guedes | Forward | Portugal
+499200 | B. Vérité | Midfielder | France
+3529 | Mario | Defender | Spain
+302600 | S. Serdar | Midfielder | Turkey
+40536 | Cássio | Goalkeeper | Brazil
+40538 | Leandro Castán | Defender | Italy
+40539 | Marquinhos | Defender | Portugal
+499295 | T. Carrique | Defender | France
+40550 | Paulinho | Midfielder | Brazil
+40574 | Dória | Defender | Brazil
+40614 | Guilherme | Midfielder | Italy
+7847 | Ł. Fabiański | Goalkeeper | Poland
+7848 | E. Martínez | Goalkeeper | Argentina
+7849 | W. Szczęsny | Goalkeeper | Poland
+7850 | J. Djourou | Defender | Switzerland
+7857 | Miquel | Defender | Spain
+7858 | B. Sagna | Defender | Senegal
+7860 | T. Vermaelen | Defender | Belgium
+7864 | F. Coquelin | Midfielder | Reunion
+302798 | F. Cassata | Midfielder | Italy
+7887 | G. Cahill | Defender | England
+401104 | T. Rodríguez | Midfielder | Chile
+40657 | Wendell | Defender | Brazil
+237267 | M. Gajić | Defender | Serbia
+237268 | M. Grujić | Midfielder | Serbia
+237269 | S. Lukić | Midfielder | Serbia
+7898 | J. Obi Mikel | Midfielder | Nigeria
+7904 | S. Kalou | Forward | Côte d'Ivoire
+7905 | R. Lukaku | Forward | Congo DR
+7908 | Fernando Torres | Forward | Spain
+7910 | David de Gea | Goalkeeper | Spain
+7918 | P. Jones | Defender | England
+7920 | Rafael | Defender | Portugal
+7926 | Nani | Midfielder | Portugal
+7934 | J. Lingard | Midfielder | England
+7936 | P. Pogba | Midfielder | Guinea
+7939 | A. Young | Defender | Jamaica
+7941 | J. Hernández | Forward | Mexico
+7945 | D. Welbeck | Forward | Ghana
+7947 | B. Jones | Goalkeeper | England
+7949 | Pepe Reina | Goalkeeper | Spain
+7954 | S. Coates | Defender | Spain
+565016 | R. Aït Nouri | Defender | France
+7964 | J. Henderson | Midfielder | England
+7965 | Lucas Leiva | Midfielder | Italy
+7972 | L. Suárez | Forward | Uruguay
+7982 | D. Santon | Defender | Italy
+7986 | M. Abeid | Midfielder | Algeria
+40756 | Casemiro | Midfielder | Brazil
+40770 | Willian José | Forward | Brazil
+40774 | Rafael | Goalkeeper | Portugal
+40800 | Ganso | Midfielder | Brazil
+8034 | D. Boyata | Defender | Congo DR
+40806 | Felipe Anderson | Midfielder | Brazil
+40810 | Neymar | Forward | Brazil
+263490 | S. Guirassy | Forward | Côte d'Ivoire
+335763 | J. Sambia | Midfielder | France
+8094 | J. Butland | Goalkeeper | England
+3543 | Borja Valero | Midfielder | Spain
+8126 | José Fonte | Defender | Portugal
+8148 | Iago Falqué | Forward | Spain
+434142 | F. Caligara | Midfielder | Italy
+8192 | M. Olsson | Defender | Sweden
+368642 | G. Crociata | Midfielder | Italy
+8200 | S. N'Zonzi | Midfielder | Congo DR
+8213 | Rubén Rochina | Midfielder | Spain
+55983 | R. Sigurðsson | Defender | Iceland
+8249 | M. Fellaini | Midfielder | Morocco
+41034 | Rafael Tolói | Defender | Italy
+8268 | B. Assou-Ekotto | Defender | Cameroon
+8277 | K. Walker | Defender | England
+8278 | G. Bale | Forward | Wales
+8287 | L. Modrić | Midfielder | Croatia
+41056 | Thiago Mendes | Midfielder | Brazil
+8291 | Sandro | Midfielder | Portugal
+8292 | D. Rose | Defender | Jamaica
+8297 | G. dos Santos | Forward | Spain
+8306 | A. Kolarov | Defender | Serbia
+8307 | V. Kompany | Defender | Congo DR
+8309 | K. Rekik | Defender | Tunisia
+8311 | S. Savić | Defender | Montenegro
+8315 | N. de Jong | Midfielder | Suriname
+8317 | David Silva | Midfielder | Spain
+8323 | Denis Suárez | Midfielder | Spain
+8325 | S. Agüero | Forward | Spain
+8326 | M. Balotelli | Forward | Ghana
+8327 | E. Džeko | Forward | Bosnia-Herzegovina
+41127 | Pablo | Defender | Brazil
+8410 | M. Jedinak | Midfielder | Croatia
+285396 | C. Pavón | Forward | Argentina
+8464 | F. Delph | Midfielder | Guyana
+139548 | O. Onazi | Midfielder | Nigeria
+8480 | K. Schmeichel | Goalkeeper | Denmark
+8514 | S. Mignolet | Goalkeeper | Belgium
+8525 | Ahmed El Mohamady | Midfielder | Egypt
+8529 | S. Larsson | Midfielder | Sweden
+8533 | S. Sessègnon | Midfielder | Benin
+41363 | Gabriel | Defender | Brazil
+8625 | V. Moses | Midfielder | England
+8628 | F. Di Santo | Forward | Italy
+8653 | H. Maguire | Defender | England
+336371 | Guilherme Arana | Defender | Brazil
+8717 | H. Kane | Forward | Ireland Republic
+270866 | Diego Carlos | Defender | Brazil
+402014 | N. Zanellato | Midfielder | Italy
+402017 | B. Gyamfi | Defender | Ghana
+8899 | A. Kačaniklić | Midfielder | Macedonia FYR
+8945 | K. Trippier | Defender | England
+33032 | K. Grosicki | Midfielder | Poland
+140046 | M. Dmitrović | Goalkeeper | Serbia
+140085 | A. Živković | Midfielder | Serbia
+140125 | N. Radoja | Midfielder | Serbia
+9080 | A. Taarabt | Midfielder | France
+134512 | C. Jean | Forward | France
+285508 | K. Iheanacho | Forward | Nigeria
+41904 | Dodô | Defender | Portugal
+336829 | R. Koch | Defender | Germany
+12 | K. Omeruo | Defender | Nigeria
+173212 | N. Stark | Defender | Germany
+173213 | M. Stendera | Midfielder | Germany
+173214 | T. Werner | Forward | Germany
+9380 | J. Stones | Defender | England
+143566 | Douglas Santos | Defender | Brazil
+105344 | Y. Seleznyov | Forward | Ukraine
+116269 | D. Laxalt | Midfielder | Italy
+501018 | R. Caumet | Midfielder | France
+337225 | R. Aarons | Midfielder | England
+165431 | K. Karaman | Forward | Turkey
+28908 | F. Guilbert | Defender | France
+9611 | P. Gulácsi | Goalkeeper | Hungary
+105376 | N. Kalinić | Forward | Croatia
+402898 | S. Miangue | Defender | Congo DR
+501205 | M. Ahlinvi | Defender | France
+206314 | M. Icardi | Forward | Italy
+206318 | D. Biraschi | Defender | Italy
+271888 | S. Salles Lamonge | Midfielder | France
+149091 | M. Tisserand | Defender | Congo DR
+239191 | M. Rashica | Forward | Albania
+271990 | L. Höler | Forward | Germany
+345707 | B. Özcan | Midfielder | Turkey
+566942 | E. Loiodice | Midfielder | France
+239288 | S. Scuffet | Goalkeeper | Italy
+239290 | E. Capradossi | Defender | Italy
+239294 | J. Mauri | Midfielder | Italy
+239295 | V. Parigini | Forward | Italy
+239298 | F. Bonazzoli | Forward | Italy
+50806 | P. Jansson | Defender | Sweden
+50807 | P. Konate | Defender | Guinea
+116345 | F. Píriz | Midfielder | Italy
+337647 | F. Müller | Goalkeeper | Germany
+337682 | F. Uduokhai | Defender | Germany
+10014 | S. Ben Youssef | Defender | Tunisia
+337732 | C. Teuchert | Forward | Germany
+403273 | V. Osimhen | Forward | Nigeria
+272234 | M. Dräger | Midfielder | Tunisia
+141172 | J. Aholou | Midfielder | Côte d'Ivoire
+337781 | J. Hoffmanns | Defender | Germany
+10113 | A. Benali | Midfielder | Libya
+10131 | J. Pickford | Goalkeeper | England
+272280 | G. Gaudino | Midfielder | Italy
+272338 | L. Klünter | Defender | Germany
+337890 | M. Mittelstädt | Defender | Germany
+272363 | M. Dahoud | Midfielder | Germany
+337903 | E. Rexhbecaj | Midfielder | Germany
+272373 | D. Reimann | Goalkeeper | Germany
+116393 | M. Goicoechea | Goalkeeper | Italy
+403449 | Rogério | Defender | Brazil
+436250 | V. Pollet | Midfielder | France
+337960 | M. Richter | Forward | Germany
+43051 | Gabriel | Midfielder | Portugal
+272434 | W. Anton | Defender | Germany
+272435 | T. Hübers | Defender | Germany
+272436 | N. Sarenren-Bazee | Midfielder | Nigeria
+272440 | M. Eggestein | Midfielder | Germany
+403546 | Lee Seung-Woo | Forward | Korea Republic
+206994 | Ö. Kristinsson | Goalkeeper | Iceland
+207001 | J. Correa | Midfielder | Italy
+43196 | Somália | Midfielder | Brazil
+239843 | Z. Bakkali | Forward | Morocco
+338201 | E. Boateng | Forward | Ghana
+207143 | Fabinho | Midfielder | Brazil
+207164 | B. N'Diaye | Midfielder | Senegal
+338249 | Gil Dias | Forward | Portugal
+40726 | Allan | Midfielder | Portugal
+240032 | J. Bednarek | Defender | Poland
+240042 | D. Kownacki | Forward | Poland
+139080 | W. Cartagena | Midfielder | Peru
+272878 | A. Nalini | Forward | Italy
+43515 | Andrei Girotto | Midfielder | Brazil
+404209 | Han Kwang-Song | Forward | Korea DPR
+404213 | A. Lafont | Goalkeeper | France
+404214 | G. Poussin | Goalkeeper | France
+404216 | B. Kamara | Defender | France
+404219 | M. Cuisance | Midfielder | France
+404226 | M. Maolida | Forward | Comoros
+404227 | E. Taha | Forward | France
+437011 | H. Mahou | Midfielder | France
+11063 | Suso | Forward | Spain
+11066 | R. Sterling | Forward | England
+240445 | Andreas Pereira | Midfielder | Brazil
+11093 | W. Troost-Ekong | Defender | Nigeria
+11095 | M. Veljkovic | Defender | Serbia
+404333 | P. Mbodji | Midfielder | Senegal
+11152 | M. Dembélé | Midfielder | Mali
+11155 | B. Ruiz | Midfielder | Costa Rica
+11156 | M. Trotta | Forward | Italy
+400558 | Chuca | Midfielder | Spain
+101857 | Y. Zhirkov | Midfielder | Russia
+208089 | I. Fossum | Midfielder | Norway
+44251 | Bruno Peres | Defender | Brazil
+356903 | S. Özcan | Midfielder | Germany
+339192 | M. Vitale | Midfielder | Italy
+127530 | D. Tošić | Defender | Serbia
+356908 | D. Burnic | Midfielder | Bosnia-Herzegovina
+138457 | P. Budkivskyi | Forward | Ukraine
+127537 | L. Milivojević | Midfielder | Serbia
+437636 | J. Deminguet | Midfielder | France
+273819 | Xeka | Midfielder | Portugal
+142755 | B. Traoré | Forward | Burkina Faso
+44510 | Vitor Hugo | Defender | Brazil
+470517 | L. Goudiaby | Midfielder | Senegal
+372316 | M. Benger | Midfielder | Germany
+564512 | S. Sanogo | Forward | Côte d'Ivoire
+470756 | Alberto López | Defender | Spain
+77558 | G. Sigurðsson | Midfielder | Iceland
+208652 | V. Lazaro | Midfielder | Austria
+208694 | Rodrigo Ely | Defender | Italy
+208696 | M. Politano | Forward | Italy
+208716 | A. Schöpf | Midfielder | Austria
+339791 | Álex Berenguer | Forward | Spain
+143189 | C. Ninga | Forward | Chad
+339812 | Pape Diop | Midfielder | Spain
+372627 | K. Sanson | Midfielder | France
+274344 | B. Santamaria | Midfielder | France
+274345 | S. Koita | Forward | Niger
+51188 | P. Carlgren | Goalkeeper | Sweden
+12242 | N. Pope | Goalkeeper | England
+208865 | Bastos | Defender | Angola
+241647 | S. Ezatolahi | Midfielder | Iran
+339964 | Y. Salmier | Defender | French Guiana
+274435 | E. Ünal | Forward | Turkey
+241675 | G. Guerrieri | Goalkeeper | Italy
+241676 | R. Gagliardini | Midfielder | Italy
+372752 | Carlos Soler | Midfielder | Spain
+372753 | Francis Guerrero | Forward | Spain
+340019 | Gerson | Midfielder | Brazil
+232822 | A. Masina | Defender | Italy
+405597 | A. Bastoni | Defender | Italy
+405602 | M. Antonucci | Forward | Italy
+209012 | Kévin Rodrigues | Defender | Portugal
+209014 | F. Boulaya | Midfielder | Algeria
+209028 | A. Thomasson | Midfielder | Croatia
+444439 | V. Janjičić | Midfielder | Serbia
+340108 | A. Maisonnial | Goalkeeper | France
+372904 | K. Dabila | Defender | Côte d'Ivoire
+372915 | A. Harit | Midfielder | Morocco
+209086 | M. Sanson | Midfielder | France
+209091 | C. Tolisso | Midfielder | Togo
+209095 | A. N'Dour | Defender | Senegal
+209117 | A. Rabiot | Midfielder | France
+241945 | P. Sisto | Midfielder | Denmark
+241957 | J. Pollersbeck | Goalkeeper | Germany
+241966 | G. Jung | Defender | Ghana
+471348 | W. McKennie | Midfielder | United States
+209207 | J. Obiang | Defender | Gabon
+209209 | F. Tait | Midfielder | France
+209211 | J. Nkololo | Midfielder | Congo DR
+340386 | Gabriel Jesus | Forward | Brazil
+209354 | F. Ben Youssef | Forward | Tunisia
+405972 | Alex Robles | Defender | Spain
+209400 | D. Berardi | Forward | Italy
+340476 | R. Oxford | Defender | Jamaica
+45579 | Everton Luiz | Midfielder | Brazil
+274970 | A. Mendy | Forward | Senegal
+12829 | J. Vardy | Forward | England
+471589 | M. Sylla | Forward | France
+275032 | E. Crivelli | Forward | France
+373350 | R. Hack | Midfielder | Germany
+406156 | V. Thill | Midfielder | Luxembourg
+340646 | B. Pavard | Defender | France
+275121 | J. Torunarigha | Defender | Nigeria
+95010 | H. Yamaguchi | Midfielder | Japan
+417230 | A. Confente | Goalkeeper | Italy
+471771 | I. Faraj | Midfielder | Morocco
+242446 | L. Dubois | Defender | France
+275243 | S. Khaoui | Midfielder | Tunisia
+275293 | Samu García | Midfielder | Spain
+209792 | B. Idowu | Defender | Nigeria
+373636 | V. Sierro | Midfielder | Switzerland
+275384 | Jorge Meré | Defender | Spain
+373768 | R. Orsolini | Forward | Italy
+275497 | Gerard Valentín | Defender | Spain
+373817 | E. Massouema | Midfielder | France
+210044 | E. Dier | Midfielder | Portugal
+406682 | A. Lookman | Midfielder | Nigeria
+79006 | S. Azmoun | Forward | Iran
+13484 | D. Alli | Midfielder | Nigeria
+374013 | A. Diawara | Midfielder | Italy
+79149 | K. Ansarifard | Forward | Iran
+374118 | Q. Boisgard | Midfielder | France
+144766 | N. Bentaleb | Midfielder | Algeria
+79248 | E. Hajsafi | Defender | Iran
+144867 | K. Malcuit | Defender | Morocco
+144884 | C. Jullien | Defender | France
+79381 | A. Jahanbakhsh | Forward | Iran
+340920 | L. Blas | Midfielder | Martinique
+112253 | M. Fabián | Midfielder | Mexico
+145030 | C. Stanko | Midfielder | Poland
+112366 | M. Layún | Defender | Spain
+276211 | A. Saint-Maximin | Forward | Guadeloupe
+341751 | Marc Navarro | Defender | Spain
+341752 | Marc Roca | Midfielder | Spain
+112377 | O. Vizcarrondo | Defender | Venezuela
+112392 | R. Jiménez | Forward | Mexico
+112459 | H. Herrera | Midfielder | Mexico
+472938 | L. Crosta | Goalkeeper | Italy
+243588 | Bruno Fernandes | Midfielder | Portugal
+112522 | J. Corona | Forward | Mexico
+112556 | J. Aquino | Midfielder | Mexico
+341973 | N. Mukiele | Defender | Congo DR
+101953 | A. Erokhin | Midfielder | Russia
+342075 | N. Haas | Midfielder | Switzerland
+7869 | O. Özyakup | Midfielder | Turkey
+407699 | D. Avounou | Midfielder | Congo
+375001 | I. Sangaré | Midfielder | Côte d'Ivoire
+243931 | Q. Cornette | Forward | France
+473326 | Moha Ramos | Goalkeeper | Spain
+7891 | B. Ivanović | Defender | Serbia
+388928 | Amr Warda | Midfielder | Egypt
+14687 | S. Papastathopoulos | Defender | Greece
+14689 | Naldo | Defender | Germany
+14692 | P. Bargfrede | Midfielder | Germany
+14695 | A. Ignjovski | Defender | Serbia
+14696 | Z. Junuzović | Midfielder | Austria
+14705 | N. Füllkrug | Forward | Germany
+14706 | A. Hunt | Midfielder | England
+14707 | C. Pizarro | Forward | Italy
+14712 | M. Neuer | Goalkeeper | Germany
+14715 | H. Badstuber | Defender | Germany
+14716 | J. Boateng | Defender | Germany
+14717 | D. Contento | Defender | Italy
+14718 | Rafinha | Defender | Brazil
+14722 | Luiz Gustavo | Midfielder | Brazil
+14723 | T. Kroos | Midfielder | Germany
+14724 | D. Alaba | Defender | Austria
+14726 | F. Ribéry | Midfielder | France
+14727 | A. Robben | Midfielder | Netherlands
+14730 | T. Usami | Forward | Japan
+14731 | M. Gómez | Forward | Spain
+14732 | T. Müller | Forward | Germany
+14734 | N. Petersen | Forward | Germany
+14736 | S. Ulreich | Goalkeeper | Germany
+14745 | C. Molinaro | Defender | Italy
+14748 | A. Rüdiger | Defender | Sierra Leone
+14749 | G. Sakai | Defender | Japan
+14754 | C. Gentner | Midfielder | Germany
+14757 | Z. Kuzmanović | Midfielder | Serbia
+14758 | I. Traoré | Midfielder | Guinea
+14760 | M. Harnik | Forward | Austria
+14762 | V. Ibišević | Forward | United States
+14763 | S. Okazaki | Forward | Japan
+14764 | J. Schieber | Forward | Germany
+14766 | R. Adler | Goalkeeper | Germany
+14767 | F. Giefer | Goalkeeper | Germany
+14768 | B. Leno | Goalkeeper | Germany
+14770 | G. Castro | Midfielder | Spain
+14771 | V. Ćorluka | Defender | Croatia
+14772 | D. da Costa | Defender | Angola
+14775 | B. Oczipka | Defender | Germany
+276920 | V. Vada | Midfielder | Italy
+14778 | Ö. Toprak | Defender | Turkey
+14781 | L. Bender | Midfielder | Germany
+14785 | Renato Augusto | Midfielder | Brazil
+14786 | K. Bellarabi | Midfielder | Morocco
+14787 | E. Derdiyok | Forward | Turkey
+14788 | S. Kießling | Forward | Germany
+14789 | A. Schürrle | Forward | Germany
+14794 | R. Weidenfeller | Goalkeeper | Germany
+14795 | M. Hummels | Defender | Germany
+14798 | Ł. Piszczek | Defender | Poland
+276944 | J. Bamba | Forward | Côte d'Ivoire
+14801 | N. Subotić | Defender | United States
+14802 | M. Bakalorz | Midfielder | Germany
+14803 | S. Bender | Defender | Germany
+14804 | J. Błaszczykowski | Midfielder | Poland
+14806 | M. Götze | Midfielder | Germany
+14808 | İ. Gündoğan | Midfielder | Germany
+14812 | I. Perišić | Midfielder | Croatia
+14816 | S. Kagawa | Midfielder | Japan
+14817 | R. Lewandowski | Forward | Poland
+14821 | M. Esser | Goalkeeper | Germany
+14822 | A. Luthe | Goalkeeper | Germany
+276978 | A. Diakhaby | Forward | Senegal
+276979 | F. Mendy | Defender | Senegal
+14836 | T. Inui | Midfielder | Japan
+14838 | C. Kramer | Midfielder | Germany
+276983 | I. Mbenza | Forward | Belgium
+14842 | K. Vogt | Defender | Germany
+14845 | D. Ginczek | Forward | Germany
+14847 | R. Fährmann | Goalkeeper | Germany
+14852 | Sergio Escudero | Defender | Spain
+14855 | B. Höwedes | Defender | Germany
+14857 | K. Papadopoulos | Defender | Greece
+14862 | J. Draxler | Midfielder | Germany
+14863 | M. Höger | Midfielder | Germany
+14864 | L. Holtby | Midfielder | England
+14866 | Jurado | Midfielder | Spain
+40707 | Fágner | Defender | Brazil
+14872 | J. Farfán | Forward | Peru
+14882 | J. Drobný | Goalkeeper | Czech Republic
+14883 | T. Mickel | Goalkeeper | Germany
+14885 | D. Aogo | Defender | Nigeria
+14887 | J. Bruma | Defender | Suriname
+14888 | D. Diekmeier | Defender | Germany
+14900 | G. Kačar | Midfielder | Serbia
+14903 | T. Rincón | Midfielder | Venezuela
+14904 | J. Sala | Defender | Italy
+14905 | P. Skjelbred | Midfielder | Norway
+14911 | Son Heung-Min | Forward | Korea Republic
+14913 | D. Benaglio | Goalkeeper | Italy
+14914 | M. Hitz | Goalkeeper | Switzerland
+14917 | R. Knoche | Defender | Germany
+14922 | R. Rodríguez | Defender | Chile
+14923 | M. Russ | Defender | Germany
+14929 | M. Hasebe | Midfielder | Japan
+14938 | M. Arnold | Midfielder | Germany
+14940 | Vieirinha | Midfielder | Portugal
+14943 | M. Mandžukić | Forward | Croatia
+14945 | G. Sio | Forward | Côte d'Ivoire
+335634 | D. Ceter | Forward | Colombia
+244335 | K. Dolly | Forward | South Africa
+14979 | O. Baumann | Goalkeeper | Germany
+244357 | B. Zungu | Midfielder | South Africa
+14988 | O. Sorg | Defender | Germany
+14989 | D. Caligiuri | Midfielder | Italy
+14990 | F. Diagne | Defender | France
+14991 | M. Ginter | Defender | Germany
+14992 | K. Guédé | Forward | Slovakia
+7960 | M. Škrtel | Defender | Slovakia
+14997 | J. Schmid | Midfielder | Austria
+14998 | J. Schuster | Midfielder | Germany
+15004 | I. Santini | Forward | Croatia
+15008 | M. ter Stegen | Goalkeeper | Germany
+15010 | Dante | Defender | Brazil
+15012 | H. Nordtveit | Midfielder | Norway
+15014 | O. Wendt | Defender | Sweden
+15015 | M. Zimmermann | Midfielder | Germany
+15019 | T. Jantschke | Defender | Germany
+15020 | M. Leckie | Forward | Australia
+15022 | R. Neustädter | Defender | Germany
+15024 | M. Reus | Forward | Germany
+15032 | R. Zieler | Goalkeeper | Germany
+15039 | K. Rausch | Defender | Germany
+15050 | M. Schmiedebach | Midfielder | Germany
+15051 | L. Stindl | Forward | Germany
+15054 | M. Diouf | Forward | Senegal
+15061 | T. Sippel | Goalkeeper | Germany
+15062 | K. Trapp | Goalkeeper | Germany
+342743 | L. Tousart | Midfielder | France
+139075 | R. Tapia | Midfielder | Peru
+15069 | W. Orban | Defender | Hungary
+15076 | O. Şahan | Midfielder | Turkey
+15080 | N. Jørgensen | Forward | Denmark
+15085 | S. Wagner | Forward | Germany
+15090 | T. Kraft | Goalkeeper | Germany
+15095 | C. Janker | Defender | Germany
+15103 | F. Lustenberger | Defender | Switzerland
+15107 | Raffael | Forward | Brazil
+15122 | D. Maroh | Defender | Slovenia
+15125 | M. Plattenhardt | Defender | Germany
+15126 | P. Wollscheid | Defender | Germany
+15129 | D. Didavi | Midfielder | Germany
+15131 | M. Frantz | Midfielder | Germany
+15139 | T. Chandler | Defender | United States
+15141 | A. Esswein | Midfielder | Germany
+15142 | R. Mak | Forward | Slovakia
+15178 | S. Bell | Defender | Germany
+15179 | N. Bungert | Defender | Germany
+15188 | J. Baumgartlinger | Midfielder | Austria
+15191 | Y. Mallı | Midfielder | Turkey
+15192 | N. Müller | Midfielder | Germany
+15193 | E. Polanski | Midfielder | Germany
+15194 | M. Risse | Midfielder | Germany
+15199 | M. Gavranović | Forward | Croatia
+15200 | Á. Szalai | Forward | Hungary
+15201 | A. Ujah | Forward | Nigeria
+15214 | A. Rukavina | Defender | Serbia
+15225 | S. Maier | Midfielder | Germany
+40767 | João Schmidt | Midfielder | Brazil
+15231 | K. Volland | Forward | Germany
+15232 | B. Wood | Forward | United States
+15235 | T. Kessler | Goalkeeper | Germany
+15244 | S. Jung | Defender | Germany
+211853 | Rúben Vezo | Defender | Cape Verde Islands
+15253 | M. Lehmann | Midfielder | Germany
+15254 | A. Meier | Forward | Germany
+15256 | P. Schwegler | Midfielder | Switzerland
+15265 | T. Horn | Goalkeeper | Germany
+15272 | Geromel | Defender | Italy
+15276 | M. Weiser | Midfielder | Germany
+211885 | André Gomes | Midfielder | Portugal
+15278 | C. Clemens | Midfielder | Germany
+15282 | S. Peszko | Midfielder | Poland
+15284 | S. Riether | Defender | Germany
+15285 | O. Roshi | Midfielder | Albania
+15292 | M. Uth | Forward | Germany
+15317 | L. Bittencourt | Midfielder | Brazil
+375771 | M. Olivera | Defender | Spain
+286553 | A. El Ghazi | Forward | Morocco
+146459 | M. Meza | Midfielder | Argentina
+15399 | D. Brosinski | Defender | Germany
+15430 | N. Höfler | Midfielder | Germany
+343116 | M. Poaty | Defender | France
+15444 | M. Grün | Goalkeeper | Germany
+15449 | M. Mavraj | Defender | Albania
+15455 | J. Geis | Midfielder | Germany
+15456 | F. Klaus | Midfielder | Germany
+277629 | P. Lees Melou | Midfielder | France
+15487 | J. Haberer | Midfielder | Germany
+146569 | M. Kempf | Defender | Germany
+15503 | F. Niederlechner | Forward | Germany
+146583 | J. Brandt | Midfielder | Germany
+15512 | A. Stolz | Goalkeeper | Germany
+146588 | A. Romagnoli | Defender | Italy
+146590 | F. Mattiello | Defender | Italy
+15524 | H. Çalhanoğlu | Midfielder | Turkey
+15533 | M. Terrazzino | Forward | Italy
+15543 | S. Zoller | Forward | Germany
+48318 | Jonathan Cafu | Forward | Brazil
+401277 | Bruno Jordão | Midfielder | Portugal
+408827 | B. Srarfi | Midfielder | Tunisia
+113927 | G. Gómez | Defender | Paraguay
+57226 | H. Halldórsson | Goalkeeper | Iceland
+113995 | M. Silva | Goalkeeper | Uruguay
+15695 | M. Heller | Midfielder | Germany
+15719 | B. Hübner | Defender | Germany
+216568 | A. Gudmundsson | Forward | Iceland
+15771 | S. Langkamp | Defender | Germany
+15772 | M. Ostrzolek | Defender | Poland
+15775 | P. Verhaegh | Defender | Netherlands
+15777 | D. Baier | Midfielder | Germany
+15781 | Ja-Cheol Koo | Midfielder | Korea Republic
+15782 | J. Morávek | Midfielder | Czech Republic
+15795 | K. Casteels | Goalkeeper | Belgium
+15797 | T. Starke | Goalkeeper | Germany
+15798 | A. Beck | Defender | Germany
+15804 | F. Johnson | Midfielder | United States
+15806 | J. Vestergaard | Defender | Denmark
+15808 | Roberto Firmino | Forward | Brazil
+15810 | D. Kaiser | Midfielder | Germany
+15811 | S. Rudy | Midfielder | Germany
+15812 | S. Salihović | Midfielder | Bosnia-Herzegovina
+15813 | T. Strobl | Midfielder | Germany
+15821 | S. Schipplock | Forward | Germany
+278007 | F. Ricca | Defender | Italy
+15877 | A. Hahn | Forward | Germany
+278049 | E. Cabaco | Defender | Italy
+376362 | Luiz Felipe | Defender | Italy
+15924 | J. Grahl | Goalkeeper | Germany
+15937 | D. Demme | Midfielder | Italy
+15942 | L. Rupp | Midfielder | Germany
+15952 | E. Bičakčić | Defender | Germany
+212604 | T. Jedvaj | Defender | Croatia
+343685 | William | Defender | Brazil
+16010 | P. Tschauner | Goalkeeper | Germany
+16025 | M. Kruse | Forward | Germany
+376474 | M. Ndockyt | Midfielder | Congo
+16027 | F. Bartels | Midfielder | Germany
+212644 | G. Escalante | Midfielder | Italy
+16094 | S. Terodde | Forward | Germany
+396616 | R. Pierre-Gabriel | Defender | France
+16110 | K. Kampl | Midfielder | Slovenia
+16126 | R. Almer | Goalkeeper | Austria
+278278 | Munir | Forward | Morocco
+278288 | Aritz Elustondo | Defender | Spain
+278289 | Odriozola | Defender | Spain
+16151 | R. Kruse | Forward | Australia
+16154 | P. Klandt | Goalkeeper | Germany
+278316 | Koke | Goalkeeper | Spain
+278320 | David Soria | Goalkeeper | Spain
+270306 | Steven Fortès | Defender | Cape Verde Islands
+343915 | G. Marchegiani | Goalkeeper | Italy
+278383 | Álvaro Jiménez | Midfielder | Spain
+343925 | D. Verde | Forward | Italy
+16287 | J. Zimmermann | Goalkeeper | Germany
+16303 | D. Latza | Midfielder | Germany
+114617 | C. Ramos | Defender | Peru
+114624 | P. Hurtado | Midfielder | Peru
+101583 | S. Ignashevich | Defender | Russia
+281254 | K. Dolberg | Forward | Denmark
+344068 | Unai Núñez | Defender | Spain
+344075 | Iñigo Córdoba | Midfielder | Spain
+114709 | L. Advíncula | Defender | Peru
+16411 | R. Özcan | Goalkeeper | Turkey
+245807 | F. Bahlouli | Midfielder | Algeria
+16432 | Caiuby | Midfielder | Brazil
+344120 | Borja Mayoral | Forward | Spain
+344122 | Gabri Salazar | Forward | Spain
+344132 | T. Hernández | Defender | France
+344140 | A. Ndiaye | Forward | Senegal
+344178 | P. Retsos | Defender | Greece
+114813 | C. Cueva | Midfielder | Peru
+213124 | Chema | Defender | Spain
+295156 | H. Lozano | Forward | Mexico
+16609 | D. Blum | Midfielder | Germany
+278813 | S. Bastien | Midfielder | Belgium
+246059 | E. Goldaniga | Defender | Italy
+246061 | F. Bernardeschi | Midfielder | Italy
+246063 | S. Sensi | Midfielder | Italy
+213308 | J. Alonso | Defender | Paraguay
+302799 | R. Mandragora | Midfielder | Italy
+278867 | S. Janko | Defender | Gambia
+278872 | J. Denayer | Defender | Congo DR
+82266 | L. Krejčí | Forward | Czech Republic
+22380 | M. Benassi | Midfielder | Italy
+213364 | G. De Arrascaeta | Midfielder | Italy
+278913 | J. Kayembe | Midfielder | Congo DR
+213387 | R. Centurión | Midfielder | Italy
+246175 | A. Petagna | Forward | Italy
+82340 | T. Gebre Selassie | Defender | Ethiopia
+410031 | M. Kean | Forward | Côte d'Ivoire
+16826 | R. Khedira | Midfielder | Tunisia
+410055 | Rober | Defender | Spain
+16843 | D. Heintz | Defender | Germany
+410062 | J. Koundé | Defender | France
+16884 | J. Korb | Defender | Germany
+82468 | T. Vaclík | Goalkeeper | Czech Republic
+82487 | P. Kadeřábek | Defender | Czech Republic
+82518 | V. Darida | Midfielder | Czech Republic
+344744 | J. Ikoné | Forward | Congo DR
+49855 | Y. Sommer | Goalkeeper | Switzerland
+49856 | D. Abraham | Defender | Italy
+49857 | A. Ajeti | Defender | Albania
+49862 | Joo-Ho Park | Defender | Korea Republic
+49869 | F. Frei | Midfielder | Switzerland
+49872 | X. Shaqiri | Midfielder | Switzerland
+49873 | V. Stocker | Midfielder | Switzerland
+49876 | G. Xhaka | Midfielder | Albania
+49883 | Y. Mvogo | Goalkeeper | Switzerland
+17136 | J. Gondorf | Midfielder | Germany
+49907 | R. Bobadilla | Forward | Paraguay
+49919 | F. Moubandje | Defender | Switzerland
+49921 | V. Rüfli | Defender | Switzerland
+82690 | T. Koubek | Goalkeeper | Czech Republic
+344864 | C. Söyüncü | Defender | Turkey
+49968 | R. Bürki | Goalkeeper | Switzerland
+49977 | M. Lang | Defender | Switzerland
+49979 | D. Pavlovic | Defender | Bosnia-Herzegovina
+49982 | A. Abrashi | Midfielder | Albania
+49991 | R. Freuler | Midfielder | Switzerland
+50007 | B. Djimsiti | Defender | Albania
+344927 | S. Sy | Goalkeeper | Senegal
+50023 | J. Drmic | Forward | Croatia
+246633 | M. Zaccagni | Midfielder | Italy
+221333 | K. Demirbay | Midfielder | Turkey
+50069 | S. Widmer | Defender | Switzerland
+476054 | M. Ćavar | Midfielder | Croatia
+50073 | A. Ioniţă | Midfielder | Romania
+377757 | Lyanco | Defender | Serbia
+50102 | F. Schär | Defender | Switzerland
+213948 | R. de Paul | Midfielder | Italy
+41123 | Mário Fernandes | Defender | Russia
+41124 | Naldo | Defender | Brazil
+101590 | A. Dzagoev | Midfielder | Russia
+279533 | Mario Hermoso | Defender | Spain
+279538 | Marcos Llorente | Midfielder | Spain
+279541 | E. Zidane | Midfielder | Spain
+279545 | L. Hernández | Defender | Spain
+279560 | Andoni Gorosabel | Defender | Spain
+279566 | Jon Guridi | Midfielder | Spain
+279571 | Jon Bautista | Forward | Spain
+214062 | Álex Granell | Midfielder | Spain
+50264 | B. Kukeli | Midfielder | Switzerland
+50318 | E. Lenjani | Defender | Albania
+246946 | E. Skhiri | Midfielder | Tunisia
+279734 | V. Koziello | Midfielder | France
+214220 | Alisson | Goalkeeper | Germany
+115933 | G. Lapadula | Forward | Peru
+279780 | J. Augustin | Forward | Haiti
+50461 | A. Sadiku | Forward | Albania
+247141 | Iñaki Williams | Forward | Ghana
+247162 | Brandon | Forward | Spain
+247169 | Diego González | Defender | Spain
+247173 | Andrés | Goalkeeper | Spain
+247206 | Pau López | Goalkeeper | Spain
+247207 | Joan Jordán | Midfielder | Spain
+247212 | Rafa Navarro | Defender | Spain
+247219 | Víctor Camarasa | Midfielder | Spain
+247220 | Jason | Midfielder | Spain
+247222 | Medrán | Midfielder | Spain
+116166 | G. Varela | Defender | Spain
+116170 | S. Cristóforo | Midfielder | Italy
+116171 | João Pedro | Midfielder | Brazil
+116225 | M. Olivera | Defender | Uruguay
+149022 | S. Given | Goalkeeper | Ireland Republic
+116259 | G. Silva | Defender | Italy
+280115 | M. Lopez | Midfielder | Algeria
+280116 | J. Porsan-Clemente | Forward | France
+149050 | M. Hassen | Goalkeeper | Tunisia
+116283 | D. Rolán | Forward | Uruguay
+149053 | R. Walter | Midfielder | France
+149054 | W. Saïd | Forward | Mauritius
+149057 | M. Caillard | Goalkeeper | France
+149062 | T. Dingomé | Midfielder | Martinique
+214609 | Y. Cardinale | Goalkeeper | France
+149074 | N. Dirar | Midfielder | Belgium
+50771 | K. Johnsson | Goalkeeper | Sweden
+149076 | V. Eysseric | Midfielder | France
+214628 | J. Amavi | Defender | Togo
+149101 | A. Touré | Defender | Mali
+50798 | R. Olsen | Goalkeeper | Denmark
+50800 | Miiko Albornoz | Defender | Chile
+50805 | F. Helander | Defender | Sweden
+83574 | C. Tătărușanu | Goalkeeper | Romania
+83575 | V. Chiricheș | Defender | Romania
+50812 | J. Durmaz | Midfielder | Turkey
+116349 | M. Vecino | Midfielder | Italy
+345740 | Pedro Pereira | Defender | Portugal
+149151 | K. Nordfeldt | Goalkeeper | Sweden
+50849 | E. Berisha | Goalkeeper | Albania
+116394 | S. Ichazo | Goalkeeper | Italy
+214710 | B. Dibassy | Defender | Mali
+51004 | C. Borges | Midfielder | Brazil
+280383 | E. Bardhi | Midfielder | Macedonia FYR
+51013 | R. Quaison | Midfielder | Ghana
+280419 | H. Hateboer | Defender | Netherlands
+101596 | P. Mamaev | Midfielder | Russia
+247671 | N. Pépé | Forward | Côte d'Ivoire
+51064 | E. Krafth | Defender | Sweden
+83836 | A. Maxim | Midfielder | Romania
+149389 | J. Toljan | Defender | Croatia
+116623 | M. Campaña | Goalkeeper | Italy
+83876 | Beto | Goalkeeper | Portugal
+51132 | E. Forsberg | Midfielder | Sweden
+51144 | V. Claesson | Midfielder | Sweden
+51145 | O. Hiljemark | Midfielder | Sweden
+51151 | M. Rohdén | Midfielder | Sweden
+346101 | T. Alexander-Arnold | Defender | England
+215036 | C. Yamberé | Defender | Central African Republic
+83966 | S. Lung | Goalkeeper | Romania
+51217 | L. Augustinsson | Defender | Sweden
+51262 | I. Kiese Thelin | Forward | Congo DR
+346195 | Fabián | Midfielder | Spain
+215130 | Nuno Da Costa | Forward | France
+18544 | B. Schmitz | Defender | Germany
+18579 | M. Halstenberg | Defender | Germany
+18581 | F. Hübner | Defender | Germany
+18591 | J. Hofmann | Midfielder | Germany
+215265 | Jaume | Goalkeeper | Spain
+18669 | J. Hector | Defender | Germany
+18670 | L. Kübler | Defender | Germany
+215281 | A. Mbengue | Defender | Senegal
+444676 | Y. Diouf | Goalkeeper | France
+116997 | G. Torres | Forward | Panama
+18704 | C. Mathenia | Goalkeeper | Germany
+18706 | E. Durm | Defender | Germany
+18728 | S. Parker | Forward | United States
+149846 | C. Falletti | Midfielder | Italy
+149848 | F. Avenatti | Forward | Spain
+19525 | A. Schwolow | Goalkeeper | Germany
+368340 | S. Lo Faso | Forward | Italy
+51689 | B. Hrgota | Forward | Sweden
+18938 | N. Lomb | Goalkeeper | Germany
+18974 | J. Brooks | Defender | United States
+18982 | N. Schulz | Midfielder | Germany
+477744 | N. Cozza | Defender | France
+19004 | A. Meyer | Goalkeeper | Germany
+281255 | E. Mor | Forward | Turkey
+346908 | A. Murgia | Midfielder | Italy
+346913 | G. Mancini | Defender | Italy
+248632 | J. Dompé | Midfielder | France
+215869 | M. Bani | Defender | Italy
+347026 | M. Tumminello | Forward | Italy
+19392 | M. Philipp | Forward | Germany
+216074 | C. Günter | Defender | Germany
+216077 | A. Baba | Defender | Ghana
+412701 | I. Sacko | Forward | France
+347200 | C. Nkunku | Midfielder | Congo DR
+347205 | W. Kanga | Forward | Côte d'Ivoire
+248950 | Samir | Defender | Brazil
+85113 | A. Toșca | Defender | Bulgaria
+101568 | R. Shirokov | Midfielder | Russia
+101580 | A. Berezutski | Defender | Russia
+167118 | Erik Morán | Midfielder | Spain
+412897 | Dani Raba | Midfielder | Spain
+347366 | J. Bruun Larsen | Forward | Denmark
+101585 | G. Shchennikov | Defender | Russia
+19720 | M. Gulde | Defender | Germany
+265431 | B. Drągowski | Goalkeeper | Poland
+3297 | Casillas | Goalkeeper | Spain
+3300 | Albiol | Defender | Spain
+413041 | J. El Yamiq | Defender | Morocco
+3305 | Pepe | Defender | Portugal
+101611 | Guilherme | Goalkeeper | Russia
+3314 | Á. di María | Midfielder | Italy
+282033 | A. Jakubech | Goalkeeper | Slovakia
+134387 | L. Goretzka | Midfielder | Germany
+101620 | M. da Costa | Defender | Morocco
+85438 | R. Berič | Forward | Slovenia
+101621 | R. Shishkin | Defender | Russia
+347593 | S. Ingelsson | Midfielder | Sweden
+134392 | K. Akpoguma | Defender | Nigeria
+396539 | Jaime Sierra | Midfielder | Spain
+134397 | S. Gnabry | Midfielder | Côte d'Ivoire
+134399 | D. Selke | Forward | Ethiopia
+3341 | Piqué | Defender | Spain
+282194 | L. Bénes | Midfielder | Slovakia
+101647 | F. Kudryashov | Defender | Russia
+101649 | N. Pareja | Defender | Italy
+134419 | A. Conti | Defender | Italy
+101654 | M. Suchý | Defender | Czech Republic
+3355 | J. Mascherano | Defender | Italy
+101663 | D. Kombarov | Defender | Russia
+101682 | V. Granat | Defender | Russia
+282438 | Aarón | Defender | Spain
+282441 | Jesús Vallejo | Defender | Spain
+282445 | R. Guerra | Midfielder | Uruguay
+282448 | Aleix García | Midfielder | Spain
+413582 | Y. Bissouma | Midfielder | Mali
+413597 | R. Kouamé | Defender | Mali
+20390 | I. Abate | Defender | Italy
+20393 | D. Bonera | Defender | Italy
+20394 | Thiago Silva | Defender | Brazil
+20395 | M. De Sciglio | Defender | Italy
+20401 | A. Aquilani | Midfielder | Italy
+20402 | K. Boateng | Midfielder | Ghana
+20403 | S. Calvano | Midfielder | Italy
+20404 | B. Cristante | Midfielder | Canada
+20406 | M. Flamini | Midfielder | France
+20410 | S. Muntari | Midfielder | Ghana
+20414 | M. Valoti | Midfielder | Italy
+20418 | S. El Shaarawy | Forward | Egypt
+20422 | Maxi López | Forward | Italy
+20426 | B. Lobonț | Goalkeeper | Romania
+20429 | N. Burdisso | Defender | Italy
+20433 | S. Kjær | Defender | Denmark
+20434 | A. Rosi | Defender | Italy
+20436 | José Ángel | Defender | Spain
+20438 | D. De Rossi | Midfielder | Italy
+20443 | M. Pjanić | Midfielder | Luxembourg
+217052 | R. Steffen | Midfielder | Switzerland
+20446 | V. Verre | Midfielder | Italy
+20448 | F. Viviani | Midfielder | Italy
+20449 | F. Borini | Forward | Italy
+20450 | Bojan | Forward | Serbia
+20455 | G. Buffon | Goalkeeper | Italy
+20457 | M. Storari | Goalkeeper | Italy
+20458 | A. Barzagli | Defender | Italy
+20459 | L. Bonucci | Defender | Italy
+20460 | M. Cáceres | Defender | Uruguay
+20461 | G. Chiellini | Defender | Italy
+20465 | S. Lichtsteiner | Defender | Switzerland
+20468 | E. Giaccherini | Midfielder | Italy
+20470 | C. Marchisio | Midfielder | Italy
+20472 | S. Padoin | Midfielder | Italy
+396628 | N. Basin | Defender | France
+20475 | A. Vidal | Midfielder | Chile
+20476 | M. Borriello | Forward | Italy
+20478 | A. Matri | Forward | Italy
+20479 | F. Quagliarella | Forward | Italy
+20483 | A. Mirante | Goalkeeper | Italy
+20495 | M. Gobbi | Defender | Italy
+20496 | Danilo Pereira | Midfielder | Portugal
+20503 | S. Floccari | Forward | Italy
+20512 | M. Bianchetti | Defender | Italy
+20516 | D. Faraoni | Defender | Italy
+20517 | Y. Nagatomo | Defender | Japan
+20518 | Juan Jesus | Defender | Brazil
+20519 | A. Ranocchia | Defender | Italy
+20523 | R. Álvarez | Midfielder | Italy
+20525 | J. Obi | Midfielder | Nigeria
+20526 | L. Crisetig | Midfielder | Italy
+20529 | A. Poli | Midfielder | Italy
+134494 | V. Germain | Forward | France
+20536 | G. Pazzini | Forward | Italy
+20540 | A. Bizzarri | Goalkeeper | Italy
+20541 | F. Marchetti | Goalkeeper | Italy
+134496 | M. Maignan | Goalkeeper | France
+249926 | A. Confais | Midfielder | France
+20555 | L. Cana | Defender | France
+20556 | A. Candreva | Midfielder | Italy
+20561 | S. Lulić | Midfielder | Switzerland
+20571 | S. Handanovič | Goalkeeper | Slovenia
+20572 | D. Padelli | Goalkeeper | Italy
+3429 | T. Courtois | Goalkeeper | Belgium
+20579 | M. Benatia | Defender | Morocco
+20583 | Danilo | Defender | Italy
+3431 | João Miranda | Defender | Brazil
+20588 | K. Asamoah | Midfielder | Ghana
+20591 | G. Fernandes | Midfielder | Switzerland
+20604 | Angelo da Costa | Goalkeeper | Brazil
+20609 | A. Costa | Defender | Italy
+20623 | R. Soriano | Midfielder | Italy
+272378 | P. Stenzel | Defender | Germany
+20626 | Eder | Forward | Italy
+20632 | C. Puggioni | Goalkeeper | Italy
+20633 | S. Sorrentino | Goalkeeper | Italy
+20635 | F. Acerbi | Defender | Italy
+20636 | M. Andreolli | Defender | Italy
+20637 | B. Cesar | Defender | Slovenia
+20638 | D. Dainelli | Defender | Italy
+20639 | B. Dramé | Defender | Senegal
+86183 | F. Roncaglia | Defender | Italy
+20655 | L. Rigoni | Midfielder | Italy
+20661 | A. Paloschi | Forward | Italy
+20663 | C. Théréau | Forward | France
+86200 | S. Araújo | Forward | Argentina
+86212 | G. Rulli | Goalkeeper | Italy
+20680 | F. Sørensen | Defender | Denmark
+86220 | G. Mercado | Defender | Spain
+20685 | R. Krhin | Midfielder | Slovenia
+20689 | G. Ramírez | Midfielder | Uruguay
+20692 | I. Belfodil | Forward | France
+86234 | E. Pérez | Midfielder | Italy
+20704 | L. Caldirola | Defender | Italy
+86243 | D. Zapata | Forward | Colombia
+20723 | B. Salamon | Defender | Poland
+20728 | Jonathas | Forward | Brazil
+20748 | N. Tomović | Defender | Serbia
+20749 | A. Bertolacci | Midfielder | Italy
+20751 | J. Cuadrado | Midfielder | Colombia
+250134 | Luiz Araújo | Forward | Brazil
+20764 | L. Muriel | Forward | Colombia
+86301 | L. Castro | Midfielder | Argentina
+20766 | H. Seferović | Forward | Bosnia-Herzegovina
+86307 | L. Vietto | Forward | Italy
+86309 | B. Zuculini | Midfielder | Italy
+86319 | L. Chichizola | Goalkeeper | Italy
+86328 | G. Pezzella | Defender | Italy
+20796 | M. Destro | Forward | Italy
+86338 | L. Ocampos | Forward | Argentina
+20803 | M. Aguirregaray | Defender | Spain
+20808 | E. Muñoz | Defender | Spain
+20811 | M. Silvestre | Defender | Italy
+20812 | A. Acquah | Midfielder | Ghana
+86350 | N. Champagne | Goalkeeper | Italy
+20815 | A. Barberis | Midfielder | Italy
+20816 | É. Barreto | Midfielder | Italy
+20820 | J. Iličić | Forward | Slovenia
+134542 | N. Mendy | Midfielder | Senegal
+20823 | F. Vázquez | Midfielder | Italy
+86366 | J. Palomino | Defender | Argentina
+20832 | A. Consigli | Goalkeeper | Italy
+20841 | A. Masiello | Defender | Italy
+20845 | G. Bonaventura | Midfielder | Italy
+20866 | D. Astori | Defender | Italy
+20869 | N. Murru | Defender | Italy
+20874 | A. Cossu | Midfielder | Italy
+20875 | D. Dessena | Midfielder | Italy
+20876 | A. Ekdal | Midfielder | Sweden
+20879 | R. Nainggolan | Midfielder | Indonesia
+20911 | P. Schiattarella | Midfielder | Italy
+283062 | V. Milinković-Savić | Goalkeeper | Serbia
+20922 | Neto | Goalkeeper | Brazil
+20927 | L. De Silvestri | Defender | Italy
+20928 | Felipe | Defender | Italy
+20929 | A. Gamberini | Defender | Italy
+20932 | M. Nastasić | Defender | Serbia
+20935 | Rômulo | Midfielder | Italy
+20938 | V. Behrami | Midfielder | Switzerland
+20941 | A. Ljajić | Forward | Serbia
+20943 | R. Montolivo | Midfielder | Germany
+20947 | A. Cerci | Forward | Italy
+20948 | S. Jovetić | Forward | Serbia
+20949 | Ryder Matos | Forward | Italy
+86486 | G. Poblete | Midfielder | Argentina
+86489 | L. Alario | Forward | Italy
+20972 | D. Di Gennaro | Midfielder | Italy
+21001 | E. Hysaj | Defender | Albania
+21004 | V. Regini | Defender | Italy
+21006 | L. Tonelli | Defender | Italy
+21019 | M. Valdifiori | Midfielder | Italy
+21025 | R. Saponara | Midfielder | Italy
+21072 | N. Spolli | Defender | Italy
+21077 | A. Gómez | Forward | Italy
+21078 | M. Izco | Midfielder | Italy
+21091 | F. Coppola | Goalkeeper | Italy
+21094 | D. D'Ambrosio | Defender | Italy
+21097 | K. Glik | Defender | Germany
+21098 | A. Gomis | Goalkeeper | Italy
+21114 | M. Antenucci | Forward | Italy
+21119 | R. Meggiorini | Forward | Italy
+21123 | S. Verdi | Forward | Italy
+21128 | C. Pinsoglio | Goalkeeper | Italy
+21148 | N. Rigoni | Midfielder | Italy
+21162 | P. Cannavaro | Defender | Italy
+21169 | B. Džemaili | Midfielder | Switzerland
+21171 | M. Hamšík | Midfielder | Slovakia
+21173 | C. Maggio | Defender | Italy
+21174 | E. Cavani | Forward | Italy
+21177 | G. Pandev | Forward | Macedonia FYR
+86716 | M. Dos Santos | Defender | Spain
+101834 | V. Gabulov | Goalkeeper | Russia
+86722 | N. Tagliafico | Defender | Italy
+86745 | W. Benítez | Goalkeeper | Argentina
+21228 | S. Laner | Midfielder | Italy
+21234 | A. Belotti | Forward | Italy
+447223 | J. Sancho | Midfielder | Trinidad and Tobago
+86785 | L. López | Defender | Spain
+101846 | M. Boussoufa | Midfielder | Morocco
+363991 | Matheus Pereira | Midfielder | Brazil
+217874 | A. Touré | Midfielder | Guinea
+21272 | L. Antonelli | Defender | Italy
+21279 | E. Moretti | Defender | Italy
+21280 | M. Sampirisi | Defender | Italy
+21282 | D. Biondini | Midfielder | Italy
+21288 | Miguel Veloso | Midfielder | Portugal
+21290 | S. Sturaro | Midfielder | Italy
+21291 | V. Birsa | Midfielder | Slovenia
+86828 | G. Pizarro | Midfielder | Mexico
+21296 | R. Palacio | Forward | Spain
+21298 | Nicolas | Goalkeeper | Italy
+21299 | Rafael | Goalkeeper | Italy
+101856 | O. Shatov | Midfielder | Russia
+21314 | E. Hallfreðsson | Midfielder | Iceland
+21315 | Jorginho | Midfielder | Italy
+21322 | M. D'Alessandro | Forward | Italy
+21333 | Y. Benalouane | Defender | Tunisia
+21342 | S. von Bergen | Defender | Switzerland
+21350 | M. Parolo | Midfielder | Italy
+3560 | Nacho Monreal | Defender | Spain
+21370 | M. Capuano | Defender | Italy
+21373 | S. Romagnoli | Defender | Italy
+21376 | G. Caprari | Forward | Italy
+21383 | M. Verratti | Midfielder | Italy
+21384 | C. Immobile | Forward | Italy
+21385 | L. Insigne | Forward | Italy
+21415 | A. Brignoli | Goalkeeper | Italy
+349099 | O. Mangala | Midfielder | Belgium
+349102 | S. Omeonga | Midfielder | Belgium
+250805 | Djené | Defender | Togo
+21438 | R. Inglese | Forward | Italy
+414667 | J. Hoogma | Defender | Netherlands
+21468 | M. Perin | Goalkeeper | Italy
+21469 | G. Donati | Defender | Italy
+21494 | A. Cordaz | Goalkeeper | Italy
+21507 | D. Baselli | Midfielder | Italy
+250885 | Santi Mina | Forward | Spain
+21517 | E. Schiavon | Midfielder | Italy
+545811 | Hugo Duro | Forward | Spain
+21528 | F. Ceccherini | Defender | Italy
+21550 | Gabriel Silva | Defender | Brazil
+21564 | I. Radovanović | Midfielder | Serbia
+21573 | M. Silvestri | Goalkeeper | Italy
+250956 | F. Ricci | Forward | Italy
+21607 | F. Cacciatore | Defender | Italy
+54380 | O. Selnæs | Midfielder | Norway
+21620 | J. Kurtič | Midfielder | Slovenia
+119932 | Mahmoud Kahraba | Midfielder | Egypt
+21636 | E. Lamanna | Goalkeeper | Italy
+21639 | L. Ceppitelli | Defender | Italy
+119951 | Ahmed Hegazy | Defender | Egypt
+21655 | A. Stoian | Forward | Romania
+21678 | L. Del Pinto | Midfielder | Italy
+283832 | F. Romagna | Defender | Italy
+54495 | B. Sigurðarson | Forward | Iceland
+54579 | R. Jarstein | Goalkeeper | Norway
+447804 | F. Chiesa | Midfielder | Italy
+447821 | Y. En-Nesyri | Forward | Morocco
+21840 | A. Seculin | Goalkeeper | Italy
+21842 | C. Biraghi | Defender | Italy
+21861 | D. Falcinelli | Forward | Italy
+21865 | M. Sau | Forward | Italy
+21872 | L. Antei | Defender | Italy
+21894 | Keko | Midfielder | Spain
+21900 | M. Festa | Goalkeeper | Italy
+120225 | Marwan Mohsen | Forward | Egypt
+91039 | C. Vargas | Goalkeeper | Colombia
+21959 | N. Giannetti | Forward | Italy
+265807 | José Naranjo | Forward | Spain
+101971 | A. Lunev | Goalkeeper | Russia
+349687 | Hwang Hee-Chan | Forward | Korea Republic
+22020 | A. Galabinov | Forward | Bulgaria
+396887 | C. Früchtl | Goalkeeper | Germany
+120339 | Mohamed Elneny | Midfielder | Egypt
+3674 | Markel Bergara | Midfielder | Spain
+120353 | Mohamed Salah | Forward | Egypt
+22053 | F. Rossi | Goalkeeper | Italy
+25524 | P. Djilobodji | Defender | Senegal
+22085 | A. Donnarumma | Goalkeeper | Italy
+22093 | A. Caracciolo | Defender | Italy
+448079 | I. Sarr | Midfielder | Senegal
+22099 | M. Büchel | Midfielder | Liechtenstein
+22107 | Mário Rui | Defender | Portugal
+415348 | N. Pierini | Forward | Italy
+22135 | P. Iemmello | Forward | Italy
+22158 | I. Cofie | Midfielder | Ghana
+22162 | F. Magnanelli | Midfielder | Italy
+22163 | S. Missiroli | Midfielder | Italy
+284315 | M. Rog | Midfielder | Croatia
+22185 | B. Martella | Defender | Italy
+22202 | S. Zaza | Forward | Italy
+22270 | G. Ferrari | Defender | Italy
+218896 | O. Duda | Midfielder | Slovakia
+22323 | L. Memushaj | Midfielder | Albania
+284469 | J. Brekalo | Midfielder | Croatia
+120631 | Y. Bounou | Goalkeeper | Morocco
+350032 | C. Ünder | Forward | Turkey
+218971 | A. Lazaar | Defender | Italy
+218982 | A. Tozzo | Goalkeeper | Italy
+22377 | I. M'baye | Defender | Senegal
+284524 | J. Horn | Defender | Germany
+22381 | Daniel Bessa | Midfielder | Italy
+22383 | A. Duncan | Midfielder | Italy
+120717 | O. Haddadi | Defender | Tunisia
+284580 | Ailton | Defender | Brazil
+25845 | S. Ruffier | Goalkeeper | France
+120853 | F. Sassi | Midfielder | Tunisia
+22552 | V. Belec | Goalkeeper | Slovenia
+22559 | F. Migliore | Defender | France
+481329 | P. Pellegri | Forward | Italy
+22578 | N. Sansone | Forward | Italy
+415809 | F. Depaoli | Midfielder | Italy
+22614 | F. Lucioni | Defender | Italy
+102083 | O. Ivanov | Midfielder | Russia
+22677 | G. Angella | Defender | Italy
+22695 | N. Viola | Midfielder | Italy
+22699 | A. Ragusa | Forward | Italy
+22732 | F. Pisacane | Defender | Italy
+219350 | A. Niane | Forward | France
+145787 | J. Andersen | Defender | Denmark
+3797 | Víctor Sánchez | Midfielder | Spain
+22817 | L. Sepe | Goalkeeper | Italy
+14729 | A. Tymoshchuk | Midfielder | Ukraine
+397028 | D. Zagadou | Defender | France
+22883 | A. Izzo | Defender | Italy
+397030 | S. Nsoki | Defender | France
+22933 | L. Pavoletti | Forward | Italy
+397039 | A. Racioppi | Goalkeeper | Switzerland
+285109 | F. Kessié | Midfielder | Côte d'Ivoire
+3828 | Raúl Navas | Defender | Spain
+285139 | Nathan | Midfielder | Brazil
+23149 | G. Defrel | Forward | France
+55951 | L. Hradecky | Goalkeeper | Finland
+55968 | M. Braithwaite | Forward | Guyana
+55977 | C. Gamboa | Defender | Costa Rica
+55979 | M. Jørgensen | Defender | Denmark
+252589 | B. Petković | Forward | Croatia
+55982 | B. Oviedo | Defender | Costa Rica
+55990 | T. Delaney | Midfielder | United States
+25716 | N. Roux | Forward | France
+56009 | R. Durmisi | Defender | Albania
+3875 | Borja Bastón | Forward | Spain
+56025 | M. Krohn-Dehli | Midfielder | Denmark
+56026 | J. Stryger Larsen | Defender | Denmark
+14800 | M. Schmelzer | Defender | Germany
+56038 | J. Lössl | Goalkeeper | Denmark
+69417 | I. Vargić | Goalkeeper | Croatia
+350992 | S. Umar | Forward | Nigeria
+285457 | H. Maïga | Midfielder | Côte d'Ivoire
+23314 | Diego Farias | Forward | Brazil
+350999 | G. Donnarumma | Goalkeeper | Italy
+351010 | P. Cutrone | Forward | Italy
+285491 | F. Uzoho | Goalkeeper | Nigeria
+285509 | I. Success | Forward | Nigeria
+23386 | L. Rizzo | Midfielder | Italy
+25745 | A. Delort | Forward | France
+25747 | S. Mané | Forward | Senegal
+23427 | M. Fossati | Midfielder | Italy
+285590 | S. Amrabat | Midfielder | Morocco
+408052 | H. Koffi | Goalkeeper | Burkina Faso
+220112 | Trézéguet | Midfielder | Egypt
+56274 | Y. Poulsen | Forward | Tanzania
+89073 | M. Acuña | Midfielder | Argentina
+285727 | L. Dimata | Forward | Belgium
+89186 | P. Dybala | Forward | Poland
+56424 | A. Jóhannsson | Forward | Iceland
+56441 | L. Lerager | Midfielder | Denmark
+23705 | M. Sportiello | Goalkeeper | Italy
+482491 | Z. Youssouf | Midfielder | Comoros
+220359 | P. Faragò | Midfielder | Italy
+328131 | C. Akolo | Forward | Congo DR
+449882 | I. Aaneba | Defender | France
+14908 | M. Berg | Forward | Sweden
+14909 | P. Guerrero | Forward | Peru
+253312 | B. Leroy | Goalkeeper | France
+449921 | B. Jatta | Midfielder | Gambia
+253333 | A. Blin | Midfielder | France
+449978 | M. Léris | Forward | Algeria
+449985 | A. Gouiri | Forward | Algeria
+417231 | C. Adjapong | Defender | Italy
+89559 | C. Aránguiz | Midfielder | Chile
+24024 | F. Zampano | Defender | Italy
+286215 | A. Meret | Goalkeeper | Italy
+286223 | N. Barella | Midfielder | Italy
+286225 | G. Felicioli | Defender | Italy
+286226 | M. Locatelli | Midfielder | Italy
+351851 | Vagner | Midfielder | Cape Verde Islands
+217031 | Thomas | Midfielder | Ghana
+286380 | I. Diop | Defender | Senegal
+286381 | E. Kwateng | Defender | Ghana
+286382 | C. Michelin | Defender | France
+286388 | A. Lusamba | Midfielder | Congo DR
+286390 | O. Dembélé | Forward | Mauritania
+286404 | O. Käuper | Midfielder | Germany
+24269 | M. Coda | Forward | Italy
+286448 | M. Arambarri | Midfielder | Uruguay
+122623 | Fahad Al Muwallad | Forward | Saudi Arabia
+286506 | M. Udol | Defender | France
+220971 | D. Kuzyaev | Midfielder | Tajikistan
+253784 | B. Guillaume | Forward | Belgium
+221039 | H. Ziyech | Midfielder | Morocco
+221047 | T. Letschert | Defender | Netherlands
+253822 | J. Pavlenka | Goalkeeper | Czech Republic
+122832 | Salem Al Dawsari | Midfielder | Saudi Arabia
+221172 | A. Hack | Defender | Germany
+57333 | R. Sigurjónsson | Midfielder | Iceland
+15018 | P. Herrmann | Midfielder | Germany
+57347 | S. Ingason | Defender | Iceland
+255320 | Boschilia | Midfielder | Italy
+288091 | Marco Asensio | Midfielder | Netherlands
+352328 | E. Demirović | Forward | Germany
+57480 | A. Traustason | Midfielder | Iceland
+24725 | G. Poluzzi | Goalkeeper | Italy
+90268 | E. Pulgar | Midfielder | Chile
+221376 | M. Steinmann | Midfielder | Finland
+286915 | F. Eboa Eboa | Defender | Cameroon
+286917 | F. Touré | Defender | France
+450784 | Óscar Melendo | Midfielder | Spain
+221411 | P. Max | Defender | Germany
+254189 | Ivi | Forward | Spain
+286963 | Vesga | Midfielder | Spain
+413737 | S. Ascacíbar | Midfielder | Argentina
+385273 | Charles | Forward | Spain
+286974 | Iván Villar | Goalkeeper | Spain
+286981 | Antonio Sivera | Goalkeeper | Spain
+24838 | G. Letizia | Defender | Italy
+221452 | V. Grifo | Midfielder | Italy
+286994 | Adrián Marín | Defender | Spain
+419204 | M. Diaby | Forward | France
+287003 | Benito Ramírez | Midfielder | Spain
+24964 | M. Pucciarelli | Forward | Italy
+20550 | Ş. Radu | Defender | Romania
+254408 | Á. Correa | Forward | Argentina
+352748 | Iván Rodríguez | Defender | Spain
+93608 | E. Kaçe | Midfielder | Albania
+20575 | D. Basta | Defender | Serbia
+385655 | J. Billong | Defender | France
+352898 | G. Banaziak | Goalkeeper | France
+254649 | T. Asano | Forward | Japan
+352986 | K. Amian | Defender | Côte d'Ivoire
+352988 | D. Upamecano | Defender | Guinea-Bissau
+352992 | J. Makengo | Midfielder | Congo DR
+352993 | Y. Karamoh | Forward | France
+222676 | Rafa Silva | Midfielder | Portugal
+90880 | S. Mendoza | Forward | Colombia
+287521 | A. Mandrea | Goalkeeper | France
+25381 | H. Lloris | Goalkeeper | France
+25382 | A. Lopes | Goalkeeper | Portugal
+25384 | R. Vercoutre | Goalkeeper | France
+25392 | B. Koné | Defender | France
+25393 | D. Lovren | Defender | Croatia
+25397 | S. Umtiti | Defender | France
+25399 | M. Zeffane | Defender | Algeria
+25403 | J. Ferri | Midfielder | France
+25405 | M. Gonalons | Midfielder | France
+25406 | Y. Gourcuff | Midfielder | France
+25407 | C. Grenier | Midfielder | France
+25408 | K. Källström | Midfielder | Sweden
+25410 | A. Pléa | Forward | Mali
+25411 | J. Briand | Forward | Martinique
+25418 | A. Aréola | Goalkeeper | Philippines
+25421 | S. Sirigu | Goalkeeper | Italy
+25423 | M. Biševac | Defender | France
+25427 | C. Jallet | Defender | France
+25428 | L. Landre | Defender | Guadeloupe
+4238 | Míchel | Defender | Spain
+25433 | M. Bodmer | Defender | France
+25437 | B. Matuidi | Midfielder | Angola
+25439 | T. Motta | Midfielder | Italy
+25440 | J. Pastore | Midfielder | Italy
+25444 | K. Coulibaly | Forward | Mali
+25445 | K. Gameiro | Forward | Portugal
+25452 | S. Corchia | Defender | Italy
+90991 | F. Armani | Goalkeeper | Argentina
+25457 | J. Roussillon | Defender | Guadeloupe
+25461 | R. Boudebouz | Midfielder | Algeria
+282772 | B. Embolo | Forward | Switzerland
+25467 | V. Nogueira | Midfielder | Portugal
+25470 | S. Prcić | Midfielder | Bosnia-Herzegovina
+25474 | R. Camara | Midfielder | France
+91019 | J. Quintero | Midfielder | Colombia
+25492 | T. Monconduit | Midfielder | France
+25503 | G. Mandjeck | Midfielder | Cameroon
+25504 | S. Meïté | Midfielder | Côte d'Ivoire
+25512 | S. Haller | Forward | France
+25514 | P. Ntep | Midfielder | France
+25517 | Y. Sanogo | Forward | Côte d'Ivoire
+25519 | M. Dupé | Goalkeeper | France
+25521 | E. Zelazny | Goalkeeper | Poland
+25523 | K. Djidji | Defender | Côte d'Ivoire
+25526 | J. Martins-Pereira | Defender | Portugal
+91064 | D. Torres | Midfielder | Colombia
+25532 | V. Bessat | Midfielder | France
+25534 | I. Cissokho | Defender | Senegal
+25541 | J. Veretout | Midfielder | France
+25552 | S. Mandanda | Goalkeeper | France
+25553 | Azpilicueta | Defender | Spain
+25557 | J. Morel | Defender | France
+25558 | N. N'Koulou | Defender | Cameroon
+25562 | M. Amalfitano | Midfielder | France
+25577 | L. Rémy | Forward | Martinique
+25596 | J. Plašil | Midfielder | France
+25598 | G. Sertic | Midfielder | Croatia
+25601 | C. Diabaté | Forward | Mali
+25604 | H. Saivet | Midfielder | France
+25605 | E. Sala | Forward | Italy
+20653 | P. Hetemaj | Midfielder | Finland
+25616 | C. Ben Saada | Midfielder | Tunisia
+91156 | M. Borja | Forward | Colombia
+25622 | T. Hazard | Forward | Belgium
+25623 | G. Kondogbia | Midfielder | Central African Republic
+25625 | L. Baal | Defender | France
+282799 | S. Posch | Defender | Austria
+25632 | B. Costil | Goalkeeper | France
+25633 | A. Diallo | Goalkeeper | Senegal
+25637 | R. Danzé | Defender | France
+25638 | D. Foulquier | Defender | Guadeloupe
+25641 | K. Mangane | Defender | France
+25643 | K. Théophile Catherine | Defender | Martinique
+25647 | J. Féret | Midfielder | France
+25649 | Y. M'Vila | Midfielder | Congo
+25650 | V. Pajot | Midfielder | France
+20662 | S. Pellissier | Forward | Italy
+25673 | S. Bahoken | Forward | Cameroon
+25700 | M. Debuchy | Defender | France
+25701 | L. Digne | Defender | France
+25704 | F. Balmont | Midfielder | France
+25710 | A. Soumaoro | Defender | Mali
+25714 | D. Payet | Midfielder | France
+25715 | R. Rodelin | Forward | France
+222324 | A. Werner | Goalkeeper | Argentina
+25726 | K. Koulibaly | Defender | Senegal
+25741 | Y. N'Gbakoto | Forward | Congo DR
+25743 | B. Sarr | Midfielder | Guinea
+26136 | B. Mendy | Defender | Senegal
+26138 | J. Rivierez | Defender | France
+20677 | A. Raggi | Defender | Italy
+25764 | Y. Cahuzac | Midfielder | France
+25770 | F. Thauvin | Forward | France
+25776 | W. Khazri | Midfielder | Tunisia
+25781 | Y. Pelé | Goalkeeper | France
+25784 | A. Abdennour | Defender | Tunisia
+25786 | D. Congré | Defender | Guadeloupe
+25789 | C. M'Bengue | Defender | Senegal
+25791 | S. Yago | Defender | Burkina Faso
+25795 | W. Ben Yedder | Forward | Tunisia
+25800 | É. Didot | Midfielder | France
+25805 | F. Tabanou | Midfielder | France
+25809 | E. Rivière | Forward | France
+25826 | B. André | Midfielder | France
+25829 | P. Lasne | Midfielder | France
+25835 | F. Sammaritano | Midfielder | France
+25846 | Y. Andreu | Defender | France
+353833 | K. Mbappé | Forward | Cameroon
+25849 | F. Ghoulam | Defender | Algeria
+25859 | I. Diomandé | Midfielder | Côte d'Ivoire
+25860 | M. Gradel | Forward | France
+25861 | J. Guilavogui | Midfielder | Guinea
+25864 | L. Perrin | Defender | France
+25871 | Y. Ravet | Midfielder | France
+25878 | T. Heurtaux | Defender | France
+25883 | J. Sorbon | Defender | Guadeloupe
+25888 | F. Fajr | Midfielder | Morocco
+25889 | R. Hamouma | Forward | Algeria
+25891 | B. Nivet | Midfielder | France
+25898 | M. Niang | Forward | Senegal
+25904 | D. Petrić | Goalkeeper | Serbia
+25919 | J. Palmieri | Defender | France
+25923 | N. de Préville | Forward | France
+25930 | M. Samassa | Goalkeeper | Mali
+25937 | F. Bellugou | Defender | France
+25938 | C. Charrier | Midfielder | France
+25939 | M. Diallo | Midfielder | France
+25941 | T. Giresse | Midfielder | France
+25942 | G. Imbula | Midfielder | France
+25943 | C. Kerbrat | Defender | France
+255322 | Ewandro | Forward | Brazil
+25947 | B. Sankoh | Defender | Guinea
+25957 | K. Adénon | Defender | Benin
+91519 | J. Córdoba | Forward | Colombia
+25986 | L. Pionnier | Goalkeeper | France
+25988 | H. Bedimo | Defender | France
+25990 | M. Deplagne | Defender | France
+25993 | Hilton | Defender | Brazil
+25995 | B. Stambouli | Midfielder | France
+25996 | M. Yanga-Mbiwa | Defender | France
+25998 | Y. Belhanda | Midfielder | Morocco
+25999 | R. Cabella | Midfielder | France
+26000 | B. Dabo | Midfielder | Mali
+26006 | J. Tinhan | Forward | Benin
+26008 | S. Camara | Forward | Senegal
+26010 | O. Giroud | Forward | France
+255387 | C. Salcedo | Defender | Mexico
+26016 | B. Lecomte | Goalkeeper | France
+26021 | S. Falette | Defender | French Guiana
+26022 | L. Gassama | Defender | Senegal
+26024 | W. Lautoa | Defender | New Caledonia
+26032 | C. Doukouré | Midfielder | France
+26033 | Y. Jouffre | Midfielder | France
+26038 | J. Campbell | Forward | Costa Rica
+26042 | K. Monnet-Paquet | Forward | Rwanda
+26044 | G. Sunu | Forward | Togo
+26046 | L. Bonnefoi | Goalkeeper | France
+26055 | J. Ielsch | Defender | France
+26065 | J. Martin | Midfielder | France
+26068 | L. Puyo | Midfielder | France
+26069 | H. Bazile | Forward | Haiti
+26084 | L. Carole | Defender | Martinique
+26085 | F. Pogba | Defender | France
+26086 | I. Traoré | Defender | Côte d'Ivoire
+26093 | M. Le Bihan | Forward | France
+26100 | N. Sliti | Midfielder | Tunisia
+26115 | S. Sané | Defender | Senegal
+26120 | T. Mangani | Midfielder | Italy
+26124 | B. Jeannot | Forward | France
+26131 | B. Samba | Goalkeeper | France
+26134 | P. Gouano | Defender | Côte d'Ivoire
+26135 | M. Le Marchand | Defender | France
+353821 | L. Badiashile | Goalkeeper | France
+222766 | Bruno Gaspar | Defender | Portugal
+222770 | Nélson Semedo | Defender | Cape Verde Islands
+91702 | J. Mojica | Defender | Colombia
+26167 | C. Beauvue | Forward | France
+222798 | R. Zentner | Goalkeeper | Germany
+26196 | D. Sidibé | Defender | Senegal
+26200 | Q. Othon | Midfielder | Martinique
+26216 | J. Moulin | Goalkeeper | France
+26226 | R. Saïss | Midfielder | Morocco
+26245 | A. Letellier | Goalkeeper | France
+26265 | V. Manceau | Defender | France
+26268 | F. Doré | Forward | Congo
+288415 | S. Toufiqui | Midfielder | Morocco
+26276 | N. Pallois | Defender | France
+288423 | Z. Machach | Midfielder | Algeria
+26285 | A. Gonçalves | Midfielder | Portugal
+255670 | C. Lombardi | Forward | Italy
+26307 | A. Mandi | Defender | Algeria
+26311 | R. Amalfitano | Midfielder | France
+26314 | L. Deaux | Midfielder | France
+190167 | L. Spinazzola | Midfielder | Italy
+190168 | A. Santurro | Goalkeeper | Italy
+26332 | P. Baysse | Defender | France
+26336 | S. Gentiletti | Defender | Italy
+20776 | L. Rossettini | Defender | Italy
+255732 | P. Lienhart | Defender | Austria
+59126 | R. Wallace | Midfielder | United States
+26365 | B. Reynet | Goalkeeper | France
+26368 | A. Bamba | Defender | Italy
+26373 | S. Souprayen | Defender | France
+26374 | C. Varrault | Defender | France
+26378 | S. Baradji | Midfielder | Mali
+26381 | B. Corgnet | Midfielder | France
+26384 | G. Kakuta | Midfielder | Congo DR
+26389 | Y. Sankharé | Midfielder | Senegal
+26399 | D. Da Silva | Defender | Portugal
+419629 | B. Tekpetey | Forward | Ghana
+26414 | G. N'Gosso | Midfielder | Cameroon
+26433 | J. Cordoval | Defender | France
+49981 | T. Xhaka | Midfielder | Albania
+354123 | Pol Lirola | Defender | Spain
+223071 | O. Tufan | Midfielder | Turkey
+26498 | K. Lala | Defender | Martinique
+26508 | R. Cohade | Midfielder | France
+26512 | M. Dossevi | Midfielder | Togo
+26518 | C. Sánchez | Midfielder | Colombia
+26528 | R. Genevois | Defender | France
+26539 | P. Oniangué | Midfielder | Congo
+26543 | J. Blayac | Forward | France
+26547 | B. Ketkeophomphone | Forward | Laos
+288708 | An. Miranchuk | Midfielder | Russia
+26583 | R. Gurtner | Goalkeeper | France
+69968 | M. Brozović | Midfielder | Croatia
+26604 | Y. Salibur | Midfielder | Congo DR
+26610 | D. Sakho | Forward | France
+26633 | A. Souquet | Defender | France
+26638 | K. Toko Ekambi | Forward | Cameroon
+26652 | D. Wass | Midfielder | Denmark
+26676 | A. Oukidja | Goalkeeper | Algeria
+256084 | Kwon Chang-Hoon | Midfielder | Korea Republic
+20842 | F. Peluso | Defender | Italy
+125076 | A. Oyongo | Defender | Cameroon
+20850 | L. Cigarini | Midfielder | Italy
+354547 | J. Jankto | Midfielder | Czech Republic
+26869 | L. Butelle | Goalkeeper | France
+354552 | S. Edera | Forward | Italy
+26327 | I. Saadi | Forward | Algeria
+223516 | R. Bauer | Defender | Kazakhstan
+135561 | F. Grillitsch | Midfielder | Austria
+26938 | M. Michel | Goalkeeper | France
+26945 | M. Poundjé | Defender | Cameroon
+125250 | Ó. Duarte | Defender | Costa Rica
+223560 | L. Öztunali | Midfielder | Turkey
+26956 | N. Benezet | Midfielder | France
+125268 | Y. Tejeda | Midfielder | Costa Rica
+26969 | B. Allain | Goalkeeper | France
+26970 | J. Bouet | Goalkeeper | France
+26971 | M. Gorgelin | Goalkeeper | France
+289122 | R. Karsdorp | Defender | Netherlands
+125286 | G. González | Defender | Costa Rica
+27004 | M. Dreyer | Goalkeeper | France
+485794 | Sergio Arribas | Midfielder | Spain
+255738 | J. Lerma | Midfielder | Colombia
+256478 | D. Cataldi | Midfielder | Italy
+256479 | L. Crecco | Midfielder | Italy
+256480 | B. Keita | Forward | Senegal
+551398 | David Alba | Defender | Spain
+289359 | Y. Aït Bennasser | Midfielder | Morocco
+256634 | Y. Mina | Defender | Colombia
+354997 | S. Córdova | Forward | Venezuela
+256706 | L. Phiri | Midfielder | South Africa
+27354 | Júlio Tavares | Forward | France
+92900 | C. Lykogiannis | Defender | Greece
+92908 | V. Torosidis | Defender | Greece
+60144 | A. Abedzadeh | Goalkeeper | Iran
+92922 | K. Mirallas | Midfielder | Spain
+27393 | G. Bussmann | Defender | France
+256776 | A. Grgic | Midfielder | Croatia
+92966 | K. Manolas | Defender | Greece
+93000 | Antunes | Defender | Portugal
+93003 | D. Siovas | Defender | Greece
+224080 | G. Maripán | Defender | Chile
+70116 | Maxi Pereira | Defender | Uruguay
+93028 | Y. Lodygin | Goalkeeper | Greece
+93044 | S. Darbion | Midfielder | France
+70129 | Rodrigo | Forward | Spain
+289711 | N. Keïta | Midfielder | Guinea
+86517 | P. De Blasis | Forward | Argentina
+256992 | A. Fulgini | Midfielder | France
+257028 | D. Calabria | Defender | Italy
+289827 | K. Bonifazi | Defender | Italy
+93339 | A. Lila | Midfielder | Albania
+388267 | L. Bailey | Forward | Jamaica
+355599 | Mikel Oyarzabal | Midfielder | Spain
+388398 | G. Pezzella | Defender | Italy
+257337 | M. Frey | Midfielder | Germany
+224593 | J. Kimmich | Defender | Germany
+224622 | J. Huth | Goalkeeper | Germany
+288663 | M. Caldara | Defender | Italy
+224677 | J. Weigl | Midfielder | Germany
+224680 | M. Wolf | Midfielder | Germany
+224709 | M. Zetterer | Goalkeeper | Germany
+224896 | G. Holtmann | Midfielder | Germany
+224965 | R. Framberger | Defender | Germany
+224971 | E. Thommy | Midfielder | Germany
+257752 | M. Moreno | Forward | Colombia
+388832 | Julio Gracia | Midfielder | Spain
+225022 | Rubén Duarte | Defender | Spain
+257800 | A. Golovin | Midfielder | Russia
+454457 | E. Brignola | Forward | Italy
+225089 | José Luis Morales | Midfielder | Spain
+356237 | G. Lo Celso | Midfielder | Italy
+127524 | N. Maksimović | Defender | Serbia
+61395 | T. Sainsbury | Defender | England
+520163 | Barri | Midfielder | Spain
+258154 | Rúben Dias | Defender | Portugal
+258252 | L. Klostermann | Defender | Germany
+258253 | B. Henrichs | Defender | Ghana
+258254 | L. Waldschmidt | Forward | Germany
+61651 | A. Behich | Defender | Turkey
+258263 | V. Jovanović | Defender | Serbia
+258264 | L. Jović | Forward | Serbia
+28907 | Raphaël Guerreiro | Defender | Portugal
+28922 | T. Lemar | Midfielder | France
+135903 | João Cancelo | Defender | Portugal
+70379 | J. Urretavizcaya | Midfielder | Spain
+135927 | André Silva | Forward | Portugal
+356906 | F. Passlack | Midfielder | Germany
+94764 | Y. Muto | Forward | Japan
+127534 | D. Lazović | Midfielder | Serbia
+356928 | T. Handwerker | Defender | Germany
+127560 | M. Rodić | Defender | Serbia
+94828 | G. Shibasaki | Midfielder | Japan
+94831 | Y. Ōsako | Forward | Japan
+225946 | A. Sanabria | Forward | Paraguay
+225948 | Rubén Peña | Midfielder | Spain
+127685 | M. Jojić | Midfielder | Serbia
+225996 | Diego Llorente | Defender | Spain
+226005 | Burgui | Midfielder | Spain
+21285 | J. Kucka | Midfielder | Slovakia
+127796 | F. Kostić | Midfielder | Serbia
+226200 | M. Lazzari | Midfielder | Italy
+127928 | D. Brašanac | Midfielder | Serbia
+29625 | K. Boutaïb | Forward | Morocco
+29642 | G. Peñalba | Midfielder | Italy
+37739 | D. Praet | Midfielder | Belgium
+259292 | F. Di Francesco | Forward | Italy
+423151 | D. Frattesi | Midfielder | Italy
+488750 | Mozo | Midfielder | Spain
+259524 | S. Moore | Defender | United States
+292310 | L. Mazzitelli | Midfielder | Italy
+128523 | U. Spajić | Defender | Serbia
+333803 | M. Mohammadi | Defender | Iran
+227059 | Gelson Martins | Forward | Portugal
+223546 | O. Wriedt | Forward | Ghana
+259946 | A. Peñaranda | Forward | Venezuela
+489417 | Erik Expósito | Forward | Spain
+489488 | Martín | Defender | Spain
+250899 | Carlos Vigaray | Defender | Spain
+292991 | M. Lemos | Defender | Uruguay
+260250 | Wallace | Defender | Brazil
+391387 | A. Barkok | Midfielder | Morocco
+391441 | M. Friedl | Defender | Austria
+391449 | K. Jakob | Defender | Germany
+424241 | N. Milenković | Defender | Serbia
+391530 | C. Pulisic | Midfielder | Croatia
+391551 | F. Mayer | Defender | Germany
+391606 | T. Ito | Midfielder | Japan
+391643 | P. Jaeckel | Defender | Germany
+227894 | J. Giménez | Defender | Spain
+64067 | S. Cikalleshi | Forward | Albania
+64078 | B. Balaj | Forward | Albania
+424624 | O. Etebo | Forward | Nigeria
+32572 | B. Yılmaz | Forward | Turkey
+326523 | Dani Ceballos | Midfielder | Spain
+326535 | Toni Lato | Defender | Spain
+293862 | Nacho Gil | Forward | Spain
+261127 | A. Januzaj | Midfielder | Kosovo
+32599 | Manuel Fernandes | Midfielder | Cape Verde Islands
+38064 | R. Ghoochannejhad | Forward | Netherlands
+119987 | Omar Gaber | Defender | Egypt
+392395 | A. Viscovo | Goalkeeper | Italy
+228624 | S. Müller | Goalkeeper | Germany
+97555 | T. Tawatha | Defender | Sudan
+228639 | Y. Gerhardt | Defender | Germany
+20707 | S. De Maio | Defender | Italy
+327009 | Walace | Midfielder | Brazil
+228765 | T. Kleindienst | Forward | Germany
+228768 | J. Tah | Defender | Côte d'Ivoire
+327077 | M. Nicolas | Goalkeeper | Germany
+359847 | Alfonso Pedraza | Midfielder | Spain
+64959 | H. Lindner | Goalkeeper | Austria
+64972 | F. Klein | Defender | Austria
+64985 | J. Novota | Goalkeeper | Slovakia
+64995 | G. Burgstaller | Forward | Austria
+65027 | S. Ilsanker | Midfielder | Austria
+65055 | F. Kainz | Midfielder | Austria
+228902 | J. Calleri | Forward | Italy
+65075 | M. Hinteregger | Defender | Austria
+65084 | J. Jantscher | Midfielder | Austria
+228928 | A. Marušić | Midfielder | Montenegro
+65090 | D. Švento | Defender | Slovakia
+228980 | J. Gbamin | Midfielder | Côte d'Ivoire
+65180 | M. Gregoritsch | Forward | Austria
+65207 | R. Zulj | Midfielder | Croatia
+32523 | C. Erkin | Defender | Turkey
+32524 | G. Gönül | Defender | Turkey
+32544 | M. Sow | Forward | Senegal
+32547 | O. Kıvrak | Goalkeeper | Turkey
+32566 | V. Şen | Midfielder | Turkey
+32574 | C. Gönen | Goalkeeper | Turkey
+32577 | Sidnei | Defender | Portugal
+32580 | İ. Köybaşı | Defender | Turkey
+32597 | Ricardo Quaresma | Forward | Portugal
+491365 | J. Arp | Forward | Germany
+32641 | F. Muslera | Goalkeeper | Italy
+32642 | H. Balta | Defender | Turkey
+32652 | E. Çolak | Midfielder | Turkey
+32656 | S. İnan | Midfielder | Turkey
+491409 | M. Barrow | Forward | Gambia
+262048 | Al. Miranchuk | Midfielder | Russia
+425921 | F. Baak | Defender | Germany
+425923 | G. Itter | Defender | Germany
+425925 | K. Havertz | Midfielder | Germany
+425926 | A. Maier | Midfielder | Germany
+32798 | G. Svensson | Midfielder | Sweden
+295747 | D. Bronn | Defender | Tunisia
+79658 | M. Khanzadeh | Defender | Iran
+75209 | R. Guzmics | Defender | Hungary
+361511 | V. Pimentel | Midfielder | Panama
+62235 | J. Magennis | Forward | Northern Ireland
+296484 | Mahmoud Hamdy | Defender | Egypt
+331763 | Y. Meriah | Defender | Tunisia
+138633 | Hyun-Soo Jang | Defender | Korea Republic
+100140 | J. Góralski | Midfielder | Poland
+61554 | M. Jurman | Defender | Croatia
+79449 | M. Pouraliganji | Defender | Iran
+264476 | M. Torabi | Midfielder | Iran
+231713 | F. Bradarić | Midfielder | Croatia
+68085 | C. Kabasele | Defender | Belgium
+92982 | E. Guðjohnsen | Forward | Iceland
+125575 | K. Waston | Defender | Costa Rica
+265318 | E. Fernandes | Midfielder | Portugal
+131602 | A. Arroyo | Forward | Panama
+3324 | Álvaro Morata | Forward | Spain
+101666 | A. McGeady | Midfielder | Ireland Republic
+7979 | S. Ferguson | Midfielder | Northern Ireland
+363994 | Leandrinho | Forward | Brazil
+134954 | F. Veseli | Defender | Albania
+135114 | P. Højbjerg | Midfielder | France
+299121 | Jae-Sung Lee | Midfielder | Korea Republic
+266442 | J. MacLaren | Forward | Scotland
+135425 | M. Degenek | Defender | Australia
+69964 | J. Pivarić | Defender | Croatia
+70292 | J. Ogu | Midfielder | Nigeria
+99423 | A. Tonev | Forward | Bulgaria
+234710 | C. Washington | Forward | Northern Ireland
+136441 | B. Davies | Defender | Wales
+95108 | M. Higashiguchi | Goalkeeper | Japan
+136509 | D. Ward | Goalkeeper | Wales
+136704 | P. McNair | Defender | Northern Ireland
+487023 | Abdullah Al Khaibari | Midfielder | Saudi Arabia
+114762 | É. Flores | Midfielder | Peru
+38598 | D. Alibec | Forward | Romania
+113517 | B. Pérez | Forward | Panama
+86411 | A. Cooper | Midfielder | Panama
+104851 | M. Dúbravka | Goalkeeper | Slovakia
+137653 | K. Nakamura | Goalkeeper | Japan
+137661 | N. Ueda | Defender | Japan
+104937 | N. Gyömbér | Defender | Hungary
+91263 | R. Torres | Defender | Panama
+105320 | A. Pyatov | Goalkeeper | Ukraine
+105330 | R. Raț | Defender | Romania
+105341 | T. Stepanenko | Midfielder | Ukraine
+120269 | Essam El Hadary | Goalkeeper | Egypt
+105716 | B. Butko | Defender | Ukraine
+105744 | D. Boyko | Goalkeeper | Ukraine
+40335 | Fred | Midfielder | Brazil
+122696 | Abdulmalek Al Khaibri | Midfielder | Saudi Arabia
+171628 | O. Karavaev | Midfielder | Ukraine
+7856 | P. Mertesacker | Defender | Germany
+7870 | A. Ramsey | Midfielder | Wales
+7871 | T. Rosický | Midfielder | Czech Republic
+7914 | J. Evans | Defender | Northern Ireland
+7915 | P. Evra | Defender | France
+7928 | M. Carrick | Midfielder | England
+7957 | G. Johnson | Defender | England
+7974 | R. Elliot | Goalkeeper | Ireland Republic
+7980 | T. Kádár | Defender | Hungary
+40765 | Lucas Moura | Forward | Brazil
+8004 | C. Clark | Defender | Ireland Republic
+8005 | J. Collins | Defender | Wales
+61425 | M. Milligan | Midfielder | Australia
+8238 | J. Mucha | Goalkeeper | Slovakia
+8246 | R. Barkley | Midfielder | England
+8286 | M. Luongo | Midfielder | Italy
+8303 | C. Pantilimon | Goalkeeper | Romania
+8304 | S. Taylor | Goalkeeper | England
+8346 | W. Hoolahan | Midfielder | Ireland Republic
+8362 | G. McAuley | Defender | Northern Ireland
+8372 | Z. Gera | Midfielder | Hungary
+8384 | S. Long | Forward | Ireland Republic
+41154 | Diego Cavalieri | Goalkeeper | Italy
+8425 | W. Hennessey | Goalkeeper | Wales
+8433 | S. Ward | Defender | Ireland Republic
+8498 | A. King | Midfielder | Wales
+8522 | J. O'Shea | Defender | Ireland Republic
+8530 | J. McClean | Midfielder | Ireland Republic
+8531 | D. Meyler | Midfielder | Ireland Republic
+8580 | A. McCarthy | Goalkeeper | England
+41368 | Maurício | Defender | Brazil
+8603 | D. Murphy | Forward | Ireland Republic
+401861 | J. Rodriguez | Midfielder | Panama
+238031 | A. Beiranvand | Goalkeeper | Iran
+238055 | A. Nabbout | Forward | Lebanon
+8688 | S. Church | Forward | Wales
+8744 | G. Whelan | Midfielder | Ireland Republic
+8745 | D. Whitehead | Midfielder | England
+8759 | C. Christie | Defender | Ireland Republic
+8773 | O. Norwood | Midfielder | Northern Ireland
+8797 | C. McLaughlin | Defender | Northern Ireland
+8831 | C. Gunter | Defender | Wales
+125774 | J. Penedo | Goalkeeper | Spain
+8887 | L. Hodson | Defender | England
+94987 | Kim Jin-Hyeon | Goalkeeper | Korea Republic
+8980 | J. Hendrick | Midfielder | Ireland Republic
+9097 | L. Dunk | Defender | England
+107424 | Young-Sun Yun | Defender | Korea Republic
+9127 | S. Vokes | Forward | Wales
+56146 | R. Gíslason | Forward | Iceland
+107523 | Seung-Gyu Kim | Goalkeeper | Korea Republic
+107529 | Yong Lee | Defender | Korea Republic
+9283 | H. Arter | Midfielder | Ireland Republic
+55957 | J. Knudsen | Defender | Denmark
+107623 | Yo-Han Go | Midfielder | Korea Republic
+107651 | Ban-Suk Oh | Defender | Korea Republic
+75014 | B. Bese | Defender | Hungary
+75137 | D. Böde | Forward | Hungary
+9615 | J. Chester | Defender | Wales
+9620 | C. Evans | Midfielder | Northern Ireland
+9622 | L. Rosenior | Defender | Sierra Leone
+105371 | R. Rotan | Midfielder | Ukraine
+75292 | G. Lovrencsics | Midfielder | Hungary
+75331 | D. Dibusz | Goalkeeper | Hungary
+285538 | M. Hosseini | Defender | Iran
+10108 | K. Long | Defender | Ireland Republic
+10214 | J. Meredith | Defender | England
+51625 | Seon-Min Moon | Midfielder | Korea Republic
+58105 | J. Böðvarsson | Forward | Iceland
+105503 | S. Sydorchuk | Midfielder | Ukraine
+33082 | Á. Elek | Midfielder | Hungary
+272829 | R. Cheshmi | Defender | Iran
+240070 | H. Winks | Midfielder | England
+120000 | Mohamed El Shenawy | Goalkeeper | Egypt
+125284 | J. Acosta | Defender | Costa Rica
+11131 | C. Baird | Defender | Northern Ireland
+11150 | S. Sidwell | Midfielder | England
+11270 | S. Morsy | Midfielder | Egypt
+273683 | F. Escobar | Defender | Panama
+241134 | I. Díaz | Forward | Panama
+77521 | A. Gunnarsson | Midfielder | Iceland
+77546 | A. Williams | Defender | Wales
+77548 | J. Allen | Midfielder | Wales
+77550 | L. Britton | Midfielder | England
+77556 | J. Richards | Defender | Wales
+241564 | O. Zinchenko | Midfielder | Ukraine
+204113 | D. Bachmann | Goalkeeper | Austria
+127671 | V. Stojković | Goalkeeper | Serbia
+373054 | Seung-Hyeon Jung | Defender | Korea Republic
+120446 | Ayman Ashraf | Defender | Egypt
+143802 | D. Cotterill | Midfielder | Wales
+140064 | P. Rajković | Goalkeeper | Serbia
+91502 | A. Uribe | Midfielder | Colombia
+62221 | K. Árnason | Defender | Iceland
+61407 | T. Rogić | Midfielder | Serbia
+209567 | Se-Jong Ju | Midfielder | Korea Republic
+373441 | I. Smith | Defender | Costa Rica
+373469 | M. Varešanović | Midfielder | Bosnia-Herzegovina
+242492 | D. Ndong | Midfielder | Gabon
+91002 | O. Murillo | Defender | Colombia
+552555 | A. El Kaabi | Forward | Morocco
+78991 | O. Ebrahimi | Midfielder | Iran
+79038 | M. Mazaheri | Goalkeeper | Iran
+62331 | M. McGovern | Goalkeeper | Northern Ireland
+79098 | R. Rezaeian | Defender | Iran
+79115 | P. Montazeri | Defender | Iran
+284147 | Mohammed Kanno | Midfielder | Saudi Arabia
+144713 | P. Hrošovský | Midfielder | Slovakia
+79320 | M. Taremi | Forward | Iran
+122671 | Mohammad Al Sahlawi | Forward | Saudi Arabia
+135174 | R. Rúnarsson | Goalkeeper | Iceland
+7888 | N. Chalobah | Midfielder | England
+237274 | N. Radonjić | Midfielder | Serbia
+14688 | S. Prödl | Defender | Austria
+14703 | M. Arnautović | Forward | Serbia
+14793 | M. Langerak | Goalkeeper | Australia
+139078 | P. Aquino | Midfielder | Peru
+15196 | Z. Stieber | Midfielder | Hungary
+40787 | Emerson | Defender | Italy
+8032 | Marcos Alonso | Defender | Spain
+114764 | A. Polo | Midfielder | Peru
+245364 | L. Sané | Midfielder | France
+284267 | É. Gutiérrez | Midfielder | Mexico
+3813 | V. Weiss | Forward | Slovakia
+114567 | J. Carvallo | Goalkeeper | United States
+114723 | Y. Yotún | Midfielder | Peru
+16435 | A. Nemec | Forward | Slovakia
+114798 | P. Gallese | Goalkeeper | Peru
+114864 | L. Tejada | Forward | Panama
+122918 | Hussain Al Mogahwi | Midfielder | Saudi Arabia
+377071 | Richarlison | Forward | Brazil
+82230 | J. Greguš | Midfielder | Slovakia
+8247 | T. Cahill | Forward | Samoa
+410024 | L. Rivoira | Defender | Italy
+82359 | J. Šural | Forward | Czech Republic
+336178 | J. Gallardo | Midfielder | Mexico
+82528 | M. Ďuriš | Forward | Slovakia
+49859 | A. Dragović | Defender | Serbia
+82684 | D. Lafata | Forward | Czech Republic
+49971 | M. Bauer | Defender | Austria
+49997 | S. Zuber | Midfielder | Switzerland
+105329 | Y. Rakitskiy | Defender | Ukraine
+8370 | C. Brunt | Midfielder | Northern Ireland
+105331 | V. Shevchuk | Defender | Ukraine
+83082 | M. Škoda | Forward | Czech Republic
+279721 | K. Hinds | Forward | Jamaica
+50503 | N. Aliji | Defender | Switzerland
+361498 | M. Murillo | Defender | Panama
+116293 | H. Cummings | Defender | Panama
+8242 | S. Duffy | Defender | Ireland Republic
+83752 | L. Sânmărtean | Midfielder | Romania
+83753 | N. Stanciu | Midfielder | Romania
+51127 | A. Skúlason | Defender | Iceland
+83953 | O. Hoban | Midfielder | Romania
+18550 | E. Can | Midfielder | Turkey
+83546 | C. Moți | Defender | Romania
+248328 | Mohammed Al Owais | Goalkeeper | Saudi Arabia
+122839 | Osama Hawsawi | Defender | Saudi Arabia
+84536 | D. Grigore | Defender | Romania
+120151 | Sherif Ekramy | Goalkeeper | Egypt
+131576 | J. Calderón | Goalkeeper | Panama
+412919 | J. Rodon | Defender | Wales
+282266 | G. Thomas | Forward | Wales
+20506 | R. Palladino | Forward | Italy
+20593 | R. Pereyra | Midfielder | Argentina
+20606 | S. Romero | Goalkeeper | Italy
+20673 | G. Garics | Defender | Austria
+86325 | Ramiro Funes Mori | Defender | Argentina
+21104 | M. Basha | Midfielder | Albania
+3557 | Jesús Gámez | Defender | Spain
+80019 | S. Dallas | Midfielder | Northern Ireland
+119975 | Mohamed Abdel-Shafi | Defender | Egypt
+119981 | Shikabala | Midfielder | Egypt
+120042 | Saad Samir | Defender | Egypt
+293080 | H. Nagguez | Defender | Tunisia
+120156 | Ahmed Fathy | Defender | Egypt
+120167 | Abdallah Said | Midfielder | Egypt
+107413 | Chul Hong | Defender | Korea Republic
+293128 | A. Khalil | Midfielder | Tunisia
+448210 | E. Álvarez | Defender | Mexico
+120784 | F. Ben Mustapha | Goalkeeper | Tunisia
+120900 | R. Bedoui | Defender | Tunisia
+107548 | Shin-Wook Kim | Forward | Korea Republic
+55988 | C. Bolaños | Midfielder | Costa Rica
+350976 | B. Chilwell | Defender | England
+14826 | H. Eyjólfsson | Defender | Iceland
+115353 | A. Santamaría | Defender | Peru
+241077 | Y. Bárcenas | Midfielder | Panama
+56394 | H. Dalsgaard | Defender | Denmark
+56454 | F. Rønnow | Goalkeeper | Denmark
+112679 | F. Baloy | Defender | Mexico
+74968 | M. Korhut | Defender | Hungary
+375348 | M. Wagué | Defender | Senegal
+8436 | D. Edwards | Midfielder | Wales
+89571 | R. Ruidíaz | Forward | Croatia
+14939 | A. Dejagah | Midfielder | Germany
+351808 | B. Woodburn | Forward | Wales
+282550 | F. Hadergjonaj | Defender | Kosovo
+122561 | Abdullah Al Mayouf | Goalkeeper | Saudi Arabia
+122562 | Yasser Al Mosailem | Goalkeeper | Saudi Arabia
+122568 | Mansour Al Harbi | Defender | Saudi Arabia
+122577 | Taisir Al Jassim | Midfielder | Saudi Arabia
+122651 | Omar Hawsawi | Defender | Saudi Arabia
+9525 | N. McGinn | Midfielder | Northern Ireland
+122749 | Muhannad Asiri | Forward | Saudi Arabia
+125205 | D. Akpeyi | Goalkeeper | Nigeria
+122847 | Salman Al Faraj | Midfielder | Saudi Arabia
+122888 | Yahya Al Shehri | Midfielder | Saudi Arabia
+122940 | Yasir Al Shahrani | Defender | Saudi Arabia
+25430 | M. Sakho | Defender | Senegal
+135784 | D. Livaković | Goalkeeper | Croatia
+25662 | D. Ospina | Goalkeeper | Colombia
+25706 | I. Gueye | Midfielder | Senegal
+25707 | E. Hazard | Forward | Belgium
+386197 | C. Roberts | Defender | Wales
+240906 | F. Schram | Goalkeeper | Iceland
+25854 | K. Zouma | Defender | Central African Republic
+233276 | S. Fridjónsson | Midfielder | Iceland
+125260 | D. Guzmán | Midfielder | Costa Rica
+59003 | R. Márquez | Defender | Spain
+139393 | Abdullah Otayf | Midfielder | Saudi Arabia
+26270 | C. Keșerü | Forward | Romania
+354041 | M. Ben Amor | Midfielder | Tunisia
+354043 | G. Chaalali | Midfielder | Tunisia
+53562 | S. Ghoddos | Forward | Iran
+59083 | G. Gómez | Midfielder | Panama
+86414 | A. Godoy | Midfielder | Panama
+125452 | J. Venegas | Midfielder | Costa Rica
+125510 | L. Moreira | Goalkeeper | Costa Rica
+125512 | F. Calvo | Defender | Costa Rica
+92895 | R. Carroll | Goalkeeper | Northern Ireland
+27412 | C. N'Doye | Midfielder | Senegal
+131862 | L. Ovalle | Defender | Panama
+28094 | A. Badri | Forward | Tunisia
+167241 | A. Rodríguez | Goalkeeper | Panama
+257762 | D. Sánchez | Defender | Colombia
+237836 | V. Amiri | Midfielder | Iran
+257899 | J. Gomez | Defender | Gambia
+28529 | Y. Sabaly | Defender | Senegal
+61360 | D. Vuković | Goalkeeper | Serbia
+61367 | J. Risdon | Defender | Australia
+61390 | M. Ryan | Goalkeeper | England
+32706 | R. Azofeifa | Midfielder | Costa Rica
+8025 | R. Keane | Forward | Ireland Republic
+20596 | G. Torje | Midfielder | Romania
+122615 | Hattan Bahbir | Midfielder | Saudi Arabia
+225324 | R. Kurzawa | Midfielder | Poland
+61492 | D. Petratos | Midfielder | Greece
+258162 | Renato Sanches | Midfielder | São Tomé e Príncipe
+256043 | Hyun-Woo Cho | Goalkeeper | Korea Republic
+258408 | J. Leborgne | Midfielder | France
+94650 | G. Haraguchi | Midfielder | Japan
+94695 | H. Sakai | Defender | Japan
+61949 | M. Lustig | Defender | Sweden
+61962 | Sung-Yeung Ki | Midfielder | Korea Republic
+61988 | S. Davis | Midfielder | Northern Ireland
+62001 | K. Lafferty | Forward | Northern Ireland
+94814 | G. Shōji | Defender | Japan
+217872 | J. Iloki | Midfielder | Congo
+62071 | D. Randolph | Goalkeeper | United States
+21275 | A. Granqvist | Defender | Sweden
+94922 | R. Oshima | Midfielder | Japan
+437417 | Tarek Hamed | Midfielder | Egypt
+133897 | K. N'Diaye | Goalkeeper | Senegal
+62300 | A. Mannus | Goalkeeper | Northern Ireland
+139391 | Motaz Hawsawi | Defender | Saudi Arabia
+54451 | B. Sævarsson | Defender | Iceland
+403613 | D. Arzani | Midfielder | Iran
+62389 | A. Mooy | Midfielder | Netherlands
+95200 | Young-Gwon Kim | Defender | Korea Republic
+95299 | Min-Woo Kim | Midfielder | Korea Republic
+95349 | W. Endo | Defender | Japan
+128214 | A. Mitrović | Forward | Serbia
+95490 | Woo-Young Jung | Midfielder | Korea Republic
+62743 | J. Irvine | Midfielder | Scotland
+94630 | T. Makino | Defender | Japan
+116364 | E. Davis | Defender | Panama
+30320 | O. El Hajjam | Defender | Morocco
+125207 | I. Ezenwa | Goalkeeper | Nigeria
+260001 | K. Achahbar | Forward | Morocco
+125848 | A. Machado | Defender | Panama
+125273 | D. Colindres | Forward | Costa Rica
+125282 | P. Pemberton | Goalkeeper | Costa Rica
+292954 | Mohammed Al Burayk | Defender | Saudi Arabia
+54315 | K. Mbodji | Defender | Senegal
+325910 | N. Loyola | Defender | Peru
+64178 | O. Shehi | Goalkeeper | Albania
+398219 | Ali Al Bulayhi | Defender | Saudi Arabia
+31528 | N. Kanté | Midfielder | Mali
+6509 | Munir | Goalkeeper | Morocco
+64698 | A. Hoxha | Goalkeeper | Albania
+97582 | M. Konaté | Forward | Senegal
+294695 | T. Ndombèlé | Midfielder | Congo DR
+32636 | C. Tosun | Forward | Turkey
+8764 | R. Keogh | Defender | Ireland Republic
+9403 | C. Cathcart | Defender | Northern Ireland
+11135 | A. Hughes | Defender | Northern Ireland
+65254 | K. Wimmer | Defender | Austria
+562846 | M. Adopo | Midfielder | France
+560427 | E. Ercolano | Defender | Italy
+540634 | L. Ndreu | Midfielder | Albania
+531691 | S. Pizzignacco | Goalkeeper | Italy
+531687 | A. Donadello | Defender | Italy
+530879 | G. Figliuzzi | Goalkeeper | Italy
+530642 | B. Kone | Midfielder | Côte d'Ivoire
+485450 | Gabriel Barbosa | Forward | Brazil
+471252 | A. Caiazza | Defender | Italy
+471124 | E. Ferigra | Defender | Spain
+423597 | A. Miceli | Midfielder | Italy
+422570 | L. Peli | Forward | Italy
+422555 | A. Colpani | Midfielder | Italy
+422552 | E. Del Prato | Defender | Italy
+422086 | F. Tsadjout | Forward | Cameroon
+418317 | S. Elia | Forward | Italy
+416011 | A. Fiordaliso | Defender | Italy
+401883 | V. Millico | Forward | Italy
+399181 | T. Bolis | Midfielder | Italy
+360778 | L. Sparandeo | Defender | Italy
+354470 | E. Torrasi | Midfielder | Italy
+20490 | G. Paletta | Defender | Italy
+20610 | D. Gastaldello | Defender | Italy
+45 | G. van der Wiel | Defender | Curaçao
+21235 | K. Cissé | Forward | Italy
+22152 | M. Gazzola | Defender | Italy
+22686 | F. Ceravolo | Forward | Italy
+69610 | D. Čop | Forward | Croatia
+116160 | A. González | Defender | Spain
+21500 | D. Gasparetto | Defender | Italy
+22565 | M. Eramo | Midfielder | Italy
+21306 | D. Maietta | Defender | Italy
+21725 | M. Cremonesi | Defender | Italy
+145344 | F. Melchiorri | Forward | Italy
+16922 | O. Kragl | Midfielder | Germany
+20925 | M. Camporese | Defender | Italy
+658 | S. Armenteros | Forward | Cuba
+37959 | N. Dussenne | Defender | Belgium
+20690 | S. Taïder | Midfielder | Algeria
+40820 | Gabriel | Goalkeeper | Portugal
+21730 | M. Rigione | Defender | Italy
+69658 | P. Brlek | Midfielder | Croatia
+25885 | M. Wagué | Defender | Mali
+22864 | L. Mora | Midfielder | Italy
+21578 | G. Di Chiara | Defender | Italy
+238832 | L. Garritano | Midfielder | Italy
+22889 | D. Zappacosta | Defender | Italy
+134484 | A. Ciciretti | Forward | Italy
+134440 | M. Aramu | Forward | Italy
+138402 | D. Ivan | Midfielder | Slovakia
+23124 | M. Kanoute | Forward | Italy
+137161 | G. Puşcaş | Forward | Romania
+93341 | M. Oikonomou | Defender | Greece
+220341 | R. Chibsah | Midfielder | Italy
+240039 | P. Bochniewicz | Defender | Poland
+252473 | S. Gustafson | Midfielder | Sweden
+262384 | L. Vido | Forward | Italy
+268776 | W. Hoedt | Defender | Netherlands
+270034 | A. Bellemo | Midfielder | Italy
+293198 | A. Romero | Midfielder | Venezuela
+286219 | F. Della Giovanna | Defender | Italy
+298021 | M. Leverbe | Defender | France
+340085 | C. Suljić | Midfielder | Bosnia-Herzegovina
+343273 | Tiago Dias | Forward | Portugal
+345817 | V. Valenčič | Midfielder | Slovenia
+347014 | S. Ciavattini | Defender | Italy
+347019 | A. Marcucci | Midfielder | Italy
+347024 | G. Scamacca | Forward | Italy
+346551 | I. Hagi | Midfielder | Romania
+350991 | N. Abdullahi | Defender | Nigeria
+351009 | F. Melegoni | Midfielder | Italy
+352717 | S. Štefanec | Midfielder | Slovakia
+352722 | Ľ. Tupta | Forward | Slovakia
+352868 | T. Krapikas | Goalkeeper | Lithuania
+361214 | R. Zekhnini | Forward | Norway
+362013 | L. Marković | Forward | Serbia
+364640 | S. Palombi | Forward | Italy
+372079 | P. Hristov | Defender | Bulgaria
+375395 | M. Del Favero | Goalkeeper | Italy
+392383 | F. Brignani | Defender | Italy
+411313 | C. Mutton | Forward | Italy
+386656 | K. Butić | Forward | Croatia
+392384 | L. Marson | Goalkeeper | Italy
+397237 | A. Romagnoli | Goalkeeper | Italy
+399493 | Z. Vanheusden | Defender | Belgium
+405880 | O. Stijepović | Forward | Montenegro
+403264 | M. Kingsley | Midfielder | Nigeria
+403272 | O. Okwonkwo | Forward | Nigeria
+405598 | R. Bellanova | Defender | Italy
+405603 | M. Gabbia | Defender | Italy
+405607 | G. Gori | Forward | Italy
+405608 | A. Pinamonti | Forward | Italy
+404693 | M. Kumbulla | Defender | Albania
+406132 | F. Vaško | Defender | Slovakia
+406142 | M. Tomič | Defender | Slovakia
+412914 | A. Gravillon | Defender | France
+412915 | X. Emmers | Midfielder | Belgium
+415687 | J. Valencia | Midfielder | Colombia
+423147 | D. Coppola | Goalkeeper | Italy
+432680 | M. Ferrini | Defender | Italy
+443962 | L. Loria | Goalkeeper | Italy
+448299 | F. Del Sole | Forward | Italy
+448332 | E. Latte Lath | Forward | Côte d'Ivoire
+456492 | F. Brancolini | Goalkeeper | Italy
+456565 | G. Cuomo | Defender | Italy
+461671 | G. Volpicelli | Midfielder | Italy
+471286 | F. Ravaglia | Goalkeeper | Italy
+471300 | M. De Luca | Forward | Italy
+472363 | D. Kulusevski | Forward | Macedonia FYR
+475573 | L. Valeau | Defender | Italy
+478229 | A. Guarnone | Goalkeeper | Italy
+483978 | G. Borello | Midfielder | Italy
+485014 | E. Vignato | Forward | Brazil
+485463 | A. Donnarumma | Midfielder | Italy
+485464 | Christian Rutjens | Defender | Spain
+486945 | V. Pinto | Forward | Italy
+487020 | N. Zaniolo | Midfielder | Italy
+489124 | G. Frabotta | Defender | Italy
+490626 | M. Cerofolini | Goalkeeper | Italy
+491451 | A. Buongiorno | Defender | Italy
+492463 | A. Tessiore | Midfielder | Italy
+496823 | Pedro Neto | Forward | Portugal
+499834 | F. Pavoni | Goalkeeper | Italy
+503199 | R. Oprut | Defender | Romania
+503517 | G. Boccafoglia | Defender | Italy
+507570 | R. Daga | Goalkeeper | Italy
+507578 | G. Hutvágner | Goalkeeper | Hungary
+507587 | F. Djoulou | Forward | Italy
+511119 | M. Pissardo | Goalkeeper | Italy
+520774 | E. Salcedo | Forward | Colombia
+523085 | R. Sottil | Forward | Italy
+523086 | L. Ranieri | Defender | Italy
+523089 | A. Danzi | Midfielder | Italy
+527518 | P. Giannotti | Midfielder | Italy
+529551 | A. Riccardi | Midfielder | Italy
+531179 | T. Candeloro | Goalkeeper | Switzerland
+532436 | D. Bouah | Defender | Italy
+532651 | M. Scarf | Defender | Ghana
+535708 | M. Lombardoni | Defender | Italy
+535716 | S. Esposito | Midfielder | Italy
+535738 | P. Russo | Midfielder | Italy
+536520 | L. Bruzzi | Goalkeeper | Italy
+540613 | A. Molberg | Defender | Denmark
+544095 | F. Latella | Goalkeeper | Italy
+545472 | N. Cabras | Goalkeeper | Italy
+546326 | L. Seri | Goalkeeper | Italy
+546356 | L. Gagliano | Forward | Italy
+546357 | R. Ladinetti | Midfielder | Italy
+549982 | M. Gasparini | Goalkeeper | Italy
+8301 | J. Hart | Goalkeeper | England
+92864 | O. Karnezis | Goalkeeper | Greece
+20857 | M. Gabbiadini | Forward | Italy
+3348 | Deulofeu | Forward | Spain
+29640 | M. Lemina | Midfielder | France
+447505 | L. Zanimacchia | Forward | Italy
+3424 | Fernando Llorente | Forward | Spain
+15291 | L. Podolski | Forward | Germany
+21100 | A. Ogbonna | Defender | Nigeria
+92899 | J. Holebas | Defender | Greece
+21095 | M. Darmian | Defender | Italy
+20667 | J. Gillet | Goalkeeper | Belgium
+20505 | S. Okaka | Forward | Nigeria
+21160 | M. Britos | Defender | Uruguay
+20855 | E. Schelotto | Defender | Italy
+20620 | Pedro Obiang | Midfielder | Equatorial Guinea
+515791 | K. Taylor | Midfielder | England
+20428 | M. Stekelenburg | Goalkeeper | Netherlands
+20420 | Z. Ibrahimović | Forward | Bosnia-Herzegovina
+8284 | A. Lennon | Midfielder | Ireland Republic
+8747 | P. Crouch | Forward | Ireland Republic
+7944 | W. Rooney | Forward | England
+7879 | T. Walcott | Forward | England
+7882 | P. Čech | Goalkeeper | Czech Republic
+7938 | A. Valencia | Defender | Ecuador
+3350 | Fàbregas | Midfielder | Spain
+20921 | A. Boruc | Goalkeeper | Poland
+7961 | C. Adam | Midfielder | Scotland
+8272 | Y. Kaboul | Defender | Morocco
+15301 | U. Hünemeier | Defender | Germany
+7988 | Y. Cabaye | Midfielder | France
+74 | R. Klavan | Defender | Estonia
+3343 | I. Afellay | Midfielder | Morocco
+8266 | Gomes | Goalkeeper | Brazil
+77536 | M. Vorm | Goalkeeper | Suriname
+107 | E. Pieters | Defender | Netherlands
+8358 | B. Foster | Goalkeeper | England
+8889 | A. Mariappa | Defender | Jamaica
+8245 | P. Jagielka | Defender | Poland
+8239 | L. Baines | Defender | England
+8544 | R. Green | Goalkeeper | England
+8314 | G. Barry | Midfielder | England
+8374 | J. Morrison | Midfielder | Scotland
+8017 | S. Ireland | Midfielder | Ireland Republic
+8319 | J. Milner | Midfielder | England
+77502 | T. Heaton | Goalkeeper | England
+7932 | D. Fletcher | Midfielder | Scotland
+77557 | W. Routledge | Midfielder | Jamaica
+8296 | J. Defoe | Forward | St. Lucia
+8313 | P. Zabaleta | Defender | Spain
+3662 | C. Bravo | Goalkeeper | Spain
+3361 | A. Sánchez | Forward | Chile
+8324 | Y. Touré | Midfielder | England
+8516 | P. Bardsley | Defender | Scotland
+7907 | D. Sturridge | Forward | Jamaica
+7976 | T. Krul | Goalkeeper | Netherlands
+61941 | F. Forster | Goalkeeper | England
+7970 | A. Carroll | Forward | England
+8561 | M. Noble | Midfielder | Ireland Republic
+93084 | E. Jakupovic | Goalkeeper | Switzerland
+8240 | S. Coleman | Defender | Ireland Republic
+116 | G. Wijnaldum | Midfielder | Suriname
+14853 | C. Fuchs | Defender | Austria
+8553 | W. Reid | Defender | Denmark
+7912 | A. Lindegaard | Goalkeeper | Denmark
+62091 | J. Murphy | Midfielder | Scotland
+70092 | S. Defour | Midfielder | Belgium
+25804 | M. Sissoko | Midfielder | France
+26495 | G. Bong | Defender | France
+86308 | C. Yacob | Midfielder | Spain
+8351 | A. Surman | Midfielder | England
+77552 | N. Dyer | Midfielder | Jamaica
+8140 | A. Lallana | Midfielder | England
+8935 | L. Grant | Goalkeeper | England
+7989 | D. Gosling | Midfielder | England
+8752 | J. Walters | Forward | Ireland Republic
+8096 | G. Myhill | Goalkeeper | Wales
+8583 | D. Delaney | Defender | Ireland Republic
+8947 | D. Marney | Midfielder | England
+8391 | J. Speroni | Goalkeeper | Italy
+8627 | B. Watson | Midfielder | England
+8958 | J. Rodriguez | Forward | Spain
+8963 | A. Legzdins | Goalkeeper | Latvia
+8761 | M. Cranie | Defender | Scotland
+15198 | E. Choupo-Moting | Forward | Cameroon
+8731 | R. Shawcross | Defender | Wales
+7892 | David Luiz | Defender | Portugal
+70106 | Eduardo | Goalkeeper | Portugal
+128 | E. Mulder | Goalkeeper | Netherlands
+3278 | Bruno Saltor | Defender | Spain
+7906 | Juan Mata | Midfielder | Spain
+11294 | S. Arfield | Midfielder | Canada
+149019 | D. Simpson | Defender | Jamaica
+25572 | A. Ayew | Forward | Ghana
+8125 | J. Cork | Midfielder | England
+7885 | R. Bertrand | Defender | England
+3928 | Vicente Iborra | Midfielder | Spain
+8336 | K. Naughton | Defender | Ireland Republic
+8554 | J. Tomkins | Defender | England
+8111 | J. Mutch | Midfielder | England
+262 | L. Fer | Midfielder | Curaçao
+8186 | S. Dann | Defender | England
+7853 | K. Gibbs | Defender | England
+8049 | Lee Chung-Yong | Midfielder | Korea Republic
+58978 | G. Cameron | Defender | United States
+8726 | A. Begović | Goalkeeper | Canada
+8143 | M. Schneiderlin | Midfielder | France
+64966 | M. Suttner | Defender | Austria
+9123 | A. Barnes | Forward | England
+25865 | B. Sako | Midfielder | Mali
+25867 | P. Aubameyang | Forward | Gabon
+7855 | L. Koscielny | Defender | Poland
+25798 | E. Capoue | Midfielder | Guadeloupe
+173 | R. van La Parra | Midfielder | Suriname
+105338 | H. Mkhitaryan | Midfielder | Armenia
+25415 | J. Pied | Defender | France
+5281 | A. Nyom | Defender | Cameroon
+8142 | J. Puncheon | Midfielder | Jamaica
+8686 | H. Robson-Kanu | Forward | Wales
+8623 | J. McArthur | Midfielder | Scotland
+8624 | J. McCarthy | Midfielder | Ireland Republic
+8488 | W. Morgan | Defender | Jamaica
+77541 | Àngel Rangel | Defender | Spain
+71 | N. Mäenpää | Goalkeeper | Finland
+8066 | B. Hamer | Goalkeeper | England
+9293 | M. Pugh | Midfielder | England
+9414 | M. Phillips | Midfielder | Scotland
+8416 | G. Murray | Forward | England
+8285 | J. Livermore | Midfielder | England
+8566 | S. Baldock | Forward | England
+8086 | D. Stephens | Midfielder | England
+9279 | S. Francis | Defender | England
+8582 | A. Cresswell | Defender | England
+8903 | T. Deeney | Forward | Jamaica
+7967 | J. Shelvey | Midfielder | England
+38031 | C. Benteke | Forward | Belgium
+61967 | V. Wanyama | Midfielder | Kenya
+192748 | M. James | Midfielder | England
+14796 | C. Löwe | Defender | Germany
+15823 | D. Williams | Midfielder | United States
+3657 | T. Hemed | Forward | Poland
+340 | Cuco Martina | Defender | Curaçao
+8620 | M. Diamé | Midfielder | Senegal
+3577 | S. Rondón | Forward | Venezuela
+4255 | L. Ulloa | Forward | Argentina
+3351 | Kiko Femenía | Defender | Spain
+160 | D. Janmaat | Defender | Netherlands
+471 | W. Bony | Forward | Côte d'Ivoire
+3582 | Adrián | Goalkeeper | Spain
+9285 | C. Daniels | Defender | England
+61961 | B. Kayal | Midfielder | Israel
+7873 | J. Wilshere | Midfielder | England
+7958 | M. Kelly | Defender | England
+3360 | Pedro | Forward | Spain
+21164 | F. Fernández | Defender | Italy
+9227 | M. Ritchie | Midfielder | Scotland
+8221 | J. Ward | Defender | England
+8392 | N. Clyne | Defender | Grenada
+179 | L. Narsingh | Midfielder | Suriname
+8925 | A. Westwood | Midfielder | England
+70085 | E. Mangala | Defender | Belgium
+189821 | M. Zeegelaar | Defender | Suriname
+8959 | J. Stanislas | Midfielder | St. Lucia
+38 | D. Blind | Defender | Netherlands
+101652 | M. Rojo | Defender | Argentina
+7929 | T. Cleverley | Midfielder | England
+9194 | Y. Bolasie | Midfielder | England
+3413 | Ander Herrera | Midfielder | Spain
+8677 | M. Antonio | Forward | Jamaica
+8013 | M. Albrighton | Midfielder | England
+8471 | A. Townsend | Midfielder | England
+9206 | C. Wood | Forward | New Zealand
+9280 | S. Malone | Defender | England
+15526 | P. Groß | Midfielder | Germany
+3327 | Joselu | Forward | Spain
+7922 | C. Smalling | Defender | England
+20441 | E. Lamela | Midfielder | Argentina
+10663 | A. Gray | Forward | Jamaica
+8643 | M. Lowton | Defender | England
+466 | D. Pröpper | Midfielder | Netherlands
+25413 | A. Lacazette | Forward | Guadeloupe
+454 | P. van Aanholt | Defender | Curaçao
+8460 | A. Smith | Defender | England
+8360 | C. Dawson | Defender | England
+11669 | C. Wilson | Forward | Ireland Republic
+8897 | J. Hogg | Midfielder | England
+119630 | I. Slimani | Forward | Algeria
+8495 | D. Drinkwater | Midfielder | England
+38377 | L. Depoitre | Forward | Belgium
+9637 | J. King | Forward | Gambia
+10252 | S. Clucas | Midfielder | England
+25537 | G. Krychowiak | Midfielder | Poland
+25571 | J. Ayew | Forward | Ghana
+4320 | Joel Robles | Goalkeeper | Spain
+25703 | P. Souaré | Defender | Senegal
+9939 | L. Garbutt | Defender | England
+20612 | S. Mustafi | Defender | Albania
+7899 | Oriol Romeu | Midfielder | Spain
+8944 | B. Mee | Defender | England
+8953 | C. Austin | Forward | England
+14870 | J. Matip | Defender | Cameroon
+134 | B. Martins Indi | Defender | Netherlands
+15215 | C. Schindler | Defender | Germany
+61979 | K. Bartley | Defender | Jamaica
+3523 | F. Lejeune | Defender | France
+8826 | K. Darlow | Goalkeeper | Wales
+91381 | J. Izquierdo | Forward | Colombia
+7868 | A. Oxlade-Chamberlain | Midfielder | Jamaica
+8422 | W. Zaha | Midfielder | England
+16122 | E. Kachunga | Forward | Congo DR
+104745 | J. Skalák | Midfielder | Czech Republic
+16436 | C. Quaner | Forward | Ghana
+54762 | F. Ulvestad | Midfielder | Norway
+9623 | R. Brady | Midfielder | Ireland Republic
+9419 | T. Ince | Midfielder | England
+56429 | J. Haugaard | Goalkeeper | Denmark
+25950 | A. Knockaert | Midfielder | Belgium
+8955 | D. Ings | Forward | England
+9277 | S. Cook | Defender | England
+41174 | M. Lanzini | Midfielder | Italy
+14886 | M. Bešić | Midfielder | Bosnia-Herzegovina
+15474 | M. Hefele | Defender | Germany
+8116 | N. Redmond | Midfielder | Ireland Republic
+9532 | S. Berahino | Forward | England
+13451 | C. Goldson | Defender | England
+8136 | J. Stephens | Defender | England
+25785 | S. Aurier | Defender | France
+26150 | R. Mahrez | Midfielder | Algeria
+134351 | B. Afobe | Forward | Congo DR
+56 | D. Klaassen | Midfielder | Netherlands
+120 | J. Locadia | Forward | Curaçao
+92947 | K. Stafylidis | Defender | Greece
+62224 | R. Fraser | Midfielder | Scotland
+26109 | M. Haïdara | Defender | Senegal
+3326 | Jesé Rodríguez | Forward | Spain
+132 | T. Kongolo | Defender | Congo DR
+28292 | A. Doucouré | Midfielder | Mali
+7956 | J. Flanagan | Defender | Ireland Republic
+9179 | N. Wells | Forward | Bermuda
+9433 | J. Tarkowski | Defender | Poland
+8976 | T. Carroll | Midfielder | England
+28291 | T. Bakayoko | Midfielder | Côte d'Ivoire
+13745 | F. Ladapo | Forward | Nigeria
+8501 | J. Schlupp | Defender | Ghana
+134502 | A. Laporte | Defender | Spain
+134102 | N. Aké | Defender | Côte d'Ivoire
+11061 | B. Smith | Defender | England
+62344 | J. Fulton | Midfielder | Scotland
+370 | V. van Dijk | Defender | Netherlands
+284 | M. van der Hoorn | Defender | Netherlands
+70215 | C. Atsu | Midfielder | Ghana
+8833 | J. Lascelles | Defender | England
+86239 | G. Carrillo | Forward | Italy
+4908 | Alberto Moreno | Defender | Spain
+37726 | C. Mbemba | Defender | Congo DR
+212651 | C. Musonda | Midfielder | Zambia
+8992 | P. Gazzaniga | Goalkeeper | Argentina
+9739 | J. Ibe | Midfielder | Nigeria
+8144 | J. Ward-Prowse | Midfielder | England
+9164 | C. Taylor | Defender | England
+12536 | D. Gayle | Forward | Jamaica
+26499 | A. Masuaku | Defender | Congo DR
+15175 | L. Karius | Goalkeeper | Germany
+8290 | A. Pritchard | Midfielder | England
+7919 | M. Keane | Defender | England
+7978 | P. Dummett | Defender | Wales
+8135 | L. Shaw | Defender | England
+14869 | S. Kolašinac | Defender | Bosnia-Herzegovina
+134294 | I. Hayden | Midfielder | Jamaica
+134513 | A. Martial | Forward | Guadeloupe
+8981 | W. Hughes | Midfielder | England
+11078 | T. Smith | Defender | England
+55224 | A. Sørloth | Forward | Norway
+3436 | Javi Manquillo | Defender | Spain
+145692 | O. Niasse | Forward | Senegal
+171166 | M. Macey | Goalkeeper | England
+171283 | C. Chambers | Defender | England
+167145 | Bellerín | Defender | Spain
+214654 | S. Mounié | Forward | France
+215983 | S. Boufal | Midfielder | Morocco
+217078 | D. Amartey | Midfielder | Ghana
+222220 | A. Robertson | Defender | Scotland
+224206 | S. Byram | Defender | England
+230883 | Ayoze Pérez | Forward | Spain
+227756 | J. Boga | Forward | Côte d'Ivoire
+234139 | J. Gorenc-Stankovič | Defender | Slovenia
+234408 | J. Sinclair | Forward | Jamaica
+237020 | Joel Castro | Goalkeeper | Portugal
+239411 | T. Mings | Defender | Barbados
+240270 | F. Woodman | Goalkeeper | England
+240559 | J. Riedewald | Defender | Suriname
+245813 | L. Mousset | Forward | Senegal
+246866 | A. Mawson | Defender | England
+247248 | S. March | Midfielder | England
+252365 | D. Yedlin | Defender | Latvia
+255935 | I. Brown | Forward | Jamaica
+254898 | Kenedy | Midfielder | Brazil
+256998 | E. Bailly | Defender | Côte d'Ivoire
+259531 | E. Hyndman | Midfielder | Portugal
+258141 | E. Rakip | Midfielder | Macedonia FYR
+270828 | G. N'Koudou | Forward | Cameroon
+274482 | J. Coleman | Goalkeeper | England
+274488 | J. Lolley | Midfielder | England
+276059 | C. Mahoney | Midfielder | England
+277002 | F. Diabaté | Forward | Mali
+279709 | K. Palmer | Midfielder | England
+279717 | A. Maitland-Niles | Midfielder | England
+280157 | J. Hugill | Forward | England
+281135 | M. Targett | Defender | England
+283142 | D. Gray | Midfielder | England
+283145 | T. Adarabioyo | Defender | Nigeria
+284476 | N. Vlašić | Midfielder | Croatia
+286825 | J. Kenny | Defender | England
+286831 | D. Solanke | Forward | Nigeria
+288865 | O. McBurnie | Forward | Scotland
+291231 | Toni Martínez | Forward | Spain
+291591 | F. Tomori | Defender | England
+291594 | K. Scott | Midfielder | United States
+291528 | D. Lukebakio | Midfielder | Belgium
+293687 | D. Calvert-Lewin | Forward | England
+293686 | J. Murphy | Midfielder | England
+293823 | R. Burke | Defender | England
+297258 | S. Kaikai | Midfielder | Sierra Leone
+297733 | S. McQueen | Midfielder | England
+302518 | L. Cook | Midfielder | England
+302520 | J. Sims | Midfielder | England
+303357 | P. Billing | Midfielder | Nigeria
+330271 | J. Jach | Defender | Poland
+339789 | Mikel Merino | Midfielder | Spain
+343951 | T. Abraham | Forward | Nigeria
+346071 | O. Burke | Midfielder | Scotland
+346158 | E. Nketiah | Forward | Ghana
+346159 | J. Willock | Midfielder | Montserrat
+346135 | D. Sterling | Defender | Jamaica
+346131 | T. Chalobah | Defender | England
+353236 | T. Davies | Midfielder | England
+353241 | L. Nmecha | Forward | England
+353240 | L. Ndukwu | Forward | Nigeria
+353927 | D. Henry | Goalkeeper | England
+355937 | M. Holgate | Defender | Jamaica
+361843 | S. Hakšabanović | Midfielder | Montenegro
+357712 | C. Carter-Vickers | Defender | United States
+365718 | M. Butcher | Midfielder | England
+365707 | J. Cullen | Midfielder | Ireland Republic
+367326 | H. Souttar | Defender | Scotland
+368352 | K. Sterling | Forward | Jamaica
+370224 | R. Holding | Defender | England
+381290 | A. Palmer | Goalkeeper | England
+379203 | M. Browne | Midfielder | England
+379205 | G. Diangana | Midfielder | Congo DR
+379207 | M. Makasi | Midfielder | England
+379209 | D. Rice | Defender | Ireland Republic
+397096 | J. Osei-Tutu | Defender | Ghana
+393955 | S. Hughes | Midfielder | England
+397163 | A. Tuanzebe | Defender | England
+397168 | T. Fosu-Mensah | Defender | Netherlands
+397174 | S. McTominay | Midfielder | England
+397098 | R. Nelson | Midfielder | Zimbabwe
+399653 | Domingos Quina | Midfielder | Portugal
+399564 | L. Sørensen | Midfielder | Denmark
+399579 | J. Molumby | Midfielder | Ireland Republic
+399517 | J. Leko | Forward | England
+399509 | J. Williams | Defender | England
+399514 | T. Campbell | Forward | England
+399708 | K. Anderson | Forward | England
+401050 | A. Whiteman | Goalkeeper | England
+402884 | K. Walker-Peters | Defender | England
+404397 | Brahim Diaz | Midfielder | Morocco
+413002 | K. Mavropanos | Defender | Greece
+415747 | J. Simpson | Defender | England
+415748 | J. Tymon | Defender | England
+419784 | H. Choudhury | Midfielder | Bangladesh
+423162 | E. Ampadu | Defender | Wales
+433506 | A. Ramsdale | Goalkeeper | England
+434159 | S. Field | Midfielder | England
+442211 | A. Sabiri | Midfielder | Germany
+442310 | K. Wilson | Defender | England
+447043 | A. O'Neill | Midfielder | Northern Ireland
+447205 | P. Foden | Midfielder | England
+447248 | N. Ferguson | Defender | England
+447252 | M. Melbourne | Defender | England
+447254 | R. Harper | Midfielder | England
+447267 | R. Tulloch | Forward | England
+447379 | B. Baningime | Midfielder | England
+447538 | M. Obafemi | Forward | Nigeria
+447762 | N. Trott | Goalkeeper | England
+447782 | J. Mukena | Defender | England
+447812 | T. Edwards | Defender | England
+447963 | B. Johnson | Defender | England
+447965 | T. Oakley-Boothe | Midfielder | Jamaica
+448038 | J. Ngoy | Forward | Belgium
+448708 | H. Barnes | Midfielder | England
+450826 | C. Hudson-Odoi | Midfielder | Ghana
+456053 | J. Foyth | Defender | Spain
+486252 | A. Wan-Bissaka | Defender | Congo DR
+487048 | C. Stewart | Midfielder | England
+487049 | M. Folivi | Forward | Ghana
+491343 | K. Jameson | Defender | England
+497988 | N. Kirby | Midfielder | England
+520317 | J. Eyenga-Lokilo | Forward | Congo DR
+531655 | L. Lumeka | Forward | Congo DR
+532949 | D. McNeil | Midfielder | England
+14728 | B. Schweinsteiger | Midfielder | Germany
+21351 | D. Pudil | Defender | Czech Republic
+77544 | N. Taylor | Defender | Wales
+61963 | J. Ledley | Midfielder | Wales
+8421 | J. Williams | Midfielder | Wales
+3599 | J. Montero | Midfielder | Ecuador
+134911 | S. Tarashaj | Forward | Albania
+28123 | C. N'Jie | Forward | Cameroon
+302640 | C. Masterson | Defender | Ireland Republic
+343729 | R. Kent | Midfielder | England
+20628 | G. Pellè | Forward | Italy
+8658 | S. Quinn | Midfielder | Ireland Republic
+568583 | Juan Cruz | Forward | Spain
+559187 | William | Midfielder | Brazil
+552486 | Rebollo | Goalkeeper | Spain
+500200 | Miguel | Defender | Spain
+86623 | A. Fernández | Midfielder | Spain
+3394 | Bruno Gama | Midfielder | Portugal
+70121 | N. Gaitán | Midfielder | Argentina
+3372 | Aythami Artiles | Defender | Spain
+105024 | N. Gorosito | Defender | Slovakia
+4243 | Verza | Midfielder | Spain
+3468 | Juan Cala | Defender | Spain
+50272 | O. Kayode | Forward | Nigeria
+4329 | A. Arribas | Defender | Spain
+127719 | A. Katai | Midfielder | Serbia
+25472 | C. Bakambu | Forward | Congo DR
+32601 | Bebé | Midfielder | Cape Verde Islands
+4379 | Jonathan Viera | Midfielder | Spain
+6684 | Jony | Midfielder | Spain
+3804 | Álvaro Vázquez | Forward | Spain
+4366 | Hernán | Midfielder | Spain
+114055 | Óscar Romero | Midfielder | Paraguay
+5327 | Miguel Cifuentes | Defender | Spain
+91122 | J. Narváez | Midfielder | Colombia
+4880 | Robert Ibañez | Midfielder | Spain
+3711 | M. Koné | Forward | Côte d'Ivoire
+135113 | A. Hjulsager | Midfielder | Denmark
+6322 | Ander Cantero | Goalkeeper | Spain
+4052 | Chuli | Forward | Spain
+167117 | Ager Aketxe | Midfielder | Spain
+217834 | Luismi Quezada | Defender | Dominican Republic
+240681 | Roberto Olabe | Midfielder | Spain
+247150 | One | Defender | Cameroon
+254188 | Matías Nahuel | Midfielder | Spain
+253551 | W. Montoya | Midfielder | Argentina
+257006 | Mario González | Forward | Spain
+256854 | L. Suárez | Midfielder | Argentina
+263092 | Borja Lasso | Midfielder | Spain
+266312 | E. Cecchini | Midfielder | Italy
+278324 | Carlos Fernández | Forward | Spain
+278248 | Quique Fornos | Defender | Spain
+279570 | Imanol Sarriegi | Midfielder | Spain
+279548 | Sergi | Defender | Spain
+279556 | A. Sané | Midfielder | Senegal
+282442 | Carles Aleñà | Midfielder | Spain
+286030 | K. Bare | Midfielder | Albania
+293857 | Nano | Forward | Spain
+293856 | Dani Molina | Midfielder | Spain
+298385 | Borja Herrera | Defender | Spain
+302547 | Juan Soriano | Goalkeeper | Spain
+302548 | Montoro | Defender | Spain
+339857 | José Arnáiz | Forward | Spain
+344104 | Álvaro Tejero | Defender | Spain
+344056 | Markel Areitio | Goalkeeper | Spain
+344059 | Unai Simón | Goalkeeper | Spain
+344065 | Andoni López | Defender | Spain
+344046 | Oriol Busquets | Midfielder | Spain
+352789 | Óscar Rodríguez | Midfielder | Spain
+352788 | Manu Morlanes | Midfielder | Spain
+352985 | L. Zidane | Goalkeeper | Spain
+357992 | Aitor Ruibal | Forward | Spain
+357981 | Gonzalo Villar | Midfielder | Spain
+359844 | Pastrana | Midfielder | Spain
+364844 | Javi Jiménez | Defender | Spain
+367391 | Toni Moya | Midfielder | Spain
+372515 | Alende | Defender | Spain
+373713 | Christian Rivera | Midfielder | Spain
+376565 | A. Abeid | Defender | Mauritania
+390613 | Xesc Regis | Forward | Spain
+396484 | Carlos Isaac | Defender | Spain
+400549 | Pau Torres | Defender | Spain
+400564 | Darío Poveda | Forward | Spain
+405969 | Adrián López | Goalkeeper | Spain
+405974 | Juan Agüero | Midfielder | Spain
+406460 | Alberto Redondo | Defender | Spain
+408293 | Javi Ontiveros | Midfielder | Spain
+410869 | Aritz	 Castro | Goalkeeper | Spain
+422521 | Giovanni Navarro | Forward | Spain
+424431 | Andoni Zubiaurre | Goalkeeper | Spain
+450650 | Imanol García | Midfielder | Spain
+461173 | F. Feuillassier | Midfielder | Spain
+471984 | Alex Dos Santos | Goalkeeper | Spain
+472489 | Lara | Midfielder | Spain
+473386 | Pampín | Defender | Spain
+476095 | Jose Carlos | Midfielder | Spain
+477352 | Ander Guevara | Midfielder | Spain
+484931 | Leonardo Rocha | Forward | Portugal
+485383 | Álex Mula | Midfielder | Spain
+499843 | Edu Expósito | Midfielder | Spain
+516397 | Mujaid Sadick | Defender | Spain
+517435 | San Bartolomé | Midfielder | Spain
+519095 | Redru | Defender | Spain
+519496 | Fabio González | Midfielder | Spain
+523328 | Ioritz Landeta | Goalkeeper | Spain
+525104 | Vivian | Defender | Spain
+548764 | Fran Vieites | Goalkeeper | Spain
+25816 | G. Ochoa | Goalkeeper | Mexico
+105380 | R. Zozulya | Forward | Ukraine
+275296 | David Costas | Defender | Spain
+282994 | D. Dražić | Midfielder | Serbia
+396513 | Alex Pozo | Midfielder | Spain
+49992 | I. Hajrović | Midfielder | Bosnia-Herzegovina
+20531 | W. Sneijder | Midfielder | Netherlands
+139295 | R. M'Bolhi | Goalkeeper | Algeria
+93331 | K. Mitroglou | Forward | Germany
+25479 | S. Privat | Forward | France
+29590 | E. Bourgaud | Midfielder | France
+29474 | R. Thomas | Defender | France
+26665 | K. Bérigaud | Forward | France
+70171 | E. Imorou | Defender | Benin
+54819 | A. Søderlund | Forward | Norway
+38236 | J. Delaplace | Midfielder | France
+29137 | J. Grimm | Midfielder | France
+54313 | S. Ciss | Defender | Senegal
+29291 | J. Giraudon | Defender | France
+138577 | C. Philipps | Midfielder | Luxembourg
+119448 | Y. Belaïli | Forward | Algeria
+27646 | P. Capelle | Midfielder | France
+29588 | E. Seka | Defender | Guinea
+29314 | R. Adiceam | Goalkeeper | France
+26603 | K. Rimane | Defender | French Guiana
+28314 | C. Hérelle | Defender | Martinique
+28117 | R. Ghezzal | Midfielder | Algeria
+28990 | D. Liénard | Midfielder | France
+29616 | P. Martinez | Defender | Spain
+28055 | Q. Beunardeau | Goalkeeper | France
+28528 | J. Ikoko | Defender | Congo DR
+28230 | A. Tameze | Midfielder | Cameroon
+28866 | K. Azamoum | Midfielder | Algeria
+76201 | Á. Lang | Defender | Hungary
+29641 | B. Pelé | Midfielder | France
+30437 | F. Mollet | Midfielder | France
+30427 | J. Marié | Midfielder | France
+28232 | I. Amadou | Midfielder | France
+29843 | A. Bouka Moutou | Defender | Congo
+28073 | S. Ngom | Forward | Senegal
+27955 | G. Laborde | Forward | France
+28948 | G. Fofana | Midfielder | Mali
+28122 | Y. Benzia | Forward | Algeria
+29748 | F. Chafik | Defender | Morocco
+28335 | R. Aguilar | Defender | Spain
+27959 | T. Touré | Forward | Côte d'Ivoire
+28965 | O. Nguette | Forward | Senegal
+28115 | N. Fekir | Midfielder | Algeria
+135937 | Cafú | Midfielder | Portugal
+28364 | M. Tahrat | Defender | Algeria
+27958 | T. Pellenard | Defender | France
+216614 | C. Martins Pereira | Midfielder | Cape Verde Islands
+207061 | A. Sahibeddine | Forward | France
+207002 | B. Fernández | Forward | Argentina
+209102 | B. Karamoko | Defender | Côte d'Ivoire
+217867 | A. Walongwa | Defender | Congo DR
+217878 | L. Diony | Forward | Martinique
+228963 | H. Traoré | Defender | Mali
+222761 | Afonso Figueiredo | Defender | Portugal
+229198 | H. Manzala | Midfielder | Congo DR
+228981 | B. Bourigeaud | Midfielder | France
+229078 | J. Prior | Goalkeeper | France
+228983 | W. Cyprien | Midfielder | France
+229110 | T. Didillon | Goalkeeper | France
+228946 | M. Cornet | Forward | France
+229140 | Y. Bodiger | Midfielder | France
+229119 | N. Gandi | Midfielder | France
+228936 | F. Escales | Goalkeeper | France
+229124 | A. Hunou | Midfielder | France
+231166 | G. Lloris | Defender | France
+233855 | S. Coulibaly | Defender | France
+235448 | D. Grange | Goalkeeper | France
+240225 | J. Benet | Midfielder | France
+256933 | D. Mboumbouni | Defender | Central African Republic
+257750 | Thiago Maia | Midfielder | Brazil
+260002 | V. Rongier | Midfielder | France
+331918 | D. Bahamboula | Midfielder | Congo
+265128 | M. Macalou | Forward | France
+268659 | L. Pokorný | Defender | Czech Republic
+278513 | J. Tell | Forward | France
+278515 | M. Thiam | Forward | Senegal
+279772 | R. Descamps | Goalkeeper | France
+290119 | M. Niakhaté | Defender | France
+292654 | M. Diakhaby | Defender | France
+331916 | P. Nguinda | Defender | France
+294697 | H. Diallo | Forward | Senegal
+331913 | B. Labeau | Forward | France
+296888 | O. Boscagli | Defender | France
+302908 | A. Ribelin | Midfielder | France
+325781 | J. Lea Siliki | Midfielder | Cameroon
+326946 | R. Coly | Defender | Senegal
+330395 | G. Hein | Midfielder | France
+342088 | R. Souici | Defender | Algeria
+342194 | O. Verdon | Defender | Benin
+344743 | A. Georgen | Defender | France
+347192 | S. Cibois | Goalkeeper | France
+347198 | L. Callegari | Midfielder | Italy
+347277 | A. Katranis | Defender | Greece
+352987 | M. Bernauer | Defender | France
+367041 | Y. Clementia | Goalkeeper | France
+366573 | A. Olliero | Goalkeeper | France
+370093 | E. Owusu | Midfielder | Ghana
+372909 | R. Droehlne | Defender | France
+372547 | G. Nyamsi | Defender | Cameroon
+393214 | V. Rosier | Defender | France
+394009 | Y. Maziz | Midfielder | Morocco
+397029 | A. Bernede | Forward | France
+394577 | C. Faussot | Midfielder | France
+405977 | Jordi Mboula | Forward | Congo
+421809 | V. Marcel | Midfielder | France
+426704 | L. Fournier | Midfielder | France
+421864 | C. Billemaz | Forward | France
+426712 | M. Camara | Midfielder | France
+415917 | Gabriel | Defender | Brazil
+426771 | M. Sivis | Midfielder | France
+421858 | C. Rocchia | Defender | France
+422514 | A. Bongiovanni | Forward | Italy
+436254 | S. Robert | Forward | France
+437057 | D. Khalid | Forward | Morocco
+437238 | A. Laurienté | Forward | France
+437490 | R. Kolo | Forward | France
+453631 | K. Rocha Santos | Midfielder | Cape Verde Islands
+454268 | V. Peugnet | Defender | France
+454388 | B. Mbeumo | Forward | France
+471774 | T. Weah | Forward | France
+472126 | J. Serrano | Defender | France
+472194 | Y. Adli | Midfielder | Algeria
+480145 | A. Tchouaméni | Midfielder | Cameroon
+482153 | B. Rempp | Goalkeeper | France
+486593 | O. Solet | Defender | France
+487983 | D. Lempereur | Defender | France
+489202 | Y. Sari | Midfielder | Turkey
+497354 | A. Pelmard | Defender | France
+499977 | Y. Ammour | Forward | Tunisia
+506850 | S. Sadzoute | Forward | France
+521939 | I. Ganago | Forward | Cameroon
+525231 | B. Hadraoui | Midfielder | France
+543527 | T. Barbet | Defender | France
+25589 | L. Sané | Defender | Senegal
+331914 | S. Mbaé | Defender | France
+25575 | A. Gignac | Forward | France
+493725 | S. Asta | Defender | Germany
+15800 | M. Compper | Defender | France
+15768 | J. Callsen-Bracker | Defender | Germany
+14932 | S. Medojević | Midfielder | Serbia
+8537 | Dong-Won Ji | Forward | Korea Republic
+15031 | S. Sahin-Radlinger | Goalkeeper | Austria
+19118 | P. Klement | Midfielder | Germany
+145014 | O. Bulut | Midfielder | Turkey
+224877 | M. Bähre | Midfielder | Germany
+224484 | F. Palacios | Forward | Spain
+253843 | L. Weinkauf | Goalkeeper | Germany
+253456 | K. Yeboah | Forward | Ghana
+263615 | N. Sessa | Midfielder | Argentina
+266532 | E. Ofori | Midfielder | Ghana
+272285 | M. Pantovic | Forward | Serbia
+275115 | J. Verlaat | Defender | Netherlands
+286403 | T. Jacobsen | Defender | Germany
+286823 | M. Egbo | Defender | Nigeria
+297701 | P. Ochs | Forward | Germany
+302608 | M. Besuschkow | Midfielder | Germany
+329202 | U. Garcia | Defender | Switzerland
+330446 | C. Okoroji | Defender | Nigeria
+337799 | A. Ouahim | Midfielder | Morocco
+337775 | F. Reese | Forward | Germany
+337656 | T. Knöll | Forward | Germany
+349681 | Young-Jae Seo | Defender | Korea Republic
+356872 | F. Dahmen | Goalkeeper | Germany
+366203 | J. Eggestein | Forward | Germany
+366193 | B. Risa | Defender | Norway
+367620 | N. Dorsch | Midfielder | Germany
+379216 | E. Bekiroglu | Forward | Turkey
+382289 | F. Kusič | Defender | Germany
+383237 | M. Čović | Midfielder | Croatia
+391515 | A. Herzog | Midfielder | Germany
+391442 | F. Götze | Defender | Germany
+391603 | S. Ambrosius | Defender | Ghana
+391425 | R. Baku | Midfielder | Congo DR
+391439 | M. Shabani | Midfielder | Germany
+433009 | D. Smarsch | Goalkeeper | Germany
+433100 | L. Mai | Defender | Germany
+448127 | C. Führich | Midfielder | Germany
+448215 | L. Maina | Midfielder | Germany
+448246 | P. Dárdai | Forward | Hungary
+448313 | R. Rösch | Forward | Germany
+471945 | J. Meier | Defender | Germany
+471947 | F. Evina | Forward | Cameroon
+471968 | N. Nartey | Defender | Ghana
+472696 | Sergio Gómez | Midfielder | Spain
+491429 | D. Beyreuther | Defender | Nigeria
+495709 | N. Stierlin | Midfielder | Germany
+503185 | J. Vagnoman | Defender | Germany
+504037 | J. Beyer | Defender | Germany
+520617 | Y. Bisseck | Defender | Germany
+105518 | A. Fedetskiy | Defender | Ukraine
+65124 | L. Hinterseer | Forward | Austria
+74943 | L. Kleinheisler | Midfielder | Hungary
+373384 | D. Franke | Defender | Germany
+221443 | M. Gouaida | Midfielder | Tunisia
+8515 | K. Westwood | Goalkeeper | Ireland Republic
+83970 | V. Găman | Defender | Romania
+97 | A. Isaksson | Goalkeeper | Sweden
+33091 | E. Zengin | Midfielder | Sweden
+32582 | T. Sivok | Defender | Czech Republic
+101607 | T. Necid | Forward | Czech Republic
+82520 | D. Kolář | Midfielder | Czech Republic
+101690 | B. Dzsudzsák | Midfielder | Hungary
+32645 | S. Kaya | Defender | Turkey
+32539 | M. Stoch | Midfielder | Slovakia
+14774 | M. Kadlec | Defender | Czech Republic
+15245 | G. Schildenfeld | Defender | Germany
+3725 | Á. Pintér | Midfielder | Hungary
+50072 | S. Gashi | Midfielder | Albania
+83591 | A. Prepeliță | Midfielder | Romania
+101633 | D. Torbinski | Midfielder | Russia
+99386 | J. Wawrzyniak | Defender | Poland
+1735 | H. Hermannsson | Defender | Iceland
+105332 | D. Srna | Defender | Croatia
+15094 | R. Hubník | Defender | Czech Republic
+92334 | A. Agolli | Defender | Albania
+14744 | W. Kvist | Midfielder | Denmark
+99462 | T. Jodłowiec | Midfielder | Poland
+99438 | M. Pazdan | Defender | Poland
+78488 | M. Kozáčik | Goalkeeper | Slovakia
+51343 | E. Johansson | Defender | Sweden
+104867 | V. Pečovský | Midfielder | Slovakia
+105802 | Taison | Midfielder | Brazil
+83590 | A. Chipciu | Midfielder | Romania
+82510 | D. Limberský | Defender | Czech Republic
+83824 | M. Pintilii | Midfielder | Romania
+99446 | K. Mączyński | Midfielder | Poland
+105595 | E. Khacheridi | Defender | Ukraine
+105606 | D. Garmash | Midfielder | Ukraine
+51398 | O. Lewicki | Midfielder | Poland
+99479 | Ł. Teodorczyk | Forward | Poland
+105715 | M. Shevchenko | Goalkeeper | Ukraine
+134702 | L. Dendoncker | Midfielder | Belgium
+241566 | V. Kovalenko | Midfielder | Ukraine
+54375 | B. Dočkal | Midfielder | Czech Republic
+32803 | S. Šesták | Forward | Slovakia
+32973 | E. Kujović | Forward | Sweden
+83972 | A. Mățel | Defender | Romania
+84017 | A. Popa | Midfielder | Romania
+284470 | A. Ćorić | Midfielder | Croatia
+37724 | R. Juhász | Defender | Hungary
+102382 | T. Priskin | Forward | Hungary
+57644 | H. Hauksson | Defender | Iceland
+101813 | K. Saláta | Defender | Slovakia
+75131 | A. Fiola | Defender | Hungary
+69353 | L. Kalinić | Goalkeeper | Croatia
+99634 | F. Starzyński | Midfielder | Poland
+74958 | N. Nikolić | Forward | Hungary
+11228 | O. Williams | Goalkeeper | Wales
+15206 | G. Király | Goalkeeper | Hungary
+38075 | L. Ciman | Defender | Belgium
+65064 | R. Okotie | Forward | Austria
+56183 | E. Bjarnason | Midfielder | Iceland
+57799 | I. Jónsson | Goalkeeper | Iceland
+8989 | J. Ward | Midfielder | Northern Ireland
+8534 | D. Vaughan | Midfielder | Wales
+354 | K. Németh | Forward | Hungary
+9145 | W. Grigg | Forward | Northern Ireland
+84367 | S. Filip | Defender | Romania
+13492 | G. Williams | Midfielder | Wales
+239982 | L. McCullough | Defender | Northern Ireland
+112542 | José Corona | Goalkeeper | Mexico
+70144 | A. Rodríguez | Defender | Peru
+112777 | H. Ayala | Defender | Mexico
+112813 | A. Talavera | Goalkeeper | Mexico
+112710 | O. Peralta | Forward | Mexico
+8121 | B. Bialkowski | Goalkeeper | Poland
+120898 | A. Mathlouthi | Goalkeeper | Tunisia
+91082 | J. Cuadrado | Goalkeeper | Colombia
+90999 | F. Díaz | Defender | Colombia
+114803 | A. Corzo | Defender | Peru
+86537 | N. Guzmán | Goalkeeper | Argentina
+26668 | S. Khalifa | Forward | Tunisia
+15727 | A. Bouhaddouz | Forward | Germany
+125287 | K. Gutiérrez | Defender | Costa Rica
+120839 | A. Maâloul | Defender | Tunisia
+114736 | C. Cáceda | Goalkeeper | Peru
+114908 | M. Araujo | Defender | Peru
+285583 | A. Tagnaouti | Goalkeeper | Morocco
+361536 | R. Avila | Midfielder | Panama

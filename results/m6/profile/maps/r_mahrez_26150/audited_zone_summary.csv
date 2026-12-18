@@ -1,0 +1,4 @@
+player_id,player_name,scenario,shot_foot,total_historical_shots,total_historical_goals,eligible_historical_shots,shots_inside_zone,goals_inside_zone,inside_zone_conversion_pct,eligible_shots_inside_zone,eligible_goals_inside_zone,eligible_xg_inside_zone,eligible_goals_minus_xg_inside,former_test_shots_inside_zone,former_test_goals_inside_zone,zone_exists,zone_cells,zone_area_m2,peak_x_m,peak_y_m,eligible_shots_within_18m_of_peak,eligible_goals_within_18m_of_peak,former_test_shots_within_18m,former_test_goals_within_18m,peak_kernel_support,peak_kernel_residual
+26150,R. Mahrez,dominant_foot,left,59,10,48,35,5,14.285714285714286,28,5,3.2797963662767295,1.7202036337232705,11,3,True,131,509.444444444444,100.13888888888889,37.0,25,6,10,3,5.220933198734999,0.7289570721161759
+26150,R. Mahrez,weak_foot,right,9,1,7,0,0,0.0,0,0,0.0,0,0,0,False,0,0.0,,,0,0,0,0,0.0,0.0
+26150,R. Mahrez,head_or_other,head_or_other,3,1,2,0,0,0.0,0,0,0.0,0,0,0,False,0,0.0,,,0,0,0,0,0.0,0.0
