@@ -1,0 +1,67 @@
+===== M5 BODY PART XG =====
+
+Features:
+  - Distance to opponent goal
+  - Shot angle
+  - Body part
+
+===== INTERNAL VALIDATION =====
+
+Internal training shots: 4939
+Validation shots: 1646
+
+Model | C | Brier | Log Loss | AUC
+M1    |      | 0.088769 | 0.305811 | 0.751036
+M5    | 0.01 | 0.088274 | 0.304394 | 0.758649
+M5    |  0.1 | 0.087360 | 0.300696 | 0.767108
+M5    |  1.0 | 0.087255 | 0.300234 | 0.769300
+M5    | 10.0 | 0.087247 | 0.300200 | 0.769443
+
+Selected model in validation: M5
+Best M5 regularization C: 10.0
+
+===== OFFICIAL TEST =====
+
+Model | Brier | Log Loss | AUC | xG | Goals
+M1    | 0.084624 | 0.295430 | 0.760623 | 235.415 | 239
+M5    | 0.082275 | 0.288328 | 0.778051 | 237.100 | 239
+
+===== PAIRED BOOTSTRAP =====
+
+Delta Brier M5-M1: -0.00234915
+Brier 95% CI: [-0.00339785057091391, -0.001310982330995219]
+Delta Log Loss M5-M1: -0.00710183
+Log Loss 95% CI: [-0.01005889240572217, -0.0041113674406356585]
+
+Negative differences favor M5.
+
+===== TEST CALIBRATION BY BODY PART =====
+
+Part | Model | Shots | Goals | xG | Goals-xG
+head_or_other   M1     328    36   66.60   -30.60
+head_or_other   M5     328    36   44.14    -8.14
+left_foot       M1     738    85   67.71   +17.29
+left_foot       M5     738    85   74.99   +10.01
+right_foot      M1    1150   118  101.10   +16.90
+right_foot      M5    1150   118  117.97    +0.03
+
+===== BODY PART COEFFICIENTS =====
+
+Left foot odds ratio vs right foot: 0.9289
+Head/other odds ratio vs right foot: 0.4270
+
+These are conditional associations given
+the modeled geometry, not causal effects.
+
+===== LIMITATIONS =====
+
+1. No player-specific corrections in M5.
+2. Body-part effects are additive on log-odds.
+3. M5 does not model body-part interactions
+   with shot position yet.
+4. Tag 403 includes head or other body part.
+5. Defender/goalkeeper positions are absent.
+6. Test data are not used in hyperparameter tuning.
+7. The test set was already inspected during
+   earlier project experiments, so results
+   are exploratory rather than fresh confirmation.

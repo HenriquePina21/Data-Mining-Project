@@ -1,0 +1,109 @@
+===== M5 ABLATION STUDY =====
+
+M5 regularization C: 10.0
+
+Models:
+  M5           geometry + body part
+  M5-G         geometry + body part + global
+  M5-G-matched global lambda matched to M5.1
+  M5.1         geometry + body part + global + local
+
+===== HISTORICAL OOF =====
+
+Usable full training OOF shots: 5192
+Usable internal OOF shots: 3942
+
+===== INTERNAL VALIDATION =====
+
+Model          Brier       Log Loss     xG
+M5            0.087247    0.300200    167.659
+M5-G          0.086796    0.298735    174.628
+M5-G-matched  0.086865    0.298709    171.167
+M5.1          0.086802    0.298501    172.821
+
+Selected model in validation: M5-G
+
+Best M5-G global lambda: 3.0
+
+Best M5.1 configuration:
+  Global lambda: 10.0
+  Local lambda: 10.0
+  Bandwidth: 8.0 m
+
+===== OFFICIAL TEST =====
+
+Model          Brier       Log Loss    AUC        xG
+M5            0.082275    0.288328    0.778051    237.100
+M5-G          0.082752    0.288992    0.776963    249.994
+M5-G-matched  0.082167    0.287548    0.780625    243.468
+M5.1          0.082384    0.288175    0.779151    246.671
+
+===== PAIRED MATCH BOOTSTRAP =====
+
+M5-G minus M5
+  Delta Brier: +0.00047746
+  Brier CI95: [-0.0007371839595727833, 0.001520964809270784]
+  Delta Log Loss: +0.00066434
+  Log Loss CI95: [-0.002985449649038374, 0.004141275910269438]
+
+M5.1 minus M5
+  Delta Brier: +0.00010878
+  Brier CI95: [-0.0008122671677721473, 0.0008640734848318925]
+  Delta Log Loss: -0.00015250
+  Log Loss CI95: [-0.0028439047762704828, 0.002306906707539028]
+
+M5.1 minus M5-G
+  Delta Brier: -0.00036868
+  Brier CI95: [-0.0007263647319769714, -2.456860965349906e-05]
+  Delta Log Loss: -0.00081684
+  Log Loss CI95: [-0.002065353591502866, 0.0004146946640485652]
+
+M5.1 minus M5-G-matched
+  Delta Brier: +0.00021688
+  Brier CI95: [-3.7542169086086564e-05, 0.0004645079029274505]
+  Delta Log Loss: +0.00062734
+  Log Loss CI95: [-9.867864653809252e-05, 0.0013523709986813398]
+
+Negative differences favor the second model.
+
+===== TOP 20 PLAYERS BY TEST SHOTS =====
+
+Player                 Hist  Test  Goals  M5 xG  M5-G xG  M5.1 xG
+Mohamed Salah            85    36     9    4.84     8.20      7.54
+C. Eriksen               49    28     4    1.51     1.87      1.76
+P. Pogba                 30    28     3    1.82     1.25      1.47
+M. Arnautović            36    27     4    4.27     4.93      4.68
+H. Kane                 107    27     5    3.95     4.92      4.90
+Ayoze Pérez              23    24     6    4.20     4.18      4.21
+R. Sterling              41    23     3    4.42     5.43      5.14
+J. Vardy                 31    23     6    4.07     5.52      5.15
+P. Aubameyang             4    23     8    4.99     5.34      5.16
+S. Rondón                52    23     3    2.73     2.53      2.58
+Roberto Firmino          48    22     2    2.30     3.85      3.48
+S. Mounié                18    22     1    2.85     4.35      3.77
+S. Mané                  36    21     3    3.50     3.42      3.46
+K. Iheanacho              6    21     3    2.62     2.02      2.30
+W. Zaha                  43    21     5    3.19     2.97      3.01
+D. Gayle                 31    20     1    3.61     3.87      3.76
+J. Ayew                  37    20     1    1.58     1.47      1.53
+R. Pereyra               14    19     3    2.26     2.37      2.30
+R. Mahrez                38    19     4    1.55     3.22      2.43
+C. Austin                25    19     1    2.33     2.63      2.51
+
+===== INTERPRETATION =====
+
+1. M5-G vs M5 tests whether global player
+   history adds predictive information.
+2. M5.1 vs M5-G tests whether spatial
+   personalization adds information.
+3. M5-G-matched controls for global lambda
+   while testing the local correction.
+4. All models use the same M5 baseline.
+5. All player histories use chronological OOF.
+6. Hyperparameters selected without test outcomes.
+7. The test was already inspected previously;
+   conclusions are exploratory.
+8. More shots do not automatically penalize
+   players; corrections are regularized.
+9. A visual map advantage is not evidence
+   of a statistically significant difference.

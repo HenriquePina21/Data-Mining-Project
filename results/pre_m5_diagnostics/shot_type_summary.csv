@@ -1,0 +1,11 @@
+split,shot_type,body_part,shots,goals,conversion_pct
+train,Shot,right_foot,3260,328,10.0613
+train,Shot,left_foot,2082,211,10.1345
+test,Shot,right_foot,1089,115,10.5601
+train,Shot,head_or_other,989,142,14.3579
+test,Shot,left_foot,703,82,11.6643
+test,Shot,head_or_other,328,36,10.9756
+train,Free kick shot,right_foot,155,9,5.8065
+train,Free kick shot,left_foot,99,3,3.0303
+test,Free kick shot,right_foot,61,3,4.918
+test,Free kick shot,left_foot,35,3,8.5714

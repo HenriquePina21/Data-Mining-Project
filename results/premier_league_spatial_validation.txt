@@ -1,0 +1,531 @@
+===== SPATIAL FEATURE VALIDATION =====
+
+total_shots: 8881
+non_penalty_shots: 8801
+non_penalty_goals: 932
+penalties: 80
+angles_ge_90: 61
+distances_lt_2m: 5
+x_equals_100: 1
+x_below_50: 11
+distances_gt_60m: 6
+
+Total flagged observations: 73
+
+Min distance: 1.2510
+Max distance: 80.9215
+Min angle: 0.9547
+Max angle: 180.0000
+
+===== FLAGGED REMATES =====
+
+Event: 178084506
+Match: 2499727
+Type: Shot
+Goal: 1
+Features: {'x': 99, 'y': 52, 'distance_to_goal_m': 1.7182, 'shot_angle_deg': 143.6484}
+Reasons: Angle >= 90 degrees, Distance < 2 metres
+
+Event: 179987729
+Match: 2499736
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 48, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 186567093
+Match: 2499758
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 187987000
+Match: 2499763
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 190071504
+Match: 2499772
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 47, 'distance_to_goal_m': 2.9277, 'shot_angle_deg': 107.4228}
+Reasons: Angle >= 90 degrees
+
+Event: 190079820
+Match: 2499773
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 190069551
+Match: 2499774
+Type: Shot
+Goal: 1
+Features: {'x': 100, 'y': 47, 'distance_to_goal_m': 2.04, 'shot_angle_deg': 180.0}
+Reasons: Angle >= 90 degrees, X equals 100
+
+Event: 192224015
+Match: 2499784
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 51, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 192328019
+Match: 2499786
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 192333093
+Match: 2499787
+Type: Shot
+Goal: 1
+Features: {'x': 99, 'y': 52, 'distance_to_goal_m': 1.7182, 'shot_angle_deg': 143.6484}
+Reasons: Angle >= 90 degrees, Distance < 2 metres
+
+Event: 196354031
+Match: 2499796
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 52, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 198450283
+Match: 2499804
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 51, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 200656972
+Match: 2499818
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 203362555
+Match: 2499820
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 203362665
+Match: 2499820
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 48, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 202850984
+Match: 2499828
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 206760695
+Match: 2499836
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 52, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 209058826
+Match: 2499843
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 48, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 208781710
+Match: 2499848
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 51, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 210484394
+Match: 2499856
+Type: Shot
+Goal: 1
+Features: {'x': 44, 'y': 40, 'distance_to_goal_m': 59.1919, 'shot_angle_deg': 7.0301}
+Reasons: X below 50
+
+Event: 210513255
+Match: 2499857
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 211065594
+Match: 2499860
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 51, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 211066178
+Match: 2499860
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 49, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 211407478
+Match: 2499865
+Type: Shot
+Goal: 1
+Features: {'x': 99, 'y': 52, 'distance_to_goal_m': 1.7182, 'shot_angle_deg': 143.6484}
+Reasons: Angle >= 90 degrees, Distance < 2 metres
+
+Event: 213395832
+Match: 2499873
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 52, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 213396588
+Match: 2499873
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 51, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 213058497
+Match: 2499877
+Type: Shot
+Goal: 0
+Features: {'x': 52, 'y': 99, 'distance_to_goal_m': 60.4184, 'shot_angle_deg': 5.7921}
+Reasons: Distance > 60 metres
+
+Event: 214211648
+Match: 2499879
+Type: Free kick shot
+Goal: 0
+Features: {'x': 46, 'y': 57, 'distance_to_goal_m': 56.8995, 'shot_angle_deg': 7.3353}
+Reasons: X below 50
+
+Event: 214492073
+Match: 2499885
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 214482460
+Match: 2499886
+Type: Free kick shot
+Goal: 0
+Features: {'x': 46, 'y': 97, 'distance_to_goal_m': 65.0871, 'shot_angle_deg': 5.6132}
+Reasons: Distance > 60 metres, X below 50
+
+Event: 215450377
+Match: 2499889
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 215158961
+Match: 2499897
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 217639955
+Match: 2499909
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 46, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 217522395
+Match: 2499914
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 52, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 217483919
+Match: 2499916
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 218666732
+Match: 2499938
+Type: Shot
+Goal: 0
+Features: {'x': 45, 'y': 52, 'distance_to_goal_m': 57.766, 'shot_angle_deg': 7.2487}
+Reasons: X below 50
+
+Event: 220642888
+Match: 2499946
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 50, 'distance_to_goal_m': 2.1, 'shot_angle_deg': 120.3081}
+Reasons: Angle >= 90 degrees
+
+Event: 222291352
+Match: 2499949
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 46, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 225255000
+Match: 2499964
+Type: Shot
+Goal: 0
+Features: {'x': 42, 'y': 27, 'distance_to_goal_m': 62.8762, 'shot_angle_deg': 6.4552}
+Reasons: Distance > 60 metres, X below 50
+
+Event: 226098938
+Match: 2499973
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 50, 'distance_to_goal_m': 2.1, 'shot_angle_deg': 120.3081}
+Reasons: Angle >= 90 degrees
+
+Event: 227471899
+Match: 2499981
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 51, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 227348379
+Match: 2499988
+Type: Shot
+Goal: 0
+Features: {'x': 45, 'y': 24, 'distance_to_goal_m': 60.3957, 'shot_angle_deg': 6.6347}
+Reasons: Distance > 60 metres, X below 50
+
+Event: 230775855
+Match: 2499992
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 53, 'distance_to_goal_m': 2.9277, 'shot_angle_deg': 107.4228}
+Reasons: Angle >= 90 degrees
+
+Event: 230355093
+Match: 2499995
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 49, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 233483985
+Match: 2500012
+Type: Shot
+Goal: 0
+Features: {'x': 47, 'y': 52, 'distance_to_goal_m': 55.6666, 'shot_angle_deg': 7.5212}
+Reasons: X below 50
+
+Event: 234993031
+Match: 2500019
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 50, 'distance_to_goal_m': 2.1, 'shot_angle_deg': 120.3081}
+Reasons: Angle >= 90 degrees
+
+Event: 234993675
+Match: 2500019
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 51, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 234975820
+Match: 2500021
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 52, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 250347916
+Match: 2500026
+Type: Shot
+Goal: 1
+Features: {'x': 99, 'y': 51, 'distance_to_goal_m': 1.251, 'shot_angle_deg': 146.9896}
+Reasons: Angle >= 90 degrees, Distance < 2 metres
+
+Event: 238853168
+Match: 2500032
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 238933183
+Match: 2500033
+Type: Shot
+Goal: 0
+Features: {'x': 47, 'y': 50, 'distance_to_goal_m': 55.65, 'shot_angle_deg': 7.5256}
+Reasons: X below 50
+
+Event: 240738363
+Match: 2500039
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 54, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 241085345
+Match: 2500040
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 241085483
+Match: 2500040
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 50, 'distance_to_goal_m': 2.1, 'shot_angle_deg': 120.3081}
+Reasons: Angle >= 90 degrees
+
+Event: 240843588
+Match: 2500044
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 46, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 240778487
+Match: 2500045
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 48, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 242802631
+Match: 2500050
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 242802840
+Match: 2500050
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 46, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 243242198
+Match: 2500053
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 49, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 243679724
+Match: 2500058
+Type: Shot
+Goal: 0
+Features: {'x': 41, 'y': 10, 'distance_to_goal_m': 67.6583, 'shot_angle_deg': 5.6739}
+Reasons: Distance > 60 metres, X below 50
+
+Event: 243680266
+Match: 2500058
+Type: Free kick shot
+Goal: 0
+Features: {'x': 23, 'y': 45, 'distance_to_goal_m': 80.9215, 'shot_angle_deg': 5.1748}
+Reasons: Distance > 60 metres, X below 50
+
+Event: 245378126
+Match: 2500060
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 51, 'distance_to_goal_m': 2.2074, 'shot_angle_deg': 119.0067}
+Reasons: Angle >= 90 degrees
+
+Event: 245422302
+Match: 2500065
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 245522801
+Match: 2500066
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 46, 'distance_to_goal_m': 3.4363, 'shot_angle_deg': 95.8951}
+Reasons: Angle >= 90 degrees
+
+Event: 244989082
+Match: 2500068
+Type: Shot
+Goal: 0
+Features: {'x': 47, 'y': 55, 'distance_to_goal_m': 55.7538, 'shot_angle_deg': 7.4979}
+Reasons: X below 50
+
+Event: 247229516
+Match: 2500069
+Type: Shot
+Goal: 0
+Features: {'x': 97, 'y': 50, 'distance_to_goal_m': 3.15, 'shot_angle_deg': 98.5658}
+Reasons: Angle >= 90 degrees
+
+Event: 247238973
+Match: 2500074
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 52, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 249219483
+Match: 2500079
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 249954877
+Match: 2500080
+Type: Shot
+Goal: 1
+Features: {'x': 99, 'y': 51, 'distance_to_goal_m': 1.251, 'shot_angle_deg': 146.9896}
+Reasons: Angle >= 90 degrees, Distance < 2 metres
+
+Event: 249300588
+Match: 2500087
+Type: Shot
+Goal: 0
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees
+
+Event: 251664795
+Match: 2500091
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 52, 'distance_to_goal_m': 3.431, 'shot_angle_deg': 94.0275}
+Reasons: Angle >= 90 degrees
+
+Event: 251693020
+Match: 2500094
+Type: Shot
+Goal: 1
+Features: {'x': 97, 'y': 51, 'distance_to_goal_m': 3.2226, 'shot_angle_deg': 97.4391}
+Reasons: Angle >= 90 degrees
+
+Event: 251693415
+Match: 2500094
+Type: Shot
+Goal: 1
+Features: {'x': 98, 'y': 48, 'distance_to_goal_m': 2.5019, 'shot_angle_deg': 114.9017}
+Reasons: Angle >= 90 degrees

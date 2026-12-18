@@ -1,0 +1,264 @@
+{
+  "model": "M6 Global Spatial xG",
+  "integrity": {
+    "train_end": "2018-03-03T14:30:00+00:00",
+    "test_start": "2018-03-03T15:00:00+00:00",
+    "official_test_size": 2216,
+    "eligible_test_size": 2215,
+    "excluded_test_shots": 1
+  },
+  "train_shots": 31562,
+  "validation_shots": 6304,
+  "test_shots": 2215,
+  "validation_boundary": "2018-01-20T17:30:00+00:00",
+  "all_validation_results": [
+    {
+      "model": "M6-A",
+      "configuration": 1,
+      "parameters": {
+        "max_leaf_nodes": 7,
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 640.9340055586806,
+        "brier": 0.08205614150465135,
+        "log_loss": 0.2876895205827148,
+        "auc": 0.7693242635808837
+      }
+    },
+    {
+      "model": "M6-A",
+      "configuration": 2,
+      "parameters": {
+        "max_leaf_nodes": 15,
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 641.0543724246598,
+        "brier": 0.08222202862696588,
+        "log_loss": 0.2889139444167673,
+        "auc": 0.7654361685437343
+      }
+    },
+    {
+      "model": "M6-A",
+      "configuration": 3,
+      "parameters": {
+        "max_leaf_nodes": 15,
+        "max_iter": 250,
+        "learning_rate": 0.035,
+        "min_samples_leaf": 150,
+        "l2_regularization": 30.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 641.9943679741749,
+        "brier": 0.08211582338236552,
+        "log_loss": 0.2881900543280293,
+        "auc": 0.7673206882055209
+      }
+    },
+    {
+      "model": "M6-A",
+      "configuration": 4,
+      "parameters": {
+        "max_leaf_nodes": 25,
+        "max_iter": 200,
+        "learning_rate": 0.035,
+        "min_samples_leaf": 150,
+        "l2_regularization": 30.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 642.1684081581208,
+        "brier": 0.08220254814476867,
+        "log_loss": 0.28862030032826147,
+        "auc": 0.7660650472796696
+      }
+    },
+    {
+      "model": "M6-B",
+      "configuration": 1,
+      "parameters": {
+        "max_leaf_nodes": 7,
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 639.2703225798721,
+        "brier": 0.08205480325634619,
+        "log_loss": 0.2880824116235093,
+        "auc": 0.7672815321041668
+      }
+    },
+    {
+      "model": "M6-B",
+      "configuration": 2,
+      "parameters": {
+        "max_leaf_nodes": 15,
+        "max_iter": 200,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 640.3159868268217,
+        "brier": 0.08244900228922,
+        "log_loss": 0.2903538179210756,
+        "auc": 0.7624801474597611
+      }
+    },
+    {
+      "model": "M6-B",
+      "configuration": 3,
+      "parameters": {
+        "max_leaf_nodes": 15,
+        "max_iter": 250,
+        "learning_rate": 0.035,
+        "min_samples_leaf": 150,
+        "l2_regularization": 30.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 640.317811997859,
+        "brier": 0.08230542644040374,
+        "log_loss": 0.2894497226115105,
+        "auc": 0.7634071946161419
+      }
+    },
+    {
+      "model": "M6-B",
+      "configuration": 4,
+      "parameters": {
+        "max_leaf_nodes": 25,
+        "max_iter": 200,
+        "learning_rate": 0.035,
+        "min_samples_leaf": 150,
+        "l2_regularization": 30.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 639.3603874988087,
+        "brier": 0.08248275565672214,
+        "log_loss": 0.2901122558835204,
+        "auc": 0.761966885050121
+      }
+    }
+  ],
+  "best_by_type": {
+    "M6-A": {
+      "model": "M6-A",
+      "configuration": 1,
+      "parameters": {
+        "max_leaf_nodes": 7,
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 640.9340055586806,
+        "brier": 0.08205614150465135,
+        "log_loss": 0.2876895205827148,
+        "auc": 0.7693242635808837
+      }
+    },
+    "M6-B": {
+      "model": "M6-B",
+      "configuration": 1,
+      "parameters": {
+        "max_leaf_nodes": 7,
+        "max_iter": 150,
+        "learning_rate": 0.05,
+        "min_samples_leaf": 100,
+        "l2_regularization": 10.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 639.2703225798721,
+        "brier": 0.08205480325634619,
+        "log_loss": 0.2880824116235093,
+        "auc": 0.7672815321041668
+      }
+    }
+  },
+  "selected_configuration": {
+    "model": "M6-B",
+    "configuration": 1,
+    "parameters": {
+      "max_leaf_nodes": 7,
+      "max_iter": 150,
+      "learning_rate": 0.05,
+      "min_samples_leaf": 100,
+      "l2_regularization": 10.0
+    },
+    "metrics": {
+      "shots": 6304,
+      "goals": 671,
+      "xg": 639.2703225798721,
+      "brier": 0.08205480325634619,
+      "log_loss": 0.2880824116235093,
+      "auc": 0.7672815321041668
+    }
+  },
+  "official_test": {
+    "shots": 2215,
+    "goals": 239,
+    "xg": 239.81334035591107,
+    "brier": 0.08195903812102832,
+    "log_loss": 0.28476430593280333,
+    "auc": 0.786457362830959
+  },
+  "test_calibration_by_finish_type": [
+    {
+      "finish_type": "dominant_foot",
+      "shots": 1484,
+      "goals": 154,
+      "xg": 147.5873007647633,
+      "brier": 0.07696180974789182,
+      "log_loss": 0.2707698523212633,
+      "auc": 0.795369104579631
+    },
+    {
+      "finish_type": "weak_foot",
+      "shots": 403,
+      "goals": 49,
+      "xg": 48.49352815279795,
+      "brier": 0.09156799539205503,
+      "log_loss": 0.30815339946444426,
+      "auc": 0.7953418655597833
+    },
+    {
+      "finish_type": "head_or_other",
+      "shots": 328,
+      "goals": 36,
+      "xg": 43.73251143834979,
+      "brier": 0.09276232204026846,
+      "log_loss": 0.319343465890956,
+      "auc": 0.7181316590563166
+    }
+  ]
+}

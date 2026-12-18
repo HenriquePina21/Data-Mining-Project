@@ -1,0 +1,145 @@
+{
+  "model": "M2 Player Historical xG",
+  "player_id": 8717,
+  "train_shots": 6585,
+  "test_shots": 2216,
+  "selected_player_train_shots": 145,
+  "selected_player_test_shots": 27,
+  "tuning": {
+    "boundary": "2017-12-26T12:30:00+00:00",
+    "internal_train_shots": 4441,
+    "player_history_shots": 102,
+    "player_validation_shots": 43,
+    "history_goals": 14,
+    "validation_goals": 8,
+    "validation_results": [
+      {
+        "lambda": null,
+        "delta": 0.0,
+        "odds_multiplier": 1.0,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 6.9207059694369715,
+        "brier": 0.10153574852832702,
+        "log_loss": 0.32534139474424617,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 200.0,
+        "delta": 0.01612080337277438,
+        "odds_multiplier": 1.0162514445931774,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 6.99570298311864,
+        "brier": 0.10130389485698553,
+        "log_loss": 0.32495080457147413,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 100.0,
+        "delta": 0.030913659435454648,
+        "odds_multiplier": 1.0313964486903902,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 7.0650444873869915,
+        "brier": 0.10109857753019155,
+        "log_loss": 0.3246172194838747,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 50.0,
+        "delta": 0.057066149882960715,
+        "odds_multiplier": 1.0587258426697412,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 7.188860892788421,
+        "brier": 0.10075342442016988,
+        "log_loss": 0.32408615481051767,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 25.0,
+        "delta": 0.09864404114411289,
+        "odds_multiplier": 1.1036733673200714,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 7.388945590320232,
+        "brier": 0.10025317552888563,
+        "log_loss": 0.32339825462984134,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 10.0,
+        "delta": 0.1738265172762853,
+        "odds_multiplier": 1.1898491296465048,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 7.760899383393666,
+        "brier": 0.09950849460995369,
+        "log_loss": 0.3226531254852421,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 5.0,
+        "delta": 0.23135763438797002,
+        "odds_multiplier": 1.260309889016348,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 8.05441098620299,
+        "brier": 0.09908718094959361,
+        "log_loss": 0.32252871280301193,
+        "roc_auc": 0.8946428571428573
+      },
+      {
+        "lambda": 0.0,
+        "delta": 0.3399445998601086,
+        "odds_multiplier": 1.404869758426512,
+        "shots": 43,
+        "actual_goals": 8,
+        "expected_goals": 8.629513306279442,
+        "brier": 0.09867462296963564,
+        "log_loss": 0.3233864424194391,
+        "roc_auc": 0.8946428571428573
+      }
+    ],
+    "best_lambda": 0.0,
+    "best_validation_brier": 0.09867462296963564
+  },
+  "player_history": {
+    "shots": 145,
+    "goals": 22,
+    "geometric_xg": 17.8376833990922,
+    "goals_minus_xg": 4.1623166009078005,
+    "delta": 0.2803242878707418,
+    "odds_multiplier": 1.3235589568664168
+  },
+  "m1": {
+    "shots": 27,
+    "actual_goals": 5,
+    "expected_goals": 3.6188018415852254,
+    "brier": 0.15357169805824988,
+    "log_loss": 0.4789745344544907,
+    "roc_auc": 0.6454545454545455,
+    "pi95": [
+      1,
+      7
+    ]
+  },
+  "m2": {
+    "shots": 27,
+    "actual_goals": 5,
+    "expected_goals": 4.495257946198089,
+    "brier": 0.1521449737122238,
+    "log_loss": 0.4690571956593698,
+    "roc_auc": 0.6454545454545455,
+    "pi95": [
+      1,
+      8
+    ]
+  },
+  "differences_m2_minus_m1": {
+    "brier": -0.001426724346026087,
+    "log_loss": -0.009917338795120856,
+    "expected_goals": 0.8764561046128638
+  }
+}

@@ -1,0 +1,82 @@
+===== M6 ABLATION STUDY =====
+
+Test shots: 2215
+Test goals: 239
+
+===== FIXED CONFIGURATION =====
+{"global_lambda": 30.0, "type_lambda": 60.0, "bandwidth_m": 6.0, "local_lambda": 10.0}
+
+===== INTERNAL VALIDATION =====
+M6-Global         Brier=0.082055 LogLoss=0.288082
+M6-Player         Brier=0.081982 LogLoss=0.287779
+M6-Player-Type    Brier=0.081973 LogLoss=0.287728
+M6-H              Brier=0.081944 LogLoss=0.287586
+
+===== OFFICIAL TEST =====
+M6-Global         Brier=0.081959 LogLoss=0.284764 AUC=0.786457 xG=239.813
+M6-Player         Brier=0.081940 LogLoss=0.284435 AUC=0.787792 xG=242.411
+M6-Player-Type    Brier=0.081938 LogLoss=0.284419 AUC=0.787985 xG=242.996
+M6-H              Brier=0.082001 LogLoss=0.284614 AUC=0.787546 xG=244.255
+
+===== MATCH-PAIRED BOOTSTRAP =====
+
+Delta = candidate - reference
+Negative loss difference favors candidate.
+
+M6-Global -> M6-Player
+  Brier delta: -0.00001900
+  Brier CI95: [-0.00030235, +0.00021777]
+  LogLoss delta: -0.00032884
+  LogLoss CI95: [-0.00118737, +0.00042284]
+
+M6-Player -> M6-Player-Type
+  Brier delta: -0.00000226
+  Brier CI95: [-0.00008263, +0.00007187]
+  LogLoss delta: -0.00001673
+  LogLoss CI95: [-0.00025165, +0.00021150]
+
+M6-Player-Type -> M6-H
+  Brier delta: +0.00006311
+  Brier CI95: [-0.00010901, +0.00023129]
+  LogLoss delta: +0.00019522
+  LogLoss CI95: [-0.00034284, +0.00071587]
+
+M6-Global -> M6-H
+  Brier delta: +0.00004185
+  Brier CI95: [-0.00043373, +0.00046518]
+  LogLoss delta: -0.00015034
+  LogLoss CI95: [-0.00158555, +0.00119361]
+
+===== SPATIAL RELIABILITY =====
+
+Mean absolute local log-odds correction: 0.023977
+Median absolute local correction: 0.012826
+Mean effective local shots: 5.86
+Median effective local shots: 4.32
+No local history: 9.30%
+Under 3 effective local shots: 37.65%
+
+===== RELIABILITY BUCKETS =====
+0        shots= 206 local_vs_type_Brier=+0.0000000
+[1,3)    shots= 628 local_vs_type_Brier=+0.0000303
+[3,10)   shots=1027 local_vs_type_Brier=+0.0000013
+10+      shots= 354 local_vs_type_Brier=+0.0003373
+
+===== INTERPRETATION NOTES =====
+
+All stages use the same test shots.
+All correction strengths are held fixed.
+The same previously fitted offsets are reused.
+
+The spatial reliability statistic measures
+the effective number of weighted neighbors.
+It is not the number of independent goals
+or a formal confidence interval.
+
+Spatial results are conditioned on the
+global/player/type offset estimation.
+This is an incremental ablation, not a
+fully independent model selection study.
+
+Multiple comparisons are exploratory.
+Do not retune the model using test results.

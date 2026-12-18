@@ -1,0 +1,31 @@
+{
+  "model": "M1.1 Geometric Multi-League",
+  "training_dataset": "Multileague",
+  "test_dataset": "Premier League 2017/18",
+  "features": [
+    "distance_to_goal_m",
+    "shot_angle_deg"
+  ],
+  "train_shots": 30171,
+  "test_shots": 2216,
+  "train_goals": 3068,
+  "test_goals": 239,
+  "brier": 0.08463505675933386,
+  "log_loss": 0.2954350437832753,
+  "roc_auc": 0.761005750228041,
+  "predicted_goals": 237.06122483448837,
+  "actual_goals": 239,
+  "ece": 0.00841823339782751,
+  "coefficients": {
+    "intercept": -1.7515190635226032,
+    "distance": -0.07499064371406595,
+    "angle": 0.028121869751440952
+  },
+  "high_xg_030_060": {
+    "shots": 82,
+    "goals": 40,
+    "mean_xg": 0.39446746653496956,
+    "conversion": 0.4878048780487805,
+    "residual_pp": 9.333741151381092
+  }
+}

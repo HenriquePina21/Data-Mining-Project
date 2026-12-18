@@ -1,0 +1,212 @@
+===== PREMIER LEAGUE TRAIN/TEST DIAGNOSTIC =====
+
+Dataset: Premier League 2017/18
+Model: M1 geometric xG (distance + angle)
+Split: chronological ~75/25
+
+Train shots: 6585
+Test shots: 2216
+Train matches: 281
+Test matches: 99
+
+Train goals: 693
+Test goals: 239
+
+===== OVERALL CONVERSION =====
+
+Train conversion: 10.52%
+Test conversion: 10.79%
+
+Train mean xG: 10.53%
+Test mean xG: 10.62%
+
+Train residual (observed - predicted): -0.00 pp
+Test residual (observed - predicted): +0.16 pp
+
+NOTE: Training predictions are in-sample.
+They are used only for diagnostics, not independent evaluation.
+
+Bootstrap intervals resample complete matches.
+Intervals that include zero are compatible with
+no conversion difference at this uncertainty level.
+They do not prove equality or a variance-only cause.
+
+===== CONVERSION BY XG =====
+
+Group: 0-0.05
+  Train: 2397 shots, 65 goals, conversion=2.71%, mean_xG=2.99%
+  Test:  783 shots, 23 goals, conversion=2.94%, mean_xG=3.01%
+  Conversion difference (test - train): +0.23 pp
+  Bootstrap 95% CI: [-1.09 pp, +1.62 pp]
+  Test calibration residual (observed - predicted): -0.08 pp
+
+Group: 0.05-0.1
+  Train: 1705 shots, 124 goals, conversion=7.27%, mean_xG=7.42%
+  Test:  580 shots, 43 goals, conversion=7.41%, mean_xG=7.40%
+  Conversion difference (test - train): +0.14 pp
+  Bootstrap 95% CI: [-2.33 pp, +2.67 pp]
+  Test calibration residual (observed - predicted): +0.02 pp
+
+Group: 0.1-0.2
+  Train: 1642 shots, 247 goals, conversion=15.04%, mean_xG=13.97%
+  Test:  579 shots, 79 goals, conversion=13.64%, mean_xG=14.01%
+  Conversion difference (test - train): -1.40 pp
+  Bootstrap 95% CI: [-4.86 pp, +2.01 pp]
+  Test calibration residual (observed - predicted): -0.36 pp
+
+Group: 0.2-0.3
+  Train: 510 shots, 123 goals, conversion=24.12%, mean_xG=24.32%
+  Test:  177 shots, 41 goals, conversion=23.16%, mean_xG=24.53%
+  Conversion difference (test - train): -0.95 pp
+  Bootstrap 95% CI: [-7.71 pp, +5.97 pp]
+  Test calibration residual (observed - predicted): -1.37 pp
+
+Group: 0.3-0.4
+  Train: 171 shots, 50 goals, conversion=29.24%, mean_xG=34.55%
+  Test:  46 shots, 22 goals, conversion=47.83%, mean_xG=34.91%
+  Conversion difference (test - train): +18.59 pp
+  Bootstrap 95% CI: [+3.03 pp, +33.39 pp]
+  Test calibration residual (observed - predicted): +12.91 pp
+
+Group: 0.4-0.6
+  Train: 129 shots, 61 goals, conversion=47.29%, mean_xG=47.25%
+  Test:  30 shots, 18 goals, conversion=60.00%, mean_xG=47.07%
+  Conversion difference (test - train): +12.71 pp
+  Bootstrap 95% CI: [-4.65 pp, +30.68 pp]
+  Test calibration residual (observed - predicted): +12.93 pp
+
+Group: 0.6-1
+  Train: 31 shots, 23 goals, conversion=74.19%, mean_xG=69.55%
+  Test:  21 shots, 13 goals, conversion=61.90%, mean_xG=67.79%
+  Conversion difference (test - train): -12.29 pp
+  Bootstrap 95% CI: [-37.73 pp, +12.15 pp]
+  Test calibration residual (observed - predicted): -5.89 pp
+
+
+===== CONVERSION BY DISTANCE (METRES) =====
+
+Group: 0-5
+  Train: 117 shots, 68 goals, conversion=58.12%, mean_xG=55.06%
+  Test:  39 shots, 24 goals, conversion=61.54%, mean_xG=59.88%
+  Conversion difference (test - train): +3.42 pp
+  Bootstrap 95% CI: [-13.11 pp, +19.26 pp]
+  Test calibration residual (observed - predicted): +1.66 pp
+
+Group: 5-10
+  Train: 864 shots, 217 goals, conversion=25.12%, mean_xG=26.15%
+  Test:  272 shots, 75 goals, conversion=27.57%, mean_xG=26.16%
+  Conversion difference (test - train): +2.46 pp
+  Bootstrap 95% CI: [-3.64 pp, +8.62 pp]
+  Test calibration residual (observed - predicted): +1.42 pp
+
+Group: 10-15
+  Train: 1578 shots, 224 goals, conversion=14.20%, mean_xG=13.37%
+  Test:  566 shots, 76 goals, conversion=13.43%, mean_xG=13.49%
+  Conversion difference (test - train): -0.77 pp
+  Bootstrap 95% CI: [-4.37 pp, +2.76 pp]
+  Test calibration residual (observed - predicted): -0.06 pp
+
+Group: 15-20
+  Train: 1328 shots, 109 goals, conversion=8.21%, mean_xG=7.81%
+  Test:  457 shots, 38 goals, conversion=8.32%, mean_xG=7.78%
+  Conversion difference (test - train): +0.11 pp
+  Bootstrap 95% CI: [-2.81 pp, +3.01 pp]
+  Test calibration residual (observed - predicted): +0.53 pp
+
+Group: 20-25
+  Train: 971 shots, 29 goals, conversion=2.99%, mean_xG=4.65%
+  Test:  329 shots, 13 goals, conversion=3.95%, mean_xG=4.61%
+  Conversion difference (test - train): +0.96 pp
+  Bootstrap 95% CI: [-1.32 pp, +3.49 pp]
+  Test calibration residual (observed - predicted): -0.66 pp
+
+Group: 25-30
+  Train: 1146 shots, 34 goals, conversion=2.97%, mean_xG=2.90%
+  Test:  353 shots, 6 goals, conversion=1.70%, mean_xG=2.96%
+  Conversion difference (test - train): -1.27 pp
+  Bootstrap 95% CI: [-2.88 pp, +0.37 pp]
+  Test calibration residual (observed - predicted): -1.26 pp
+
+Group: 30-40
+  Train: 556 shots, 11 goals, conversion=1.98%, mean_xG=1.75%
+  Test:  190 shots, 6 goals, conversion=3.16%, mean_xG=1.77%
+  Conversion difference (test - train): +1.18 pp
+  Bootstrap 95% CI: [-1.58 pp, +4.34 pp]
+  Test calibration residual (observed - predicted): +1.39 pp
+
+Group: 40+
+  Train: 25 shots, 1 goals, conversion=4.00%, mean_xG=0.40%
+  Test:  10 shots, 1 goals, conversion=10.00%, mean_xG=0.35%
+  Conversion difference (test - train): +6.00 pp
+  Bootstrap 95% CI: [-8.70 pp, +30.00 pp]
+  Test calibration residual (observed - predicted): +9.65 pp
+
+
+===== CONVERSION BY ANGLE (DEGREES) =====
+
+Group: 0-10
+  Train: 155 shots, 9 goals, conversion=5.81%, mean_xG=3.47%
+  Test:  69 shots, 3 goals, conversion=4.35%, mean_xG=3.67%
+  Conversion difference (test - train): -1.46 pp
+  Bootstrap 95% CI: [-7.15 pp, +4.54 pp]
+  Test calibration residual (observed - predicted): +0.68 pp
+
+Group: 10-20
+  Train: 3452 shots, 138 goals, conversion=4.00%, mean_xG=4.49%
+  Test:  1109 shots, 45 goals, conversion=4.06%, mean_xG=4.47%
+  Conversion difference (test - train): +0.06 pp
+  Bootstrap 95% CI: [-1.31 pp, +1.48 pp]
+  Test calibration residual (observed - predicted): -0.41 pp
+
+Group: 20-30
+  Train: 1545 shots, 188 goals, conversion=12.17%, mean_xG=10.96%
+  Test:  535 shots, 66 goals, conversion=12.34%, mean_xG=10.78%
+  Conversion difference (test - train): +0.17 pp
+  Bootstrap 95% CI: [-3.01 pp, +3.64 pp]
+  Test calibration residual (observed - predicted): +1.56 pp
+
+Group: 30-40
+  Train: 703 shots, 124 goals, conversion=17.64%, mean_xG=17.30%
+  Test:  266 shots, 39 goals, conversion=14.66%, mean_xG=17.22%
+  Conversion difference (test - train): -2.98 pp
+  Bootstrap 95% CI: [-7.72 pp, +2.18 pp]
+  Test calibration residual (observed - predicted): -2.56 pp
+
+Group: 40-60
+  Train: 513 shots, 133 goals, conversion=25.93%, mean_xG=26.91%
+  Test:  166 shots, 44 goals, conversion=26.51%, mean_xG=26.52%
+  Conversion difference (test - train): +0.58 pp
+  Bootstrap 95% CI: [-6.58 pp, +8.01 pp]
+  Test calibration residual (observed - predicted): -0.02 pp
+
+Group: 60-90
+  Train: 180 shots, 75 goals, conversion=41.67%, mean_xG=43.76%
+  Test:  47 shots, 27 goals, conversion=57.45%, mean_xG=42.22%
+  Conversion difference (test - train): +15.78 pp
+  Bootstrap 95% CI: [+0.48 pp, +31.76 pp]
+  Test calibration residual (observed - predicted): +15.23 pp
+
+Group: 90-181
+  Train: 37 shots, 26 goals, conversion=70.27%, mean_xG=67.89%
+  Test:  24 shots, 15 goals, conversion=62.50%, mean_xG=66.74%
+  Conversion difference (test - train): -7.77 pp
+  Bootstrap 95% CI: [-31.08 pp, +15.77 pp]
+  Test calibration residual (observed - predicted): -4.24 pp
+
+
+===== HIGH XG DIAGNOSTIC (0.30-0.60) =====
+
+Train shots: 300
+Train goals: 111
+Train conversion: 37.00%
+Train mean xG: 40.01%
+
+Test shots: 76
+Test goals: 40
+Test conversion: 52.63%
+Test mean xG: 39.71%
+
+Conversion difference (test - train): +15.63 pp
+Bootstrap 95% CI: [+3.82 pp, +27.61 pp]
+
+Test calibration residual: +12.92 pp

@@ -1,0 +1,57 @@
+===== M6-PROFILE =====
+
+Objective: Individual player danger maps
+
+Prepared shots: 33777
+Original training: 31562
+Former test added: 2215
+Historical OOF shots: 27894
+Warmup without OOF: 5883
+Players: 2161
+Players with OOF: 1976
+
+Global model: M6-B
+Global parameters: {'max_leaf_nodes': 7, 'max_iter': 150, 'learning_rate': 0.05, 'min_samples_leaf': 100, 'l2_regularization': 10.0}
+Profile parameters: {'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 10.0}
+
+===== EXAMPLE PREDICTIONS =====
+Mohamed Salah: Global=0.2595, Profile=0.3381, Delta=+7.852 pp
+H. Kane: Global=0.2292, Profile=0.2459, Delta=+1.670 pp
+R. Mahrez: Global=0.2595, Profile=0.3170, Delta=+5.744 pp
+
+===== DATA COVERAGE =====
+
+This version uses all currently prepared
+M6 train and former-test shots.
+
+Later matches from other competitions
+excluded by the original March 2018
+cutoff are NOT yet included.
+
+The former official test is now used
+as historical training information.
+No official test metrics are reported.
+
+===== METHOD =====
+
+Global model refitted on prepared history.
+Player corrections from historical
+out-of-sample reference probabilities.
+Separate player and finish-type offsets.
+Gaussian spatial adjustment with fixed
+previously validation-selected parameters.
+
+===== INTERPRETATION =====
+
+The profile estimates goal probability
+given player, position and shot type.
+
+A high value may reflect an easy
+position rather than exceptional skill.
+Examine differences from the global
+reference and historical support.
+
+Head/other is Wyscout tag 403, not
+necessarily a pure header.
+
+No player-ranking significance claims.

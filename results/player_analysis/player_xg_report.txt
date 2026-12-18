@@ -1,0 +1,101 @@
+===== PLAYER XG CASE STUDY =====
+
+Dataset: Premier League 2017/18
+Non-penalty shots only
+
+===== PLAYER SELECTION =====
+
+Training leader: H. Kane
+Player ID: 8717
+Training shots: 145
+
+Full-season leader: H. Kane
+Player ID: 8717
+Full-season shots: 172
+
+Same player: True
+
+==========================================================
+PLAYER: H. Kane
+==========================================================
+
+Player ID: 8717
+Full-season shots: 172
+Full-season goals: 27
+Training shots: 145
+Training goals: 22
+Test shots: 27
+Test goals: 5
+
+===== MODEL COMPARISON ON TEST SHOTS =====
+
+--- M0 ---
+Test shots: 27
+Actual goals: 5
+Expected goals: 2.8415
+Goals - xG: +2.1585
+Mean xG: 10.5239%
+Conversion: 18.5185%
+Brier: 0.157283
+Log Loss: 0.507555
+Goal SD: 1.5945
+95% predictive goal interval: [0, 6]
+Actual goals inside interval: True
+P(goals >= actual | model): 0.148213
+
+--- M0.1 ---
+Test shots: 27
+Actual goals: 5
+Expected goals: 2.7456
+Goals - xG: +2.2544
+Mean xG: 10.1687%
+Conversion: 18.5185%
+Brier: 0.157864
+Log Loss: 0.510685
+Goal SD: 1.5705
+95% predictive goal interval: [0, 6]
+Actual goals inside interval: True
+P(goals >= actual | model): 0.133351
+
+--- M1 ---
+Test shots: 27
+Actual goals: 5
+Expected goals: 3.6188
+Goals - xG: +1.3812
+Mean xG: 13.4030%
+Conversion: 18.5185%
+Brier: 0.153572
+Log Loss: 0.478975
+Goal SD: 1.6934
+95% predictive goal interval: [1, 7]
+Actual goals inside interval: True
+P(goals >= actual | model): 0.285467
+
+--- M1.1 ---
+Test shots: 27
+Actual goals: 5
+Expected goals: 3.6275
+Goals - xG: +1.3725
+Mean xG: 13.4351%
+Conversion: 18.5185%
+Brier: 0.154977
+Log Loss: 0.482253
+Goal SD: 1.6849
+95% predictive goal interval: [1, 7]
+Actual goals inside interval: True
+P(goals >= actual | model): 0.286223
+
+===== METHODOLOGICAL NOTES =====
+
+1. Players are selected using shot volume,
+   not goals or model prediction errors.
+2. Full-season leader selection is retrospective.
+3. Independent evaluation uses test shots only.
+4. Models were not trained or recalibrated here.
+5. Predictive intervals assume conditionally
+   independent goals given individual xG values.
+6. Small player samples have high uncertainty.
+7. Goals - xG does not directly measure
+   intrinsic finishing ability.
+8. This is a case study, not validation
+   across the entire player population.

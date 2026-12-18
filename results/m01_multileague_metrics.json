@@ -1,0 +1,15 @@
+{
+  "model": "M0.1 Constant Multi-League",
+  "training_dataset": "Multileague",
+  "test_dataset": "Premier League 2017/18",
+  "train_shots": 30171,
+  "test_shots": 2216,
+  "train_goals": 3068,
+  "test_goals": 239,
+  "brier": 0.09625794119497418,
+  "log_loss": 0.3422051105116412,
+  "roc_auc": 0.5,
+  "predicted_goals": 225.33850386132372,
+  "actual_goals": 239,
+  "constant_xg": 0.10168705047893672
+}

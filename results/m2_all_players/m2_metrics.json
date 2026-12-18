@@ -1,0 +1,111 @@
+{
+  "model": "M2 Personalized xG - All Players",
+  "train_shots": 6585,
+  "test_shots": 2216,
+  "test_players": 328,
+  "players_with_history": 307,
+  "players_without_history": 21,
+  "global_regularization": 5.0,
+  "internal_validation": {
+    "best_lambda": 5.0,
+    "train_shots": 4939,
+    "validation_shots": 1646,
+    "last_train_date": "2018-01-01T12:30:00+00:00",
+    "first_validation_date": "2018-01-01T15:00:00+00:00",
+    "results": [
+      {
+        "lambda": null,
+        "brier": 0.0887687343184711,
+        "log_loss": 0.30581057738458967,
+        "expected_goals": 166.74731180751587,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 200.0,
+        "brier": 0.08870334887304844,
+        "log_loss": 0.3055755449489842,
+        "expected_goals": 167.04517116548107,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 100.0,
+        "brier": 0.08864213658573883,
+        "log_loss": 0.30535772084516816,
+        "expected_goals": 167.3322254444543,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 50.0,
+        "brier": 0.08853103480236708,
+        "log_loss": 0.3049678064478181,
+        "expected_goals": 167.875276528263,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 25.0,
+        "brier": 0.08834690654088335,
+        "log_loss": 0.30433731878741904,
+        "expected_goals": 168.8482895758557,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 10.0,
+        "brier": 0.08799681412494553,
+        "log_loss": 0.30320399814587057,
+        "expected_goals": 171.07920356562886,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 5.0,
+        "brier": 0.08775022034995848,
+        "log_loss": 0.30252465222607927,
+        "expected_goals": 173.42423631375806,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 1.0,
+        "brier": 0.08807158940938045,
+        "log_loss": 0.30497379847605466,
+        "expected_goals": 177.45201378970933,
+        "actual_goals": 182
+      },
+      {
+        "lambda": 0.0,
+        "brier": 0.0937550794092626,
+        "log_loss": 1.152750269490589,
+        "expected_goals": 160.9652483286942,
+        "actual_goals": 182
+      }
+    ]
+  },
+  "m1": {
+    "shots": 2216,
+    "goals": 239,
+    "expected_goals": 235.41488241000002,
+    "brier": 0.08462418307463614,
+    "log_loss": 0.2954295015628217,
+    "auc": 0.7606226838771394
+  },
+  "m2": {
+    "shots": 2216,
+    "goals": 239,
+    "expected_goals": 245.40951828410147,
+    "brier": 0.0843135792693354,
+    "log_loss": 0.2942228847049432,
+    "auc": 0.7633327195806163
+  },
+  "paired_bootstrap": {
+    "brier": {
+      "difference": -0.0003106038053007238,
+      "ci95_low": -0.0013740369929105653,
+      "ci95_high": 0.0006156187380812029
+    },
+    "log_loss": {
+      "difference": -0.0012066168578784933,
+      "ci95_low": -0.004366188001913822,
+      "ci95_high": 0.0016485646771520882
+    }
+  },
+  "players_improved_brier": 179,
+  "players_worsened_brier": 128
+}

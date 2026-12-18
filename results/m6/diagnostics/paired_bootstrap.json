@@ -1,0 +1,39 @@
+{
+  "m5_source": "C:\\Users\\henri\\PycharmProjects\\footbal-xg\\results\\m5_body_part\\m5_predictions.csv",
+  "model_type": "M6-B",
+  "same_test_events": 2215,
+  "m5": {
+    "shots": 2215,
+    "goals": 239,
+    "xg": 237.03492636121166,
+    "brier": 0.08231029614986449,
+    "log_loss": 0.28842768751552245,
+    "auc": 0.7780002286856504
+  },
+  "m6": {
+    "shots": 2215,
+    "goals": 239,
+    "xg": 239.81334035591107,
+    "brier": 0.08195903812102832,
+    "log_loss": 0.28476430593280333,
+    "auc": 0.786457362830959
+  },
+  "paired_bootstrap": {
+    "comparison": "M6 minus M5",
+    "matches": 99,
+    "iterations": 3000,
+    "delta_brier": -0.00035125802883619154,
+    "brier_ci95": [
+      -0.001030434154682106,
+      0.00030109798298165013
+    ],
+    "delta_log_loss": -0.0036633815827190543,
+    "log_loss_ci95": [
+      -0.007132366813265794,
+      -0.00043249670896027453
+    ]
+  },
+  "mean_absolute_lateral_difference_pp": 0.7313431313957253,
+  "lateral_scenarios": 12,
+  "finish_type_scenarios": 81
+}

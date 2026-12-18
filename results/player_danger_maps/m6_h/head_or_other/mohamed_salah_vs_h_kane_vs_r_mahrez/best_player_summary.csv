@@ -1,0 +1,4 @@
+model,body_part,player_id,player_name,positions_with_advantage,percentage_of_half_pitch
+M6-H,head_or_other,120353,Mohamed Salah,0,0.0
+M6-H,head_or_other,8717,H. Kane,64,6.971677559912854
+M6-H,head_or_other,26150,R. Mahrez,0,0.0

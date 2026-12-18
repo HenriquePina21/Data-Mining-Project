@@ -1,0 +1,154 @@
+{
+  "model": "M5.2 hierarchical player/body-part xG",
+  "m5_c": 10.0,
+  "internal_validation": {
+    "internal_train_shots": 4939,
+    "validation_shots": 1646,
+    "oof_shots": 3942,
+    "baseline": {
+      "model": "M5",
+      "global_lambda": "",
+      "body_part_lambda": "",
+      "shots": 1646,
+      "goals": 182,
+      "xg": 167.65859666309433,
+      "goals_minus_xg": 14.341403336905671,
+      "brier": 0.08724690234060722,
+      "log_loss": 0.300199638161681,
+      "auc": 0.7694428181108508
+    },
+    "best_global": {
+      "model": "M5-G",
+      "global_lambda": 3.0,
+      "body_part_lambda": "",
+      "shots": 1646,
+      "goals": 182,
+      "xg": 174.62772496128957,
+      "goals_minus_xg": 7.372275038710427,
+      "brier": 0.086796375232888,
+      "log_loss": 0.29873465821255857,
+      "auc": 0.7681104755899839
+    },
+    "matched_global": {
+      "model": "M5-G",
+      "global_lambda": 3.0,
+      "body_part_lambda": "",
+      "shots": 1646,
+      "goals": 182,
+      "xg": 174.62772496128957,
+      "goals_minus_xg": 7.372275038710427,
+      "brier": 0.086796375232888,
+      "log_loss": 0.29873465821255857,
+      "auc": 0.7681104755899839
+    },
+    "best_personalized": {
+      "model": "M5.2",
+      "global_lambda": 3.0,
+      "body_part_lambda": 100.0,
+      "shots": 1646,
+      "goals": 182,
+      "xg": 174.6768505890787,
+      "goals_minus_xg": 7.323149410921303,
+      "brier": 0.0867998149711481,
+      "log_loss": 0.29874849682450416,
+      "auc": 0.7680466732720831
+    },
+    "selected": {
+      "model": "M5-G",
+      "global_lambda": 3.0,
+      "body_part_lambda": "",
+      "shots": 1646,
+      "goals": 182,
+      "xg": 174.62772496128957,
+      "goals_minus_xg": 7.372275038710427,
+      "brier": 0.086796375232888,
+      "log_loss": 0.29873465821255857,
+      "auc": 0.7681104755899839
+    }
+  },
+  "best_personalized_configuration": {
+    "global_lambda": 3.0,
+    "body_part_lambda": 100.0
+  },
+  "official_test_metrics": {
+    "M5": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 237.09954688794306,
+      "goals_minus_xg": 1.9004531120569368,
+      "brier": 0.08227503690632892,
+      "log_loss": 0.2883276763651393,
+      "auc": 0.7780511446488171
+    },
+    "M5-G": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 249.9941588842146,
+      "goals_minus_xg": -10.994158884214613,
+      "brier": 0.08275249824849475,
+      "log_loss": 0.28899201417259085,
+      "auc": 0.7769633208678041
+    },
+    "M5-G-matched": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 249.9941588842146,
+      "goals_minus_xg": -10.994158884214613,
+      "brier": 0.08275249824849475,
+      "log_loss": 0.28899201417259085,
+      "auc": 0.7769633208678041
+    },
+    "M5.2": {
+      "shots": 2216,
+      "goals": 239,
+      "xg": 250.22582205283658,
+      "goals_minus_xg": -11.225822052836577,
+      "brier": 0.08275700184727722,
+      "log_loss": 0.28902486799934335,
+      "auc": 0.7770246961394953
+    }
+  },
+  "paired_bootstrap": {
+    "M5.2 minus M5": {
+      "delta_brier": 0.0004819649409482871,
+      "brier_ci95": [
+        -0.0007401095345339609,
+        0.001549122550661184
+      ],
+      "delta_log_loss": 0.0006971916342040506,
+      "log_loss_ci95": [
+        -0.003008240923402334,
+        0.004236472926748398
+      ],
+      "matches": 99
+    },
+    "M5.2 minus M5-G": {
+      "delta_brier": 4.503598782463266e-06,
+      "brier_ci95": [
+        -3.441133910882625e-05,
+        4.06524250632192e-05
+      ],
+      "delta_log_loss": 3.285382675253958e-05,
+      "log_loss_ci95": [
+        -8.011340951413004e-05,
+        0.00014215787054057687
+      ],
+      "matches": 99
+    },
+    "M5.2 minus M5-G-matched": {
+      "delta_brier": 4.503598782463266e-06,
+      "brier_ci95": [
+        -3.441133910882625e-05,
+        4.06524250632192e-05
+      ],
+      "delta_log_loss": 3.285382675253958e-05,
+      "log_loss_ci95": [
+        -8.011340951413004e-05,
+        0.00014215787054057687
+      ],
+      "matches": 99
+    }
+  },
+  "historical_oof_shots": 5192,
+  "players_with_history": 388
+}

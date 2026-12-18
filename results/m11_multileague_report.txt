@@ -1,0 +1,29 @@
+===== M1.1 GEOMETRIC MULTILEAGUE XG =====
+
+Training shots: 30171
+Training goals: 3068
+Test shots: 2216
+Test goals: 239
+
+===== TEST METRICS =====
+
+Brier: 0.084635
+Log Loss: 0.295435
+ROC AUC: 0.761006
+ECE: 0.008418
+Predicted goals: 237.061
+Actual goals: 239
+
+===== COEFFICIENTS =====
+
+Intercept: -1.751519
+Distance: -0.074991
+Angle: 0.028122
+
+===== HIGH XG (0.30-0.60) =====
+
+Shots: 82
+Goals: 40
+Mean xG: 39.4467%
+Real conversion: 48.7805%
+Calibration residual: +9.3337 pp

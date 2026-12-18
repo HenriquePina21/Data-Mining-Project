@@ -1,0 +1,34 @@
+===== M6 GLOBAL DIAGNOSTICS =====
+
+Model: M6-B
+Identical test events: 2215
+Actual goals: 239
+
+===== ALIGNED M5 VS M6 =====
+
+M5: Brier=0.082310 LogLoss=0.288428 AUC=0.778000 xG=237.035
+M6: Brier=0.081959 LogLoss=0.284764 AUC=0.786457 xG=239.813
+
+===== MATCH-PAIRED BOOTSTRAP =====
+
+Delta Brier (M6-M5): -0.00035126
+Brier CI95: [-0.001030434154682106, 0.00030109798298165013]
+Delta Log Loss (M6-M5): -0.00366338
+Log Loss CI95: [-0.007132366813265794, -0.00043249670896027453]
+
+Negative differences favor M6.
+
+===== LATERAL SYMMETRY =====
+
+Mean absolute mirrored-position difference (percentage points): 0.7313
+
+This measures variation, NOT evidence
+that a particular side is preferable.
+Check the sign and consistency of
+the differences in lateral_symmetry.csv.
+
+===== NEXT STAGE =====
+
+Construct chronological out-of-fold
+M6 global predictions and then fit
+player/finish-type spatial corrections.

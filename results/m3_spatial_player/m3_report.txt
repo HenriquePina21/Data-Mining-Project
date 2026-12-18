@@ -1,0 +1,87 @@
+===== M3 SPATIAL PLAYER XG =====
+
+Training shots: 6585
+Test shots: 2216
+Players evaluated: 328
+
+===== INTERNAL VALIDATION =====
+
+Internal training shots: 4939
+Internal validation shots: 1646
+Selected model: M3
+Distance bandwidth: 20.0
+Angle bandwidth: 40.0
+Alpha: 3.0
+Validation Brier: 0.087903
+Validation Log Loss: 0.302905
+
+===== GLOBAL TEST PERFORMANCE =====
+
+Model | Brier | Log Loss | AUC | xG
+M1 | 0.084624 | 0.295430 | 0.760623 | 235.415
+M2 | 0.084314 | 0.294223 | 0.763333 | 245.410
+M3 | 0.084488 | 0.294657 | 0.763267 | 241.804
+
+Actual goals: 239
+
+===== M3 VS M1 =====
+
+Brier difference: -0.00013603
+Brier CI 95%: [-0.001107168950175855, 0.0007516506978167712]
+Log Loss difference: -0.00077259
+Log Loss CI 95%: [-0.0038743269575167564, 0.002066743666376977]
+
+===== M3 VS M2 =====
+
+Brier difference: +0.00017458
+Brier CI 95%: [-2.377179553141091e-05, 0.00038814338208125913]
+Log Loss difference: +0.00043403
+Log Loss CI 95%: [-0.000254026278766993, 0.0011558592441969578]
+
+===== PLAYER SUMMARY =====
+
+Players improved vs M1: 171
+Players worsened vs M1: 136
+Players improved vs M2: 174
+Players worsened vs M2: 133
+
+TOP 20 PLAYERS BY TEST SHOTS
+
+Player | History | Shots | Goals | M1 xG | M2 xG | M3 xG | M3-M1 Brier
+ 120353 |     104 |    36 |     9 |  4.28 |  7.10 |  6.60 | -0.021610
+     54 |      69 |    28 |     4 |  1.40 |  1.72 |  1.76 | -0.003277
+   7936 |      47 |    28 |     3 |  1.97 |  1.64 |  1.65 | +0.006827
+  14703 |      40 |    27 |     4 |  4.00 |  4.50 |  4.40 | +0.001128
+   8717 |     145 |    27 |     5 |  3.62 |  4.27 |  4.14 | -0.001463
+ 230883 |      31 |    24 |     6 |  3.81 |  3.53 |  3.47 | +0.003485
+  11066 |      56 |    23 |     3 |  3.75 |  5.23 |  4.97 | +0.004490
+  12829 |      37 |    23 |     6 |  3.87 |  5.34 |  5.20 | -0.012169
+  25867 |       4 |    23 |     8 |  4.29 |  4.54 |  4.59 | -0.004693
+   3577 |      56 |    23 |     3 |  3.35 |  2.90 |  2.83 | -0.001124
+  15808 |      57 |    22 |     2 |  2.23 |  3.48 |  3.33 | +0.004765
+ 214654 |      27 |    22 |     1 |  3.20 |  4.36 |  4.36 | +0.013621
+  25747 |      46 |    21 |     3 |  3.29 |  3.75 |  3.69 | -0.000869
+ 285508 |       9 |    21 |     3 |  2.58 |  2.12 |  2.02 | +0.000173
+   8422 |      46 |    21 |     5 |  2.90 |  2.74 |  2.71 | +0.002321
+  12536 |      33 |    20 |     1 |  3.82 |  3.89 |  3.81 | -0.000215
+  25571 |      43 |    20 |     1 |  1.59 |  1.67 |  1.66 | +0.000318
+  20593 |      15 |    19 |     3 |  1.99 |  2.06 |  2.15 | -0.001082
+  26150 |      52 |    19 |     4 |  1.51 |  2.30 |  2.28 | -0.011203
+   8953 |      26 |    19 |     1 |  2.20 |  2.38 |  2.36 | +0.001421
+
+===== METHODOLOGICAL NOTES =====
+
+1. All official TEST shots are evaluated.
+2. Each player has a spatially varying correction.
+3. No fixed pitch zones are used.
+4. Historical attempts are weighted by similarity.
+5. Local actual goals are normalized by local M1 xG.
+6. Alpha shrinks the correction toward M1.
+7. Players without history receive M1 predictions.
+8. Test outcomes never update player histories.
+9. Parameters are tuned on internal TRAIN validation.
+10. Training historical xG remains in-sample.
+11. Goal/xG is applied as an odds multiplier;
+    this is a modeling hypothesis, not an identity.
+12. Bootstrap confidence intervals resample matches.
+13. Do not select parameters using official TEST.

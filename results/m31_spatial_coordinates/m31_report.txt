@@ -1,0 +1,78 @@
+===== M3.1 SPATIAL COORDINATES XG =====
+
+Training shots: 6585
+Test shots: 2216
+Players: 328
+
+===== COORDINATE COVERAGE =====
+
+Recovered coordinates: 8801
+Training shots with coordinates: 6585
+Test shots with coordinates: 2216
+Events not found: 0
+Invalid positions: 0
+
+===== INTERNAL VALIDATION =====
+
+Internal train: 4939
+Validation: 1646
+Selected model: M3.1
+Selected bandwidth: 5.0
+Selected alpha: 1.0
+Validation Brier: 0.087933
+Validation Log Loss: 0.303576
+
+===== GLOBAL TEST PERFORMANCE =====
+
+Model | Brier | Log Loss | Expected goals
+M1    | 0.084624 | 0.295430 | 235.415
+M2    | 0.084314 | 0.294223 | 245.410
+M3.1  | 0.085069 | 0.297442 | 239.823
+
+Actual goals: 239
+
+===== PLAYER SUMMARY =====
+
+Improved vs M1: 189
+Worsened vs M1: 117
+Improved vs M2: 154
+Worsened vs M2: 153
+
+TOP 20 PLAYERS BY TEST SHOTS
+
+Player | History | Shots | Goals | M1 xG | M2 xG | M3.1 xG | Brier M3.1-M1
+ 120353 |     104 |    36 |     9 |  4.28 |  7.10 |    6.43 | -0.023195
+     54 |      69 |    28 |     4 |  1.40 |  1.72 |    1.73 | -0.003138
+   7936 |      47 |    28 |     3 |  1.97 |  1.64 |    1.49 | +0.014626
+  14703 |      40 |    27 |     4 |  4.00 |  4.50 |    4.21 | +0.000691
+   8717 |     145 |    27 |     5 |  3.62 |  4.27 |    4.16 | +0.001424
+ 230883 |      31 |    24 |     6 |  3.81 |  3.53 |    3.60 | -0.001832
+  11066 |      56 |    23 |     3 |  3.75 |  5.23 |    4.97 | +0.005397
+  12829 |      37 |    23 |     6 |  3.87 |  5.34 |    5.43 | -0.014152
+  25867 |       4 |    23 |     8 |  4.29 |  4.54 |    4.54 | -0.009374
+   3577 |      56 |    23 |     3 |  3.35 |  2.90 |    2.67 | -0.000834
+  15808 |      57 |    22 |     2 |  2.23 |  3.48 |    3.27 | +0.006785
+ 214654 |      27 |    22 |     1 |  3.20 |  4.36 |    4.24 | +0.009875
+  25747 |      46 |    21 |     3 |  3.29 |  3.75 |    3.46 | -0.001350
+ 285508 |       9 |    21 |     3 |  2.58 |  2.12 |    1.92 | +0.001557
+   8422 |      46 |    21 |     5 |  2.90 |  2.74 |    2.73 | -0.000812
+  12536 |      33 |    20 |     1 |  3.82 |  3.89 |    3.76 | -0.000427
+  25571 |      43 |    20 |     1 |  1.59 |  1.67 |    1.66 | +0.003261
+  20593 |      15 |    19 |     3 |  1.99 |  2.06 |    1.99 | +0.007769
+  26150 |      52 |    19 |     4 |  1.51 |  2.30 |    1.99 | -0.000809
+   8953 |      26 |    19 |     1 |  2.20 |  2.38 |    2.31 | -0.000394
+
+===== METHODOLOGICAL NOTES =====
+
+1. Pitch coordinates are measured in meters.
+2. Spatial weights use Euclidean distance.
+3. No fixed pitch zones are defined.
+4. Local goals are normalized by local M1 xG.
+5. All 2216 official test shots are retained.
+6. Missing location/history falls back to M1.
+7. Hyperparameters use chronological validation.
+8. Test outcomes do not influence predictions.
+9. Training historical xG remains in-sample.
+10. This is exploratory after inspecting
+    earlier official test results.
+11. M3.1 is not confirmed superior by this test.

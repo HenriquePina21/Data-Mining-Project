@@ -1,0 +1,152 @@
+[
+  {
+    "split": "70/30",
+    "target_train_ratio": 0.7,
+    "actual_train_ratio": 0.6957163958641064,
+    "train_shots": 6123,
+    "test_shots": 2678,
+    "train_matches": 261,
+    "test_matches": 119,
+    "train_goals": 640,
+    "test_goals": 292,
+    "last_train_kickoff": "2018-02-10T12:30:00+00:00",
+    "first_test_kickoff": "2018-02-10T15:00:00+00:00",
+    "metrics": {
+      "brier": 0.08492684206995309,
+      "log_loss": 0.2952267308337042,
+      "roc_auc": 0.7657396456498524,
+      "ece": 0.008751321275590425,
+      "predicted_goals": 283.6127478678701,
+      "actual_goals": 292,
+      "observed_rate": 0.10903659447348768,
+      "predicted_rate": 0.10590468553691938
+    },
+    "high_xg_train": {
+      "count": 277,
+      "goals": 102,
+      "conversion": 0.36823104693140796,
+      "mean_xg": 0.3942142186996512,
+      "residual_pp": -2.598317176824322
+    },
+    "high_xg_test": {
+      "count": 105,
+      "goals": 55,
+      "conversion": 0.5238095238095238,
+      "mean_xg": 0.40415614032840597,
+      "residual_pp": 11.965338348111787
+    },
+    "high_xg_conversion_difference_pp": 15.557847687811588,
+    "high_xg_simulation": {
+      "expected_goals": 42.436394734482626,
+      "actual_goals": 55,
+      "difference_goals": 12.563605265517374,
+      "standard_deviation": 4.957073884195403,
+      "z_approx": 2.5344801306217786,
+      "p_value_two_sided": 0.0111994400279986,
+      "simulated_goals_ci95": [
+        33,
+        52
+      ]
+    }
+  },
+  {
+    "split": "75/25",
+    "target_train_ratio": 0.75,
+    "actual_train_ratio": 0.7482104306328826,
+    "train_shots": 6585,
+    "test_shots": 2216,
+    "train_matches": 281,
+    "test_matches": 99,
+    "train_goals": 693,
+    "test_goals": 239,
+    "last_train_kickoff": "2018-03-03T12:30:00+00:00",
+    "first_test_kickoff": "2018-03-03T15:00:00+00:00",
+    "metrics": {
+      "brier": 0.08462418308704965,
+      "log_loss": 0.29542950168699844,
+      "roc_auc": 0.7606226838771394,
+      "ece": 0.007342481214153009,
+      "predicted_goals": 235.41488281653756,
+      "actual_goals": 239,
+      "observed_rate": 0.1078519855595668,
+      "predicted_rate": 0.10623415289554944
+    },
+    "high_xg_train": {
+      "count": 300,
+      "goals": 111,
+      "conversion": 0.37,
+      "mean_xg": 0.40009655991544235,
+      "residual_pp": -3.0096559915442356
+    },
+    "high_xg_test": {
+      "count": 76,
+      "goals": 40,
+      "conversion": 0.5263157894736842,
+      "mean_xg": 0.3971177152024989,
+      "residual_pp": 12.91980742711853
+    },
+    "high_xg_conversion_difference_pp": 15.631578947368418,
+    "high_xg_simulation": {
+      "expected_goals": 30.180946355389917,
+      "actual_goals": 40,
+      "difference_goals": 9.819053644610083,
+      "standard_deviation": 4.217932617081335,
+      "z_approx": 2.327930419003358,
+      "p_value_two_sided": 0.022648867556622168,
+      "simulated_goals_ci95": [
+        22,
+        38
+      ]
+    }
+  },
+  {
+    "split": "80/19",
+    "target_train_ratio": 0.8,
+    "actual_train_ratio": 0.8016134530167026,
+    "train_shots": 7055,
+    "test_shots": 1746,
+    "train_matches": 302,
+    "test_matches": 78,
+    "train_goals": 744,
+    "test_goals": 188,
+    "last_train_kickoff": "2018-03-17T14:00:00+00:00",
+    "first_test_kickoff": "2018-03-17T15:00:00+00:00",
+    "metrics": {
+      "brier": 0.08318200166375077,
+      "log_loss": 0.28989853258307596,
+      "roc_auc": 0.7731628793051648,
+      "ece": 0.01264731615492449,
+      "predicted_goals": 188.28518069904024,
+      "actual_goals": 188,
+      "observed_rate": 0.10767468499427263,
+      "predicted_rate": 0.10783801872797265
+    },
+    "high_xg_train": {
+      "count": 318,
+      "goals": 120,
+      "conversion": 0.37735849056603776,
+      "mean_xg": 0.39797636028432415,
+      "residual_pp": -2.0617869718286386
+    },
+    "high_xg_test": {
+      "count": 64,
+      "goals": 37,
+      "conversion": 0.578125,
+      "mean_xg": 0.4078356772854851,
+      "residual_pp": 17.02893227145149
+    },
+    "high_xg_conversion_difference_pp": 20.076650943396224,
+    "high_xg_simulation": {
+      "expected_goals": 26.101483346271046,
+      "actual_goals": 37,
+      "difference_goals": 10.898516653728954,
+      "standard_deviation": 3.867466422155018,
+      "z_approx": 2.8179990371205643,
+      "p_value_two_sided": 0.006099695015249237,
+      "simulated_goals_ci95": [
+        19,
+        34
+      ]
+    }
+  }
+]

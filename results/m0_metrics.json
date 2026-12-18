@@ -1,0 +1,12 @@
+{
+  "model": "M0 constant",
+  "train_shots": 6585,
+  "test_shots": 2216,
+  "train_goals": 693,
+  "test_goals": 239,
+  "brier": 0.09622676152355597,
+  "log_loss": 0.3420366822789018,
+  "auc": 0.5,
+  "xg_sum": 233.21002277904327,
+  "goals": 239
+}

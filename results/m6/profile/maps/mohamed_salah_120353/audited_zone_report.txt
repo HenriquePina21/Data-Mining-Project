@@ -1,0 +1,134 @@
+===== M6-PROFILE ZONE AUDIT =====
+
+Player: Mohamed Salah
+Wyscout ID: 120353
+
+Physical zone membership is computed
+from actual shot coordinates and
+the selected grid-cell mask.
+
+Nearby historical shots are counted
+within 18m of the selected zone peak.
+They may be outside the blue boundary.
+
+All prepared shots can be visualized.
+Only records with historical OOF xG
+are used for goal-minus-xG evidence.
+
+=================================================================
+TYPE: Pé dominante
+=================================================================
+Physical foot: left
+
+Maximum zone identified: YES
+
+All historical shots: 117
+All historical goals: 24
+Eligible historical OOF shots: 102
+
+Shots INSIDE BLUE ZONE: 99
+Goals INSIDE BLUE ZONE: 23
+Conversion inside zone: 23.23%
+
+Eligible shots inside zone: 87
+Eligible goals inside zone: 20
+Eligible xG inside zone: 13.645
+Eligible goals - xG inside: +6.355
+
+Former-test shots inside: 25
+Former-test goals inside: 5
+
+Zone area: 618.33 m2
+Peak position: (104.03, 31.00)
+
+NEIGHBORHOOD AROUND PEAK (18m)
+Eligible shots nearby: 70
+Eligible goals nearby: 18
+Former-test shots nearby: 21
+Former-test goals nearby: 5
+Peak kernel support: 9.066
+Peak weighted goals - xG: +1.292
+
+=================================================================
+TYPE: Pé não dominante
+=================================================================
+Physical foot: right
+
+Maximum zone identified: YES
+
+All historical shots: 15
+All historical goals: 5
+Eligible historical OOF shots: 13
+
+Shots INSIDE BLUE ZONE: 12
+Goals INSIDE BLUE ZONE: 5
+Conversion inside zone: 41.67%
+
+Eligible shots inside zone: 11
+Eligible goals inside zone: 5
+Eligible xG inside zone: 1.772
+Eligible goals - xG inside: +3.228
+
+Former-test shots inside: 4
+Former-test goals inside: 3
+
+Zone area: 159.44 m2
+Peak position: (100.14, 37.00)
+
+NEIGHBORHOOD AROUND PEAK (18m)
+Eligible shots nearby: 12
+Eligible goals nearby: 5
+Former-test shots nearby: 4
+Former-test goals nearby: 3
+Peak kernel support: 5.509
+Peak weighted goals - xG: +2.201
+
+=================================================================
+TYPE: Cabeça/outra
+=================================================================
+Physical foot: head_or_other
+
+Maximum zone identified: NO
+
+All historical shots: 8
+All historical goals: 2
+Eligible historical OOF shots: 6
+
+Shots INSIDE BLUE ZONE: 0
+Goals INSIDE BLUE ZONE: 0
+Conversion inside zone: 0.00%
+
+Eligible shots inside zone: 0
+Eligible goals inside zone: 0
+Eligible xG inside zone: 0.000
+Eligible goals - xG inside: +0.000
+
+Former-test shots inside: 0
+Former-test goals inside: 0
+
+=================================================================
+IMPORTANT LIMITATIONS
+=================================================================
+
+1. Blue-zone shot counts refer to actual
+   coordinates assigned to raster cells.
+
+2. The 18m neighborhood is NOT identical
+   to the blue zone.
+
+3. Shots without historical OOF xG count
+   toward raw shot/goal totals, but not
+   toward goals-minus-xG calculations.
+
+4. Zones are selected using historical
+   outcomes and are descriptive.
+   These are not independent test results.
+
+5. Local outcome observations are already
+   involved in M6-Profile personalization.
+
+6. Goal locations do not independently
+   validate a selected maximum-danger zone.
+
+7. Wyscout head_or_other is not limited
+   to headed shots.

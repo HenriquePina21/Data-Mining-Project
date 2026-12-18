@@ -1,0 +1,71 @@
+{
+  "cutoff_utc": "2018-03-03T15:00:00+00:00",
+  "players_in_dictionary": 3603,
+  "input_files": [
+    {
+      "competition": "England",
+      "events": "data\\raw\\events\\events_England.json",
+      "matches": "data\\raw\\matches\\matches_England.json"
+    },
+    {
+      "competition": "France",
+      "events": "data\\raw\\events\\events_France.json",
+      "matches": "data\\raw\\matches\\matches_France.json"
+    },
+    {
+      "competition": "Germany",
+      "events": "data\\raw\\events\\events_Germany.json",
+      "matches": "data\\raw\\matches\\matches_Germany.json"
+    },
+    {
+      "competition": "Italy",
+      "events": "data\\raw\\events\\events_Italy.json",
+      "matches": "data\\raw\\matches\\matches_Italy.json"
+    },
+    {
+      "competition": "Spain",
+      "events": "data\\raw\\events\\events_Spain.json",
+      "matches": "data\\raw\\matches\\matches_Spain.json"
+    },
+    {
+      "competition": "European_Championship",
+      "events": "data\\raw\\events\\events_European_Championship.json",
+      "matches": "data\\raw\\matches\\matches_European_Championship.json"
+    },
+    {
+      "competition": "World_Cup",
+      "events": "data\\raw\\events\\events_World_Cup.json",
+      "matches": "data\\raw\\matches\\matches_World_Cup.json"
+    }
+  ],
+  "train_shots": 31562,
+  "test_shots": 2215,
+  "official_train_expected": 6585,
+  "official_test_expected": 2216,
+  "official_shots_excluded": 1,
+  "finish_types": {
+    "weak_foot": 6123,
+    "dominant_foot": 22497,
+    "head_or_other": 5157
+  },
+  "competition_splits": {
+    "European_Championship/train": 1283,
+    "France/train": 6224,
+    "England/train": 6585,
+    "Spain/train": 5747,
+    "Germany/train": 5271,
+    "Italy/train": 6452,
+    "England/test": 2215
+  },
+  "exclusions": {
+    "England_train": 6585,
+    "England_test": 2215,
+    "unknown_preferred_foot": 8,
+    "France_train": 6224,
+    "after_test_cutoff": 11502,
+    "Germany_train": 5271,
+    "Italy_train": 6452,
+    "Spain_train": 5747,
+    "European_Championship_train": 1283
+  }
+}

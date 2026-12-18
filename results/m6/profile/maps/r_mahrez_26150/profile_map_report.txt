@@ -1,0 +1,74 @@
+===== M6 PLAYER DANGER PROFILE =====
+
+Player: R. Mahrez
+Wyscout ID: 26150
+Preferred foot: left
+Grid resolution: 2.0 m
+
+===== MODEL =====
+Version: M6-Profile-v1
+Global: M6-B
+Profile parameters: {'global_lambda': 30.0, 'type_lambda': 60.0, 'bandwidth_m': 6.0, 'local_lambda': 10.0}
+
+===== FINISHING TYPES =====
+
+Type: Pé dominante — esquerdo
+Historical type shots (usable OOF): 48
+Minimum estimated xG: 1.758%
+Maximum estimated xG: 83.318%
+Mean estimated xG on pitch grid: 7.747%
+Mean absolute profile adjustment: 1.743 pp
+Maximum positive adjustment: +9.213 pp
+Maximum negative adjustment: +0.465 pp
+Median absolute kernel support: 1.107
+Grid cells without local history: 18.30%
+
+Type: Pé não dominante — direito
+Historical type shots (usable OOF): 7
+Minimum estimated xG: 1.262%
+Maximum estimated xG: 78.897%
+Mean estimated xG on pitch grid: 6.141%
+Mean absolute profile adjustment: 0.969 pp
+Maximum positive adjustment: +5.656 pp
+Maximum negative adjustment: +0.237 pp
+Median absolute kernel support: 0.057
+Grid cells without local history: 38.67%
+
+Type: Cabeça/outra
+Historical type shots (usable OOF): 2
+Minimum estimated xG: 1.295%
+Maximum estimated xG: 71.544%
+Mean estimated xG on pitch grid: 5.070%
+Mean absolute profile adjustment: 0.911 pp
+Maximum positive adjustment: +6.483 pp
+Maximum negative adjustment: +0.255 pp
+Median absolute kernel support: 0.000
+Grid cells without local history: 79.08%
+
+===== INTERPRETATION =====
+
+Danger maps estimate P(goal | player,
+position, physical shooting foot).
+
+Advantage maps show the difference
+between player profile and global xG.
+
+Evidence maps display the sum of
+Gaussian kernel weights, not a
+statistical confidence interval.
+
+The same color scale is used across
+all finishing types within each column.
+
+For both-footed players, both feet
+are classified as dominant.
+
+The historical archive is limited to
+the prepared M6 dataset.
+
+The head/other category corresponds
+to Wyscout tag 403, not exclusively
+to headers.
+
+These maps describe estimates, not
+proven finishing abilities.

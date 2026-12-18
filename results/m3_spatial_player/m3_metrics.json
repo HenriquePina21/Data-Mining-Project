@@ -1,0 +1,74 @@
+{
+  "model": "M3 Spatial Player xG",
+  "training_shots": 6585,
+  "test_shots": 2216,
+  "players": 328,
+  "selected_configuration": {
+    "distance_bandwidth": 20.0,
+    "angle_bandwidth": 40.0,
+    "alpha": 3.0,
+    "brier": 0.08790335820327592,
+    "log_loss": 0.30290466289991613,
+    "xg": 171.3682537389534,
+    "goals": 182,
+    "model": "M3"
+  },
+  "internal_validation": {
+    "train_shots": 4939,
+    "validation_shots": 1646,
+    "last_training_date": "2018-01-01T12:30:00+00:00",
+    "first_validation_date": "2018-01-01T15:00:00+00:00"
+  },
+  "M1": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 235.41488241000002,
+    "brier": 0.08462418307463614,
+    "log_loss": 0.2954295015628217,
+    "auc": 0.7606226838771394
+  },
+  "M2": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 245.40951829,
+    "brier": 0.08431357933004205,
+    "log_loss": 0.29422288565958316,
+    "auc": 0.7633327195806163
+  },
+  "M3": {
+    "shots": 2216,
+    "goals": 239,
+    "xg": 241.80389294834498,
+    "brier": 0.08448815433312896,
+    "log_loss": 0.29465691493503954,
+    "auc": 0.763267111531567
+  },
+  "M3_vs_M1": {
+    "brier_difference": -0.0001360287415071758,
+    "brier_ci95": [
+      -0.001107168950175855,
+      0.0007516506978167712
+    ],
+    "log_loss_difference": -0.0007725866277821865,
+    "log_loss_ci95": [
+      -0.0038743269575167564,
+      0.002066743666376977
+    ]
+  },
+  "M3_vs_M2": {
+    "brier_difference": 0.00017457500308691747,
+    "brier_ci95": [
+      -2.377179553141091e-05,
+      0.00038814338208125913
+    ],
+    "log_loss_difference": 0.00043402927545641414,
+    "log_loss_ci95": [
+      -0.000254026278766993,
+      0.0011558592441969578
+    ]
+  },
+  "players_improved_vs_M1": 171,
+  "players_worsened_vs_M1": 136,
+  "players_improved_vs_M2": 174,
+  "players_worsened_vs_M2": 133
+}

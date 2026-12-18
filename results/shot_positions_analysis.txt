@@ -1,0 +1,364 @@
+===== SHOT SPATIAL EXPLORATION =====
+
+Total shot attempts: 45945
+Invalid or missing locations: 0
+
+===== All shots =====
+
+X COORDINATE
+Count: 45945
+Minimum: 1.00
+P10: 73.00
+P25: 78.00
+Mean: 84.38
+Median: 87.00
+P75: 91.00
+P90: 94.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 45945
+Minimum: 0.00
+P10: 31.00
+P25: 38.00
+Mean: 49.21
+Median: 49.00
+P75: 60.00
+P90: 68.00
+Maximum: 100.00
+
+===== Outcome: Goal =====
+
+X COORDINATE
+Count: 5106
+Minimum: 1.00
+P10: 82.00
+P25: 88.00
+Mean: 89.49
+Median: 90.00
+P75: 94.00
+P90: 96.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 5106
+Minimum: 5.00
+P10: 37.00
+P25: 44.00
+Mean: 49.49
+Median: 50.00
+P75: 55.00
+P90: 62.00
+Maximum: 100.00
+
+===== Type: Shot =====
+
+X COORDINATE
+Count: 43078
+Minimum: 1.00
+P10: 74.00
+P25: 78.00
+Mean: 84.77
+Median: 87.00
+P75: 91.00
+P90: 94.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 43078
+Minimum: 0.00
+P10: 31.00
+P25: 39.00
+Mean: 49.23
+Median: 49.00
+P75: 60.00
+P90: 68.00
+Maximum: 100.00
+
+===== Type: Shot | Goal =====
+
+X COORDINATE
+Count: 4492
+Minimum: 1.00
+P10: 82.00
+P25: 88.00
+Mean: 90.10
+Median: 91.00
+P75: 94.00
+P90: 96.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 4492
+Minimum: 5.00
+P10: 37.00
+P25: 43.00
+Mean: 49.49
+Median: 49.00
+P75: 56.00
+P90: 62.00
+Maximum: 100.00
+
+===== Context: Match =====
+
+X COORDINATE
+Count: 45869
+Minimum: 1.00
+P10: 73.00
+P25: 78.00
+Mean: 84.41
+Median: 87.00
+P75: 91.00
+P90: 94.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 45869
+Minimum: 0.00
+P10: 31.00
+P25: 38.00
+Mean: 49.21
+Median: 49.00
+P75: 60.00
+P90: 68.00
+Maximum: 100.00
+
+===== Outcome: No Goal =====
+
+X COORDINATE
+Count: 40839
+Minimum: 3.00
+P10: 73.00
+P25: 77.00
+Mean: 83.74
+Median: 86.00
+P75: 90.00
+P90: 93.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 40839
+Minimum: 0.00
+P10: 30.00
+P25: 38.00
+Mean: 49.17
+Median: 49.00
+P75: 60.00
+P90: 68.00
+Maximum: 100.00
+
+===== Type: Shot | No Goal =====
+
+X COORDINATE
+Count: 38586
+Minimum: 3.00
+P10: 73.00
+P25: 78.00
+Mean: 84.15
+Median: 86.00
+P75: 90.00
+P90: 93.00
+Maximum: 100.00
+
+Y COORDINATE
+Count: 38586
+Minimum: 0.00
+P10: 31.00
+P25: 38.00
+Mean: 49.20
+Median: 49.00
+P75: 60.00
+P90: 68.00
+Maximum: 100.00
+
+===== Type: Free kick shot =====
+
+X COORDINATE
+Count: 2209
+Minimum: 20.00
+P10: 70.00
+P25: 73.00
+Mean: 76.01
+Median: 76.00
+P75: 79.00
+P90: 82.00
+Maximum: 99.00
+
+Y COORDINATE
+Count: 2209
+Minimum: 0.00
+P10: 25.00
+P25: 33.00
+Mean: 48.67
+Median: 49.00
+P75: 64.00
+P90: 73.00
+Maximum: 99.00
+
+===== Type: Free kick shot | No Goal =====
+
+X COORDINATE
+Count: 2072
+Minimum: 20.00
+P10: 70.00
+P25: 73.00
+Mean: 75.94
+Median: 75.00
+P75: 79.00
+P90: 82.00
+Maximum: 99.00
+
+Y COORDINATE
+Count: 2072
+Minimum: 0.00
+P10: 25.00
+P25: 33.00
+Mean: 48.71
+Median: 49.00
+P75: 64.00
+P90: 73.00
+Maximum: 99.00
+
+===== Type: Penalty =====
+
+X COORDINATE
+Count: 658
+Minimum: 10.00
+P10: 89.00
+P25: 89.00
+Mean: 86.92
+Median: 89.00
+P75: 90.00
+P90: 90.00
+Maximum: 91.00
+
+Y COORDINATE
+Count: 658
+Minimum: 46.00
+P10: 49.00
+P25: 49.00
+Mean: 49.96
+Median: 50.00
+P75: 51.00
+P90: 51.00
+Maximum: 53.00
+
+===== Type: Penalty | Goal =====
+
+X COORDINATE
+Count: 477
+Minimum: 10.00
+P10: 89.00
+P25: 89.00
+Mean: 87.28
+Median: 89.00
+P75: 90.00
+P90: 90.00
+Maximum: 91.00
+
+Y COORDINATE
+Count: 477
+Minimum: 46.00
+P10: 49.00
+P25: 49.00
+Mean: 49.96
+Median: 50.00
+P75: 51.00
+P90: 51.00
+Maximum: 53.00
+
+===== Type: Free kick shot | Goal =====
+
+X COORDINATE
+Count: 137
+Minimum: 64.00
+P10: 71.00
+P25: 74.00
+Mean: 77.09
+Median: 77.00
+P75: 80.00
+P90: 83.00
+Maximum: 93.00
+
+Y COORDINATE
+Count: 137
+Minimum: 5.00
+P10: 23.60
+P25: 36.00
+Mean: 47.99
+Median: 49.00
+P75: 61.00
+P90: 68.00
+Maximum: 88.00
+
+===== Type: Penalty | No Goal =====
+
+X COORDINATE
+Count: 181
+Minimum: 10.00
+P10: 89.00
+P25: 89.00
+Mean: 85.97
+Median: 89.00
+P75: 90.00
+P90: 90.00
+Maximum: 91.00
+
+Y COORDINATE
+Count: 181
+Minimum: 47.00
+P10: 49.00
+P25: 49.00
+Mean: 49.97
+Median: 50.00
+P75: 51.00
+P90: 51.00
+Maximum: 53.00
+
+===== Context: Shootout =====
+
+X COORDINATE
+Count: 76
+Minimum: 10.00
+P10: 10.00
+P25: 11.00
+Mean: 68.63
+Median: 89.00
+P75: 90.00
+P90: 90.00
+Maximum: 90.00
+
+Y COORDINATE
+Count: 76
+Minimum: 49.00
+P10: 49.00
+P25: 50.00
+Mean: 50.03
+Median: 50.00
+P75: 50.00
+P90: 51.00
+Maximum: 51.00
+
+===== INVALID SHOT IDS =====
+
+===== FIRST 20 SHOTS =====
+{'id': 177959212, 'type': 'Shot', 'period': '1H', 'x': 88.0, 'y': 41.0, 'goal': True}
+{'id': 177959247, 'type': 'Shot', 'period': '1H', 'x': 85.0, 'y': 52.0, 'goal': False}
+{'id': 177959280, 'type': 'Shot', 'period': '1H', 'x': 96.0, 'y': 52.0, 'goal': True}
+{'id': 177959289, 'type': 'Shot', 'period': '1H', 'x': 81.0, 'y': 33.0, 'goal': False}
+{'id': 177959429, 'type': 'Shot', 'period': '1H', 'x': 75.0, 'y': 30.0, 'goal': False}
+{'id': 177959606, 'type': 'Shot', 'period': '1H', 'x': 90.0, 'y': 39.0, 'goal': False}
+{'id': 177959611, 'type': 'Shot', 'period': '1H', 'x': 69.0, 'y': 36.0, 'goal': False}
+{'id': 177959714, 'type': 'Shot', 'period': '1H', 'x': 86.0, 'y': 58.0, 'goal': False}
+{'id': 177959740, 'type': 'Shot', 'period': '1H', 'x': 90.0, 'y': 32.0, 'goal': False}
+{'id': 177959749, 'type': 'Shot', 'period': '1H', 'x': 73.0, 'y': 36.0, 'goal': False}
+{'id': 177959759, 'type': 'Shot', 'period': '1H', 'x': 94.0, 'y': 54.0, 'goal': True}
+{'id': 177959853, 'type': 'Shot', 'period': '1H', 'x': 92.0, 'y': 58.0, 'goal': False}
+{'id': 177959948, 'type': 'Shot', 'period': '1H', 'x': 72.0, 'y': 40.0, 'goal': False}
+{'id': 177960131, 'type': 'Shot', 'period': '1H', 'x': 87.0, 'y': 48.0, 'goal': False}
+{'id': 177960130, 'type': 'Shot', 'period': '1H', 'x': 92.0, 'y': 50.0, 'goal': True}
+{'id': 177960206, 'type': 'Shot', 'period': '2H', 'x': 71.0, 'y': 64.0, 'goal': False}
+{'id': 177960274, 'type': 'Shot', 'period': '2H', 'x': 92.0, 'y': 50.0, 'goal': False}
+{'id': 177960369, 'type': 'Shot', 'period': '2H', 'x': 75.0, 'y': 59.0, 'goal': False}
+{'id': 177960379, 'type': 'Shot', 'period': '2H', 'x': 92.0, 'y': 54.0, 'goal': True}
+{'id': 177960382, 'type': 'Shot', 'period': '2H', 'x': 77.0, 'y': 55.0, 'goal': False}

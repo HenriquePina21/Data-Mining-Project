@@ -1,0 +1,167 @@
+===== MULTILEAGUE MODEL COMPARISON =====
+
+Models: M0, M0.1, M1, M1.1
+Test: Premier League 2017/18
+Penalties: excluded
+
+Test shots: 2216
+Test matches: 99
+Observed goals: 239
+
+===== OVERALL MODEL METRICS =====
+
+--- M0 ---
+Brier: 0.096227
+Log Loss: 0.342037
+ROC AUC: 0.500000
+ECE: 0.002613
+Predicted goals: 233.210
+Actual goals: 239
+Residual: +0.261 pp
+
+--- M0.1 ---
+Brier: 0.096258
+Log Loss: 0.342205
+ROC AUC: 0.500000
+ECE: 0.006165
+Predicted goals: 225.339
+Actual goals: 239
+Residual: +0.616 pp
+
+--- M1 ---
+Brier: 0.084624
+Log Loss: 0.295430
+ROC AUC: 0.760623
+ECE: 0.007342
+Predicted goals: 235.415
+Actual goals: 239
+Residual: +0.162 pp
+
+--- M1.1 ---
+Brier: 0.084635
+Log Loss: 0.295435
+ROC AUC: 0.761006
+ECE: 0.008418
+Predicted goals: 237.061
+Actual goals: 239
+Residual: +0.087 pp
+
+===== PAIRED MODEL COMPARISONS =====
+
+Delta = error(model B) - error(model A)
+Negative delta means model B improves.
+95% CIs use paired bootstrap by match.
+
+--- M0 vs M0.1 ---
+Mean prediction shift (B-A): -0.003552
+Mean absolute prediction shift: 0.003552
+Shots with higher prediction in B: 0
+Shots with lower prediction in B: 2216
+
+Brier delta: +0.00003118
+Brier 95% CI: [-0.00006648, +0.00012814]
+
+Log Loss delta: +0.00016843
+Log Loss 95% CI: [-0.00034841, +0.00067545]
+
+--- M1 vs M1.1 ---
+Mean prediction shift (B-A): +0.000743
+Mean absolute prediction shift: 0.004544
+Shots with higher prediction in B: 1154
+Shots with lower prediction in B: 1062
+
+Brier delta: +0.00001087
+Brier 95% CI: [-0.00029423, +0.00034612]
+
+Log Loss delta: +0.00000554
+Log Loss 95% CI: [-0.00102756, +0.00106021]
+
+--- M0 vs M1 ---
+Mean prediction shift (B-A): +0.000995
+Mean absolute prediction shift: 0.070571
+Shots with higher prediction in B: 810
+Shots with lower prediction in B: 1406
+
+Brier delta: -0.01160258
+Brier 95% CI: [-0.01534747, -0.00788134]
+
+Log Loss delta: -0.04660718
+Log Loss 95% CI: [-0.06027782, -0.03330161]
+
+--- M0.1 vs M1.1 ---
+Mean prediction shift (B-A): +0.005290
+Mean absolute prediction shift: 0.069494
+Shots with higher prediction in B: 801
+Shots with lower prediction in B: 1415
+
+Brier delta: -0.01162288
+Brier 95% CI: [-0.01561024, -0.00778467]
+
+Log Loss delta: -0.04677007
+Log Loss 95% CI: [-0.05973592, -0.03384877]
+
+===== FIXED HIGH-XG GROUP =====
+
+Group: shots with original M1 xG in [0.30, 0.60)
+The SAME events are evaluated by all models.
+
+--- M0 ---
+Shots: 76
+Actual goals: 40
+Expected goals: 7.998
+Observed conversion: 52.6316%
+Mean predicted xG: 10.5239%
+Calibration residual: +42.108 pp
+Brier: 0.426613
+Log Loss: 1.237683
+
+--- M0.1 ---
+Shots: 76
+Actual goals: 40
+Expected goals: 7.728
+Observed conversion: 52.6316%
+Mean predicted xG: 10.1687%
+Calibration residual: +42.463 pp
+Brier: 0.429617
+Log Loss: 1.253878
+
+--- M1 ---
+Shots: 76
+Actual goals: 40
+Expected goals: 30.181
+Observed conversion: 52.6316%
+Mean predicted xG: 39.7118%
+Calibration residual: +12.920 pp
+Brier: 0.260500
+Log Loss: 0.715287
+
+--- M1.1 ---
+Shots: 76
+Actual goals: 40
+Expected goals: 31.859
+Observed conversion: 52.6316%
+Mean predicted xG: 41.9200%
+Calibration residual: +10.712 pp
+Brier: 0.255809
+Log Loss: 0.705586
+
+===== M1.1 VS M1: FIXED HIGH-XG GROUP =====
+
+Difference in predicted goals (M1.1 - M1): +1.678
+Difference in calibration residual (M1.1 - M1): -2.208 pp
+Difference in Brier (M1.1 - M1): -0.004692
+Difference in Log Loss (M1.1 - M1): -0.009701
+
+===== METHODOLOGICAL NOTES =====
+
+1. All models use identical test event IDs.
+2. The Multi-League models only change training data.
+3. Bootstrap resamples complete matches.
+4. Confidence intervals including zero do not
+   establish a meaningful performance difference.
+5. ECE depends on the selected probability bins.
+6. The high-xG group was identified after test
+   inspection; conclusions are exploratory.
+7. Differences do not prove causation.
+8. Do not select or tune models based repeatedly
+   on the held-out test results.

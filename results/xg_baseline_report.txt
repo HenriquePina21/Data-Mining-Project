@@ -1,0 +1,32 @@
+===== PREMIER LEAGUE XG BASELINE =====
+Dataset: Premier League 2017/18 (non-penalty shots)
+Split: ~75/25 by SHOT COUNT, chronological, entire matches kept together
+Train: 6585 shots / 281 matches / 693 goals (74.82%)
+Test:  2216 shots / 99 matches / 239 goals (25.18%)
+Last train kickoff (UTC): 2018-03-03T12:30:00+00:00
+First test kickoff (UTC): 2018-03-03T15:00:00+00:00
+All non-penalty shots: 8801; goals: 932
+Penalties (separate CSV, no training or testing in M1): 80
+Excluded: penalty=80
+
+===== M0 CONSTANT =====
+Brier: 0.096227
+Log Loss: 0.342037
+ROC AUC: 0.500000
+Test xG total: 233.210; observed goals: 239
+
+===== M1 DISTANCE + ANGLE =====
+Brier: 0.084624
+Log Loss: 0.295430
+ROC AUC: 0.760623
+Test xG total: 235.415; observed goals: 239
+
+===== M1 COEFFICIENTS (ORIGINAL UNITS) =====
+Intercept: -1.307507
+Distance (per metre): -0.091580
+Angle (per degree): 0.021266
+
+===== DIFFERENCE M1 - M0 =====
+Brier: -0.011603
+Log Loss: -0.046607
+ROC AUC: +0.260623

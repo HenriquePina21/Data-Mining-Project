@@ -1,0 +1,5 @@
+model,brier,log_loss,auc,evaluation
+M6-Global,0.081959,0.284764,0.786457,Original chronological test
+M6-Player,0.08194,0.284435,0.787792,Original chronological test
+M6-Player-Type,0.081938,0.284419,0.787985,Original chronological test
+M6-H,0.082001,0.284614,0.787546,Original chronological test

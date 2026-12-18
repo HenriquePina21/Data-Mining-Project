@@ -1,0 +1,69 @@
+===== M2 PLAYER HISTORICAL XG =====
+
+Player ID: 8717
+Selection: most training shots
+
+===== INTERNAL VALIDATION =====
+
+Cutoff: 2017-12-26T12:30:00+00:00
+Historical player shots: 102
+Validation player shots: 43
+Historical player goals: 14
+Validation player goals: 8
+
+Lambda | Delta | Brier | Log Loss
+None (M1)    | +0.00000 | 0.101536 | 0.325341
+200.0        | +0.01612 | 0.101304 | 0.324951
+100.0        | +0.03091 | 0.101099 | 0.324617
+50.0         | +0.05707 | 0.100753 | 0.324086
+25.0         | +0.09864 | 0.100253 | 0.323398
+10.0         | +0.17383 | 0.099508 | 0.322653
+5.0          | +0.23136 | 0.099087 | 0.322529
+0.0          | +0.33994 | 0.098675 | 0.323386
+
+Selected lambda: 0.0
+
+===== PLAYER HISTORICAL PERFORMANCE =====
+
+Previous shots: 145
+Previous goals: 22
+Previous geometric xG: 17.8377
+Previous goals - xG: +4.1623
+
+Historical log-odds correction: +0.280324
+Odds multiplier: 1.323559
+
+===== OFFICIAL TEST =====
+
+Player test shots: 27
+Actual goals: 5
+
+--- M1 GEOMETRIC ---
+Expected goals: 3.6188
+Brier: 0.153572
+Log Loss: 0.478975
+95% predictive goal interval: (1, 7)
+
+--- M2 PLAYER HISTORICAL ---
+Expected goals: 4.4953
+Brier: 0.152145
+Log Loss: 0.469057
+95% predictive goal interval: (1, 8)
+
+===== DIFFERENCE M2 - M1 =====
+
+Brier: -0.001427
+Log Loss: -0.009917
+Expected goals: +0.8765
+
+===== METHODOLOGICAL NOTES =====
+
+1. Player selection uses official TRAIN only.
+2. Lambda is selected using internal time validation.
+3. Official TEST goals are not used in training.
+4. Player history is frozen at the test boundary.
+5. A lambda of None means no player correction.
+6. Historical training xG is in-sample.
+7. Goal intervals assume conditional independence.
+8. Results for one player are exploratory.
+9. Do not retune on official TEST results.

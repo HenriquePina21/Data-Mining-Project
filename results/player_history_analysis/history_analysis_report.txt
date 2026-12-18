@@ -1,0 +1,193 @@
+===== M2: PLAYER HISTORY ANALYSIS =====
+
+Test shots: 2216
+Players: 328
+Actual goals: 239
+
+===== GLOBAL COMPARISON =====
+
+M1 Brier: 0.084624
+M2 Brier: 0.084314
+Difference: -0.000311
+
+M1 Log Loss: 0.295430
+M2 Log Loss: 0.294223
+Difference: -0.001207
+
+Brier 95% CI (M2-M1): [-0.001374, +0.000616]
+
+===== PERFORMANCE BY HISTORY SIZE =====
+
+-------------------------------------------------------
+HISTORY GROUP: 0
+-------------------------------------------------------
+
+Players: 21
+Test shots: 45
+Matches: 28
+Actual goals: 1
+
+M1 xG: 3.0483
+M2 xG: 3.0483
+
+M1 Brier: 0.026156
+M2 Brier: 0.026156
+Brier difference M2-M1: +0.000000
+Brier 95% CI: [+0.000000, +0.000000]
+
+M1 Log Loss: 0.118699
+M2 Log Loss: 0.118699
+Log Loss difference M2-M1: +0.000000
+Log Loss 95% CI: [+0.000000, +0.000000]
+
+Players improved (Brier): 0
+Players worsened (Brier): 0
+Players unchanged (Brier): 21
+Percentage improved: 0.00%
+
+Mean Brier difference per player: +0.000000
+Mean absolute goals-error difference per player: +0.0000
+
+-------------------------------------------------------
+HISTORY GROUP: 1-9
+-------------------------------------------------------
+
+Players: 113
+Test shots: 436
+Matches: 92
+Actual goals: 40
+
+M1 xG: 48.7278
+M2 xG: 47.2553
+
+M1 Brier: 0.071811
+M2 Brier: 0.071646
+Brier difference M2-M1: -0.000165
+Brier 95% CI: [-0.001049, +0.000793]
+
+M1 Log Loss: 0.256320
+M2 Log Loss: 0.255574
+Log Loss difference M2-M1: -0.000746
+Log Loss 95% CI: [-0.003575, +0.002156]
+
+Players improved (Brier): 82
+Players worsened (Brier): 31
+Players unchanged (Brier): 0
+Percentage improved: 72.57%
+
+Mean Brier difference per player: -0.000539
+Mean absolute goals-error difference per player: -0.0007
+
+-------------------------------------------------------
+HISTORY GROUP: 10-29
+-------------------------------------------------------
+
+Players: 124
+Test shots: 807
+Matches: 99
+Actual goals: 75
+
+M1 xG: 84.7244
+M2 xG: 85.2627
+
+M1 Brier: 0.077593
+M2 Brier: 0.077747
+Brier difference M2-M1: +0.000153
+Brier 95% CI: [-0.000931, +0.001307]
+
+M1 Log Loss: 0.276557
+M2 Log Loss: 0.276921
+Log Loss difference M2-M1: +0.000364
+Log Loss 95% CI: [-0.003336, +0.004201]
+
+Players improved (Brier): 65
+Players worsened (Brier): 59
+Players unchanged (Brier): 0
+Percentage improved: 52.42%
+
+Mean Brier difference per player: -0.000337
+Mean absolute goals-error difference per player: +0.0014
+
+-------------------------------------------------------
+HISTORY GROUP: 30-59
+-------------------------------------------------------
+
+Players: 61
+Test shots: 778
+Matches: 99
+Actual goals: 96
+
+M1 xG: 83.0875
+M2 xG: 90.3301
+
+M1 Brier: 0.091656
+M2 Brier: 0.091840
+Brier difference M2-M1: +0.000184
+Brier 95% CI: [-0.001698, +0.001969]
+
+M1 Log Loss: 0.313534
+M2 Log Loss: 0.314049
+Log Loss difference M2-M1: +0.000515
+Log Loss 95% CI: [-0.006167, +0.006684]
+
+Players improved (Brier): 27
+Players worsened (Brier): 34
+Players unchanged (Brier): 0
+Percentage improved: 44.26%
+
+Mean Brier difference per player: +0.000242
+Mean absolute goals-error difference per player: +0.0353
+
+-------------------------------------------------------
+HISTORY GROUP: 60+
+-------------------------------------------------------
+
+Players: 9
+Test shots: 150
+Matches: 37
+Actual goals: 27
+
+M1 xG: 15.8269
+M2 xG: 19.5131
+
+M1 Brier: 0.140765
+M2 Brier: 0.134874
+Brier difference M2-M1: -0.005891
+Brier 95% CI: [-0.016707, +0.001945]
+
+M1 Log Loss: 0.469757
+M2 Log Loss: 0.449472
+Log Loss difference M2-M1: -0.020285
+Log Loss 95% CI: [-0.050850, +0.004116]
+
+Players improved (Brier): 5
+Players worsened (Brier): 4
+Players unchanged (Brier): 0
+Percentage improved: 55.56%
+
+Mean Brier difference per player: +0.000929
+Mean absolute goals-error difference per player: -0.4413
+
+===== INTERPRETATION GUIDE =====
+
+Negative Brier/Log Loss difference:
+    M2 performs better.
+
+Positive Brier/Log Loss difference:
+    M1 performs better.
+
+Negative absolute goals-error difference:
+    M2 is closer to actual goal totals per player.
+
+===== METHODOLOGICAL NOTES =====
+
+1. Group metrics weight each TEST shot equally.
+2. Player means weight each player equally.
+3. Players can have very different test shot counts.
+4. Confidence intervals resample complete matches.
+5. History group boundaries are descriptive.
+6. Group differences do not prove causation.
+7. Sparse groups may have very wide uncertainty.
+8. Test outcomes were not used to fit M2.
+9. Regularization was selected on TRAIN validation.
+10. Do not select a new lambda using this analysis.

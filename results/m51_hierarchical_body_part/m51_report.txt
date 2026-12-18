@@ -1,0 +1,124 @@
+===== M5.1 HIERARCHICAL BODY-PART XG =====
+
+Official train shots: 6585
+Official test shots: 2216
+M5 regularization C: 10.0
+
+===== HISTORICAL CHRONOLOGICAL M5 OOF =====
+
+Usable historical shots: 5192
+Historical goals: 560
+Historical M5 xG: 540.361
+Goals - M5 xG: +19.639
+
+===== INTERNAL TEMPORAL VALIDATION =====
+
+Internal training shots: 4939
+Validation shots: 1646
+Usable internal OOF shots: 3942
+
+Model | Global lambda | Local lambda | Bandwidth | Brier | Log Loss
+M5    |               |              |           | 0.087247 | 0.300200
+M5.1  |           3.0 |          3.0 |       3.0 | 0.087071 | 0.299705
+M5.1  |           3.0 |         10.0 |       3.0 | 0.086862 | 0.298981
+M5.1  |           3.0 |         30.0 |       3.0 | 0.086816 | 0.298811
+M5.1  |           3.0 |          3.0 |       5.0 | 0.087034 | 0.299703
+M5.1  |           3.0 |         10.0 |       5.0 | 0.086849 | 0.298962
+M5.1  |           3.0 |         30.0 |       5.0 | 0.086811 | 0.298801
+M5.1  |           3.0 |          3.0 |       8.0 | 0.087018 | 0.299648
+M5.1  |           3.0 |         10.0 |       8.0 | 0.086844 | 0.298929
+M5.1  |           3.0 |         30.0 |       8.0 | 0.086809 | 0.298786
+M5.1  |          10.0 |          3.0 |       3.0 | 0.087050 | 0.299349
+M5.1  |          10.0 |         10.0 |       3.0 | 0.086900 | 0.298836
+M5.1  |          10.0 |         30.0 |       3.0 | 0.086874 | 0.298743
+M5.1  |          10.0 |          3.0 |       5.0 | 0.086934 | 0.299055
+M5.1  |          10.0 |         10.0 |       5.0 | 0.086852 | 0.298689
+M5.1  |          10.0 |         30.0 |       5.0 | 0.086856 | 0.298683
+M5.1  |          10.0 |          3.0 |       8.0 | 0.086839 | 0.298719
+M5.1  |          10.0 |         10.0 |       8.0 | 0.086802 | 0.298501
+M5.1  |          10.0 |         30.0 |       8.0 | 0.086834 | 0.298602
+M5.1  |          30.0 |          3.0 |       3.0 | 0.087164 | 0.299779
+M5.1  |          30.0 |         10.0 |       3.0 | 0.087065 | 0.299451
+M5.1  |          30.0 |         30.0 |       3.0 | 0.087057 | 0.299427
+M5.1  |          30.0 |          3.0 |       5.0 | 0.086984 | 0.299260
+M5.1  |          30.0 |         10.0 |       5.0 | 0.086986 | 0.299193
+M5.1  |          30.0 |         30.0 |       5.0 | 0.087026 | 0.299323
+M5.1  |          30.0 |          3.0 |       8.0 | 0.086830 | 0.298717
+M5.1  |          30.0 |         10.0 |       8.0 | 0.086898 | 0.298875
+M5.1  |          30.0 |         30.0 |       8.0 | 0.086988 | 0.299184
+
+Selected model: M5.1
+Best experimental M5.1 Brier: 0.086802
+M5 baseline Brier: 0.087247
+
+Best personalized configuration:
+  Global lambda: 10.0
+  Local lambda: 10.0
+  Bandwidth: 8.0 m
+
+===== OFFICIAL TEST =====
+
+Model | Brier | Log Loss | AUC | xG | Goals
+M5    | 0.082275 | 0.288328 | 0.778051 | 237.100 | 239
+M5.1  | 0.082384 | 0.288175 | 0.779151 | 246.671 | 239
+
+===== PAIRED BOOTSTRAP =====
+
+Delta Brier M5.1-M5: +0.00010878
+Brier CI95: [-0.0008122671677721473, 0.0008640734848318925]
+Delta Log Loss M5.1-M5: -0.00015250
+Log Loss CI95: [-0.0028439047762704828, 0.002306906707539028]
+
+Negative differences favor M5.1.
+
+===== TEST CALIBRATION BY BODY PART =====
+
+Part | Model | Shots | Goals | xG | G-xG
+right_foot      M5     1150   118  117.97    +0.03
+right_foot      M5.1   1150   118  121.98    -3.98
+left_foot       M5      738    85   74.99   +10.01
+left_foot       M5.1    738    85   80.66    +4.34
+head_or_other   M5      328    36   44.14    -8.14
+head_or_other   M5.1    328    36   44.03    -8.03
+
+===== PLAYERS WITH MOST TEST SHOTS =====
+
+Player | History | Shots | Goals | M5 xG | M5.1 xG | Delta Brier
+Mohamed Salah               85    36     9    4.84     7.54 -0.019304
+C. Eriksen                  49    28     4    1.51     1.76 -0.001982
+P. Pogba                    30    28     3    1.82     1.47 +0.007571
+M. Arnautović               36    27     4    4.27     4.68 +0.001553
+H. Kane                    107    27     5    3.95     4.90 -0.000929
+Ayoze Pérez                 23    24     6    4.20     4.21 -0.000706
+J. Vardy                    31    23     6    4.07     5.15 -0.008981
+S. Rondón                   52    23     3    2.73     2.58 +0.000253
+P. Aubameyang                4    23     8    4.99     5.16 -0.003216
+R. Sterling                 41    23     3    4.42     5.14 +0.004564
+Roberto Firmino             48    22     2    2.30     3.48 +0.007273
+S. Mounié                   18    22     1    2.85     3.77 +0.007934
+K. Iheanacho                 6    21     3    2.62     2.30 -0.000942
+S. Mané                     36    21     3    3.50     3.46 +0.000088
+W. Zaha                     43    21     5    3.19     3.01 +0.001501
+J. Ayew                     37    20     1    1.58     1.53 +0.000011
+D. Gayle                    31    20     1    3.61     3.76 +0.002750
+R. Mahrez                   38    19     4    1.55     2.43 -0.012854
+R. Pereyra                  14    19     3    2.26     2.30 +0.000753
+C. Austin                   25    19     1    2.33     2.51 +0.001425
+
+===== METHODOLOGY =====
+
+1. M5 models distance, angle and body part.
+2. Historical OOF M5 uses earlier kickoffs only.
+3. Global player correction is regularized.
+4. Local correction adds spatial evidence.
+5. More historical shots do not automatically
+   reduce a player's probability.
+6. Validation selects between M5 and M5.1.
+7. Experimental M5.1 is always evaluated,
+   even when M5 wins validation.
+8. Test outcomes are not used in training.
+9. Historical OOF uses the previously selected
+   M5 C value, so this is not fully nested CV.
+10. The official test was inspected previously;
+    treat this as an exploratory comparison.
+11. The model omits goalkeeper/defender context.

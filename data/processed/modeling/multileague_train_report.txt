@@ -1,0 +1,18 @@
+===== MULTILEAGUE TRAIN DATASET =====
+
+Cutoff UTC: 2018-03-03T12:30:00+00:00
+Total shots: 30171
+Total goals: 3068
+
+===== BY LEAGUE =====
+England: 6585 shots, 693 goals, conversion=10.5239%
+France: 6229 shots, 621 goals, conversion=9.9695%
+Germany: 5172 shots, 516 goals, conversion=9.9768%
+Italy: 6437 shots, 611 goals, conversion=9.4920%
+Spain: 5748 shots, 627 goals, conversion=10.9081%
+
+===== EXCLUSIONS =====
+France: {'penalty': 129, 'after_cutoff': 2619}
+Germany: {'penalty': 93, 'after_cutoff': 2025}
+Italy: {'penalty': 126, 'after_cutoff': 2784}
+Spain: {'penalty': 113, 'after_cutoff': 2684}

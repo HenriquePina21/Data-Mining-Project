@@ -1,0 +1,90 @@
+===== M4.1 HIERARCHICAL PLAYER XG =====
+
+Training shots: 6585
+Test shots: 2216
+Players: 328
+Historical OOF shots: 5160
+
+===== INTERNAL VALIDATION =====
+
+Selected model: M4.1
+Baseline M1 Brier: 0.088769
+Best M4.1 validation Brier: 0.087720
+Global lambda: 3.0
+Local lambda: 5.0
+Spatial bandwidth: 8.0 m
+
+===== OFFICIAL TEST PERFORMANCE =====
+
+Model  | Brier    | Log Loss | AUC      | xG
+M1     | 0.084624 | 0.295430 | 0.760623 | 235.415
+M2     | 0.084314 | 0.294223 | 0.763333 | 245.410
+M4     | 0.085283 | 0.297576 | 0.756912 | 251.523
+M4.1   | 0.085141 | 0.296159 | 0.760867 | 255.228
+
+Actual goals: 239
+
+===== PAIRED MATCH BOOTSTRAP =====
+
+M4.1 - M1:
+  Delta Brier: +0.00051697
+  Brier CI95: [-0.0011233153586052114, 0.0019938952171164133]
+  Delta Log Loss: +0.00072901
+  Log Loss CI95: [-0.004010920527945815, 0.005454296781427754]
+  Players improved: 172
+
+M4.1 - M2:
+  Delta Brier: +0.00082757
+  Brier CI95: [0.00011628027333709884, 0.0015274786013363387]
+  Delta Log Loss: +0.00193562
+  Log Loss CI95: [-0.0003228392281032085, 0.004171110341507797]
+  Players improved: 169
+
+M4.1 - M4:
+  Delta Brier: -0.00014164
+  Brier CI95: [-0.0008760470566986794, 0.0005811298241064903]
+  Delta Log Loss: -0.00141745
+  Log Loss CI95: [-0.004100790615379674, 0.001053480565885354]
+  Players improved: 192
+
+===== TOP 20 PLAYERS BY TEST SHOTS =====
+
+Player | History | Shots | Goals | M1 xG | M2 xG | M4 xG | M4.1 xG | Delta Brier vs M1
+ 120353 |      81 |    36 |     9 |  4.28 |  7.10 |  7.35 |    8.12 | -0.029683
+     54 |      49 |    28 |     4 |  1.40 |  1.72 |  1.86 |    2.00 | -0.004594
+   7936 |      30 |    28 |     3 |  1.97 |  1.64 |  1.44 |    1.23 | +0.013974
+  14703 |      36 |    27 |     4 |  4.00 |  4.50 |  4.56 |    5.21 | +0.005481
+   8717 |     107 |    27 |     5 |  3.62 |  4.27 |  4.88 |    5.04 | +0.000158
+ 230883 |      23 |    24 |     6 |  3.81 |  3.53 |  4.10 |    4.02 | -0.003966
+  11066 |      41 |    23 |     3 |  3.75 |  5.23 |  4.94 |    5.46 | +0.008360
+  12829 |      27 |    23 |     6 |  3.87 |  5.34 |  5.73 |    6.05 | -0.015292
+  25867 |       4 |    23 |     8 |  4.29 |  4.54 |  4.65 |    4.81 | -0.010251
+   3577 |      52 |    23 |     3 |  3.35 |  2.90 |  2.83 |    2.85 | -0.001272
+  15808 |      45 |    22 |     2 |  2.23 |  3.48 |  3.87 |    4.48 | +0.015900
+ 214654 |      18 |    22 |     1 |  3.20 |  4.36 |  4.76 |    5.32 | +0.029291
+  25747 |      36 |    21 |     3 |  3.29 |  3.75 |  3.41 |    3.33 | -0.000136
+ 285508 |       6 |    21 |     3 |  2.58 |  2.12 |  2.13 |    1.90 | +0.000248
+   8422 |      43 |    21 |     5 |  2.90 |  2.74 |  2.84 |    2.79 | +0.001039
+  12536 |      31 |    20 |     1 |  3.82 |  3.89 |  3.85 |    4.04 | +0.004567
+  25571 |      37 |    20 |     1 |  1.59 |  1.67 |  1.65 |    1.61 | +0.000844
+  20593 |      14 |    19 |     3 |  1.99 |  2.06 |  2.08 |    2.18 | +0.001002
+  26150 |      37 |    19 |     4 |  1.51 |  2.30 |  2.60 |    3.53 | -0.019085
+   8953 |      25 |    19 |     1 |  2.20 |  2.38 |  2.41 |    2.57 | +0.002374
+
+===== METHODOLOGY =====
+
+1. Geometric M1 remains the reference.
+2. Global player correction uses all usable
+   historical OOF shots, regardless of location.
+3. Local correction adjusts the global
+   estimate using spatially nearby shots.
+4. Both corrections are regularized.
+5. More shots do not automatically reduce xG.
+6. One successful shot has limited influence.
+7. Test outcomes are never used in fitting.
+8. Hyperparameters selected by temporal validation.
+9. If validation favors M1, the personalized
+   candidate is reported as experimental only.
+10. Test comparisons remain exploratory because
+    earlier M-model results were already inspected.
+11. The model still excludes body-part information.

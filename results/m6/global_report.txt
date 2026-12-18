@@ -1,0 +1,41 @@
+===== M6 GLOBAL SPATIAL XG =====
+
+Training shots: 31562
+Validation shots: 6304
+Official test shots: 2215
+Official test exclusions: 1
+
+===== VALIDATION =====
+M6-A               Brier=0.082056 LogLoss=0.287690 AUC=0.769324 xG=640.93 Goals=671
+  Parameters: {'max_leaf_nodes': 7, 'max_iter': 150, 'learning_rate': 0.05, 'min_samples_leaf': 100, 'l2_regularization': 10.0}
+M6-B               Brier=0.082055 LogLoss=0.288082 AUC=0.767282 xG=639.27 Goals=671
+  Parameters: {'max_leaf_nodes': 7, 'max_iter': 150, 'learning_rate': 0.05, 'min_samples_leaf': 100, 'l2_regularization': 10.0}
+
+Selected: M6-B
+
+===== OFFICIAL TEST =====
+M6-B               Brier=0.081959 LogLoss=0.284764 AUC=0.786457 xG=239.81 Goals=239
+
+===== BODY-PART CALIBRATION =====
+dominant_foot      Brier=0.076962 LogLoss=0.270770 AUC=0.795369 xG=147.59 Goals=154
+weak_foot          Brier=0.091568 LogLoss=0.308153 AUC=0.795342 xG=48.49 Goals=49
+head_or_other      Brier=0.092762 LogLoss=0.319343 AUC=0.718132 xG=43.73 Goals=36
+
+===== INTERPRETATION =====
+
+M6-A uses distance, angle and finish type.
+M6-B additionally uses signed lateral
+position, coordinates and physical foot.
+
+The selected model minimizes validation
+Brier, not official test Brier.
+
+This model is global, not personalized.
+Player-specific effects belong to
+M6 Hierarchical (next stage).
+
+The official test is restricted to players
+with known left/right/both foot.
+
+For comparisons against M5, predictions
+must be aligned by event_id.
