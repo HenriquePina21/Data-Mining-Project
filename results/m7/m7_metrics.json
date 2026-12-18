@@ -1,0 +1,276 @@
+{
+  "model": "M7 CART xG",
+  "seed": 42,
+  "scikit_learn_version": "1.9.1",
+  "integrity": {
+    "train_end": "2018-03-03T14:30:00+00:00",
+    "test_start": "2018-03-03T15:00:00+00:00",
+    "official_test_size": 2216,
+    "eligible_test_size": 2215,
+    "excluded_test_shots": 1
+  },
+  "train_shots": 31562,
+  "internal_train_shots": 25258,
+  "validation_shots": 6304,
+  "test_shots": 2215,
+  "validation_boundary": "2018-01-20T17:30:00+00:00",
+  "all_validation_results": [
+    {
+      "configuration": 1,
+      "parameters": {
+        "max_depth": 3,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 637.8353237113182,
+        "brier": 0.08456428153220909,
+        "log_loss": 0.2969563320547911,
+        "auc": 0.7410482670382618
+      },
+      "depth": 3,
+      "leaves": 8
+    },
+    {
+      "configuration": 2,
+      "parameters": {
+        "max_depth": 4,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 637.3000611813987,
+        "brier": 0.08308460493747626,
+        "log_loss": 0.2919491704825651,
+        "auc": 0.7555328497202058
+      },
+      "depth": 4,
+      "leaves": 15
+    },
+    {
+      "configuration": 3,
+      "parameters": {
+        "max_depth": 5,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 638.4769907323957,
+        "brier": 0.08271038218844536,
+        "log_loss": 0.29108341233621843,
+        "auc": 0.7606216877708353
+      },
+      "depth": 5,
+      "leaves": 28
+    },
+    {
+      "configuration": 4,
+      "parameters": {
+        "max_depth": 6,
+        "min_samples_leaf": 150,
+        "ccp_alpha": 0.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 640.1587124710909,
+        "brier": 0.08245484303509434,
+        "log_loss": 0.2973617868468774,
+        "auc": 0.7616822096105476
+      },
+      "depth": 6,
+      "leaves": 40
+    },
+    {
+      "configuration": 5,
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 200,
+        "ccp_alpha": 0.0
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 636.7088376701297,
+        "brier": 0.08333426702838401,
+        "log_loss": 0.31173220872547786,
+        "auc": 0.7576429138171564
+      },
+      "depth": 8,
+      "leaves": 71
+    },
+    {
+      "configuration": 6,
+      "parameters": {
+        "max_depth": 5,
+        "min_samples_leaf": 100,
+        "ccp_alpha": 0.0001
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 638.1018884237869,
+        "brier": 0.08268820756517176,
+        "log_loss": 0.2907608494073678,
+        "auc": 0.7617326098626284
+      },
+      "depth": 5,
+      "leaves": 27
+    },
+    {
+      "configuration": 7,
+      "parameters": {
+        "max_depth": 6,
+        "min_samples_leaf": 150,
+        "ccp_alpha": 0.0005
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 639.9267874701677,
+        "brier": 0.08266240597403932,
+        "log_loss": 0.2907265887764563,
+        "auc": 0.7566435072437465
+      },
+      "depth": 5,
+      "leaves": 13
+    },
+    {
+      "configuration": 8,
+      "parameters": {
+        "max_depth": 8,
+        "min_samples_leaf": 200,
+        "ccp_alpha": 0.001
+      },
+      "metrics": {
+        "shots": 6304,
+        "goals": 671,
+        "xg": 637.699135371228,
+        "brier": 0.0838304433682162,
+        "log_loss": 0.294282933265692,
+        "auc": 0.7465831671624235
+      },
+      "depth": 4,
+      "leaves": 7
+    }
+  ],
+  "selected_configuration": {
+    "configuration": 4,
+    "parameters": {
+      "max_depth": 6,
+      "min_samples_leaf": 150,
+      "ccp_alpha": 0.0
+    },
+    "metrics": {
+      "shots": 6304,
+      "goals": 671,
+      "xg": 640.1587124710909,
+      "brier": 0.08245484303509434,
+      "log_loss": 0.2973617868468774,
+      "auc": 0.7616822096105476
+    },
+    "depth": 6,
+    "leaves": 40
+  },
+  "final_tree_depth": 6,
+  "final_tree_leaves": 47,
+  "train_metrics": {
+    "shots": 31562,
+    "goals": 3172,
+    "xg": 3172.0,
+    "brier": 0.07809410794815708,
+    "log_loss": 0.27348964396527964,
+    "auc": 0.7809157110450857
+  },
+  "official_test": {
+    "shots": 2215,
+    "goals": 239,
+    "xg": 242.18785034773396,
+    "brier": 0.08286478260576774,
+    "log_loss": 0.2884149519529435,
+    "auc": 0.7765889417783274
+  },
+  "m6_comparison": {
+    "m6": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 239.81334035591107,
+      "brier": 0.08195903812102832,
+      "log_loss": 0.28476430593280333,
+      "auc": 0.786457362830959
+    },
+    "m7": {
+      "shots": 2215,
+      "goals": 239,
+      "xg": 242.18785034773396,
+      "brier": 0.08286478260576774,
+      "log_loss": 0.2884149519529435,
+      "auc": 0.7765889417783274
+    },
+    "difference_m7_minus_m6": {
+      "brier": 0.0009057444847394153,
+      "log_loss": 0.003650646020140147,
+      "auc": -0.009868421052631637
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "shot_angle_deg",
+      "importance": 0.7422440160906248
+    },
+    {
+      "feature": "distance_to_goal_m",
+      "importance": 0.15777011300932806
+    },
+    {
+      "feature": "shot_head_or_other",
+      "importance": 0.0460450205058451
+    },
+    {
+      "feature": "finish_head_or_other",
+      "importance": 0.018627972532566504
+    },
+    {
+      "feature": "foot_lateral_interaction",
+      "importance": 0.013232518080193918
+    },
+    {
+      "feature": "absolute_lateral_m",
+      "importance": 0.007169262665593175
+    },
+    {
+      "feature": "x_m",
+      "importance": 0.0042569255190708696
+    },
+    {
+      "feature": "y_m",
+      "importance": 0.003924290935736342
+    },
+    {
+      "feature": "finish_weak",
+      "importance": 0.0037417913503106303
+    },
+    {
+      "feature": "lateral_y_m",
+      "importance": 0.0029880893107306007
+    },
+    {
+      "feature": "finish_dominant",
+      "importance": 0.0
+    },
+    {
+      "feature": "shot_left",
+      "importance": 0.0
+    },
+    {
+      "feature": "shot_right",
+      "importance": 0.0
+    }
+  ]
+}

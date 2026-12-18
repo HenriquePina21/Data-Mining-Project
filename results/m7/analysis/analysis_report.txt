@@ -1,0 +1,66 @@
+===== M7 vs M6 - ADVANCED ANALYSIS =====
+
+Official test shots: 2215
+Official test goals: 239
+Matches: 99
+Seed: 42
+
+===== ORIGINAL METRICS =====
+M6-Global
+  Brier:    0.081959
+  Log Loss: 0.284764
+  AUC:      0.786457
+  xG:       239.81
+M7-CART
+  Brier:    0.082865
+  Log Loss: 0.288415
+  AUC:      0.776589
+  xG:       242.19
+
+===== PAIRED MATCH BOOTSTRAP =====
+Requested iterations: 2000
+Valid iterations: 2000
+
+Differences are M7 minus M6.
+
+BRIER
+  Observed difference: +0.000906
+  95% CI: [+0.000059, +0.001752]
+  Contains zero: False
+
+LOG_LOSS
+  Observed difference: +0.003651
+  95% CI: [+0.000206, +0.007042]
+  Contains zero: False
+
+AUC
+  Observed difference: -0.009868
+  95% CI: [-0.018035, -0.001160]
+  Contains zero: False
+
+===== PERMUTATION IMPORTANCE =====
+Positive values indicate that permuting
+the feature increases Brier Score.
+
+shot_angle_deg: +0.018549 (std=0.001387)
+distance_to_goal_m: +0.003970 (std=0.000427)
+shot_head_or_other: +0.002342 (std=0.000456)
+finish_head_or_other: +0.001672 (std=0.000383)
+foot_lateral_interaction: +0.000254 (std=0.000239)
+x_m: +0.000054 (std=0.000038)
+finish_weak: +0.000007 (std=0.000021)
+finish_dominant: +0.000000 (std=0.000000)
+shot_left: +0.000000 (std=0.000000)
+shot_right: +0.000000 (std=0.000000)
+absolute_lateral_m: -0.000026 (std=0.000033)
+y_m: -0.000028 (std=0.000029)
+lateral_y_m: -0.000076 (std=0.000174)
+
+===== LIMITATIONS =====
+Bootstrap intervals condition on frozen models.
+They do not quantify uncertainty from retraining.
+Match clustering accounts for within-match dependence.
+This is a post-hoc comparison on an existing test set.
+Permutation importance is exploratory.
+Correlated predictors may affect importance rankings.
+Confidence intervals do not establish causal effects.

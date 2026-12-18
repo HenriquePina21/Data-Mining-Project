@@ -1,0 +1,14 @@
+feature,importance
+shot_angle_deg,0.7422440160906248
+distance_to_goal_m,0.15777011300932806
+shot_head_or_other,0.0460450205058451
+finish_head_or_other,0.018627972532566504
+foot_lateral_interaction,0.013232518080193918
+absolute_lateral_m,0.007169262665593175
+x_m,0.0042569255190708696
+y_m,0.003924290935736342
+finish_weak,0.0037417913503106303
+lateral_y_m,0.0029880893107306007
+finish_dominant,0.0
+shot_left,0.0
+shot_right,0.0

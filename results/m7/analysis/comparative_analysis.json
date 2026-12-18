@@ -1,0 +1,129 @@
+{
+  "experiment": "M7 CART vs M6 Global",
+  "seed": 42,
+  "test_shots": 2215,
+  "test_goals": 239,
+  "test_matches": 99,
+  "bootstrap_iterations": 2000,
+  "valid_bootstrap_iterations": 2000,
+  "permutation_repeats": 20,
+  "m6_metrics": {
+    "brier": 0.08195903812102832,
+    "log_loss": 0.28476430593280333,
+    "auc": 0.786457362830959,
+    "shots": 2215,
+    "goals": 239,
+    "xg": 239.81334035591107
+  },
+  "m7_metrics": {
+    "brier": 0.08286478260576774,
+    "log_loss": 0.2884149519529435,
+    "auc": 0.7765889417783274,
+    "shots": 2215,
+    "goals": 239,
+    "xg": 242.18785034773396
+  },
+  "difference_m7_minus_m6": {
+    "brier": 0.0009057444847394153,
+    "log_loss": 0.003650646020140147,
+    "auc": -0.009868421052631637
+  },
+  "bootstrap_summary": {
+    "brier": {
+      "observed_m7_minus_m6": 0.0009057444847394153,
+      "ci_95_lower": 5.935885198958408e-05,
+      "ci_95_upper": 0.001751570913336149,
+      "interval_includes_zero": false
+    },
+    "log_loss": {
+      "observed_m7_minus_m6": 0.003650646020140147,
+      "ci_95_lower": 0.00020604083131147146,
+      "ci_95_upper": 0.007041974173120654,
+      "interval_includes_zero": false
+    },
+    "auc": {
+      "observed_m7_minus_m6": -0.009868421052631637,
+      "ci_95_lower": -0.018034849284917533,
+      "ci_95_upper": -0.0011595096825455864,
+      "interval_includes_zero": false
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "shot_angle_deg",
+      "mean_brier_increase": 0.018548816979120152,
+      "std": 0.0013872948131213143
+    },
+    {
+      "feature": "distance_to_goal_m",
+      "mean_brier_increase": 0.00396977403714939,
+      "std": 0.00042744623384308704
+    },
+    {
+      "feature": "shot_head_or_other",
+      "mean_brier_increase": 0.0023423416431820948,
+      "std": 0.000456082409693737
+    },
+    {
+      "feature": "finish_head_or_other",
+      "mean_brier_increase": 0.0016721695212950423,
+      "std": 0.0003833056457095751
+    },
+    {
+      "feature": "foot_lateral_interaction",
+      "mean_brier_increase": 0.00025352066032787585,
+      "std": 0.000238907057504085
+    },
+    {
+      "feature": "x_m",
+      "mean_brier_increase": 5.365885135036885e-05,
+      "std": 3.751134856266686e-05
+    },
+    {
+      "feature": "finish_weak",
+      "mean_brier_increase": 7.189601526983585e-06,
+      "std": 2.050249037142335e-05
+    },
+    {
+      "feature": "finish_dominant",
+      "mean_brier_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "shot_left",
+      "mean_brier_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "shot_right",
+      "mean_brier_increase": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "absolute_lateral_m",
+      "mean_brier_increase": -2.6315136106275923e-05,
+      "std": 3.331155743333695e-05
+    },
+    {
+      "feature": "y_m",
+      "mean_brier_increase": -2.8287937415510944e-05,
+      "std": 2.886009846853714e-05
+    },
+    {
+      "feature": "lateral_y_m",
+      "mean_brier_increase": -7.591458246966609e-05,
+      "std": 0.00017389811001230435
+    }
+  ],
+  "methodology_notes": [
+    "M6 and M7 use the same official test events.",
+    "Predictions are aligned by event_id.",
+    "Bootstrap resamples entire matches.",
+    "Bootstrap confidence intervals are percentile intervals.",
+    "Models are kept fixed during bootstrap.",
+    "Permutation importance is computed on the official test.",
+    "Test-based importance is exploratory, not model selection.",
+    "Correlated features can distort permutation importance.",
+    "No new model training was performed."
+  ]
+}

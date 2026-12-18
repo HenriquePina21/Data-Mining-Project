@@ -1,0 +1,37 @@
+===== M7 CART xG =====
+
+Seed: 42
+Training shots: 31562
+Validation shots: 6304
+Test shots: 2215
+Validation boundary: 2018-01-20T17:30:00+00:00
+Selected parameters: {'max_depth': 6, 'min_samples_leaf': 150, 'ccp_alpha': 0.0}
+Final depth: 6
+Final leaves: 47
+
+Validation: Brier=0.082455 | LogLoss=0.297362 | AUC=0.761682 | xG=640.16
+Training: Brier=0.078094 | LogLoss=0.273490 | AUC=0.780916 | xG=3172.00
+Official test: Brier=0.082865 | LogLoss=0.288415 | AUC=0.776589 | xG=242.19
+
+===== COMPARISON =====
+M6 Global: Brier=0.081959 | LogLoss=0.284764 | AUC=0.786457 | xG=239.81
+M7 CART: Brier=0.082865 | LogLoss=0.288415 | AUC=0.776589 | xG=242.19
+Difference M7 - M6: {'brier': 0.0009057444847394153, 'log_loss': 0.003650646020140147, 'auc': -0.009868421052631637}
+
+===== FEATURE IMPORTANCE =====
+shot_angle_deg: 0.742244
+distance_to_goal_m: 0.157770
+shot_head_or_other: 0.046045
+finish_head_or_other: 0.018628
+foot_lateral_interaction: 0.013233
+absolute_lateral_m: 0.007169
+x_m: 0.004257
+y_m: 0.003924
+finish_weak: 0.003742
+lateral_y_m: 0.002988
+finish_dominant: 0.000000
+shot_left: 0.000000
+shot_right: 0.000000
+
+The official test was not used for hyperparameter selection.
+Feature importance is impurity-based and must be interpreted cautiously.
